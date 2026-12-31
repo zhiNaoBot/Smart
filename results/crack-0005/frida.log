@@ -1,0 +1,18 @@
+[frida] connect device, package=com.XFT.Kernel duration=40s
+[frida] device ok: Device(id='emulator-5554', name='Android Emulator 5554', dtype='usb')
+[frida] spawned pid=4609
+[frida] script loaded
+[ana] script start, sched=function
+[ana] MainActivity hooked
+[file] open /data/app/~~8oGmfFBHnxs8OJL6qaMCGw==/com.XFT.Kernel-RebHR5nMAkgtwk9ZJ1rytg==/base.apk
+[file] stat /data/app/~~8oGmfFBHnxs8OJL6qaMCGw==/com.XFT.Kernel-RebHR5nMAkgtwk9ZJ1rytg==/base.apk
+[file] stat /data/app/~~8oGmfFBHnxs8OJL6qaMCGw==/com.XFT.Kernel-RebHR5nMAkgtwk9ZJ1rytg==/base.apk
+[file] stat /data/app/~~8oGmfFBHnxs8OJL6qaMCGw==/com.XFT.Kernel-RebHR5nMAkgtwk9ZJ1rytg==/base.apk
+[file] stat /data/app/~~8oGmfFBHnxs8OJL6qaMCGw==/com.XFT.Kernel-RebHR5nMAkgtwk9ZJ1rytg==/base.apk
+[MA] onCreate
+[file] stat /data/app/~~8oGmfFBHnxs8OJL6qaMCGw==/com.XFT.Kernel-RebHR5nMAkgtwk9ZJ1rytg==/base.apk
+[file] stat /data/user/0/com.XFT.Kernel/shared_prefs/share_date_sp.xml
+[file] stat /data/app/~~8oGmfFBHnxs8OJL6qaMCGw==/com.XFT.Kernel-RebHR5nMAkgtwk9ZJ1rytg==/base.apk
+[load] System.loadLibrary(main)
+[load] FAILED Error: java.lang.UnsatisfiedLinkError: dlopen failed: library "libmain.so" not found
+[frida] done
