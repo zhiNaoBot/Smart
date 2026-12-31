@@ -25,16 +25,42 @@ pip install --quiet --break-system-packages frida frida-tools || true
 FV="$(python3 -c 'import frida;print(frida.__version__)' 2>/dev/null || true)"
 [ -z "$FV" ] && FV="17.32.3"
 log "frida $FV"
-curl -fL --retry 3 --max-time 300 -o work/frida-server.xz \
-  "https://github.com/frida/frida/releases/download/${FV}/frida-server-${FV}-android-x86_64.xz"
-xz -dc work/frida-server.xz > work/frida-server
+if [ ! -s work/frida-server ] || [ "$(cat work/frida-server.ver 2>/dev/null || true)" != "$FV" ]; then
+  curl -fL --retry 3 --max-time 300 -o work/frida-server.xz \
+    "https://github.com/frida/frida/releases/download/${FV}/frida-server-${FV}-android-x86_64.xz"
+  xz -dc work/frida-server.xz > work/frida-server
+  echo "$FV" > work/frida-server.ver
+fi
 adb push work/frida-server /data/local/tmp/frida-server >/dev/null
 adb shell chmod 755 /data/local/tmp/frida-server
-adb shell "pkill -f frida-server 2>/dev/null; /data/local/tmp/frida-server >/dev/null 2>&1 &" || true
-sleep 4
+adb shell "ls -l /data/local/tmp/frida-server" || true
+
+# 注意：不能用 pkill -f——整条命令行里带 frida-server 的 shell 自己也会被匹配，后面的启动命令直接被截断
+adb shell "pkill -x frida-server >/dev/null 2>&1; true" || true
+sleep 1
+adb shell "nohup /data/local/tmp/frida-server > /data/local/tmp/frida-server.log 2>&1 < /dev/null &" || true
+
+SERVER_UP=false
+for i in 1 2 3 4 5 6 7 8 9 10; do
+  sleep 2
+  if adb shell "ps -A | grep -q '[f]rida-server'"; then SERVER_UP=true; break; fi
+done
+if [ "$SERVER_UP" != "true" ]; then
+  log "nohup 方式没存活，换宿主机后台方式"
+  (adb shell /data/local/tmp/frida-server > work/frida-server.log 2>&1 &)
+  sleep 6
+  if adb shell "ps -A | grep -q '[f]rida-server'"; then SERVER_UP=true; fi
+fi
+log "frida-server alive=$SERVER_UP"
 adb shell "ps -A | grep frida" || true
+adb shell "tail -n 20 /data/local/tmp/frida-server.log 2>/dev/null" || true
 
 log "frida client: $(frida --version 2>/dev/null || echo none)"
+for i in 1 2 3 4 5 6 7 8; do
+  if timeout 25 frida-ps -U > work/out/frida-ps.txt 2>&1 && [ -s work/out/frida-ps.txt ]; then break; fi
+  sleep 3
+done
+log "frida-ps head: $(head -3 work/out/frida-ps.txt 2>/dev/null | tr '\n' ' ')"
 
 # ---------- 装 APK ----------
 INSTALLED=false
@@ -65,16 +91,16 @@ FRIDA_OUT="work/out/frida.log"
 if [ "$INSTALLED" = "true" ] && [ "$LAUNCH" = "true" ]; then
   log "spawn + hook: $PACKAGE"
   timeout $((DURATION + 25)) python3 scripts/run_frida.py "$PACKAGE" "$RESULT_JS" "$DURATION" > "$FRIDA_OUT" 2>&1 || true
-  if [ ! -s "$FRIDA_OUT" ]; then
-    log "python 方式无输出，回落 CLI"
+  if ! grep -q '\[frida\] script loaded' "$FRIDA_OUT" 2>/dev/null; then
+    log "python 方式未成功，回落 CLI"
     timeout "$DURATION" frida -U -f "$PACKAGE" -l "$RESULT_JS" -q -o "$FRIDA_OUT" 2>&1 || true
   fi
-  FRIDA_OK=true
+  if grep -q '\[frida\] script loaded' "$FRIDA_OUT" 2>/dev/null; then FRIDA_OK=true; fi
 else
   log "无包可装，跑 frida-ps 验证环境"
   frida-ps -U > work/out/frida-ps.txt 2>&1 || true
   frida -U -l "$RESULT_JS" -o "$FRIDA_OUT" -q -n "gadget" 2>/dev/null || true
-  if [ -s work/out/frida-ps.txt ]; then FRIDA_OK=true; fi
+  if grep -q 'PID' work/out/frida-ps.txt 2>/dev/null; then FRIDA_OK=true; fi
 fi
 
 # logcat
