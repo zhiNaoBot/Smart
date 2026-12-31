@@ -1,0 +1,8 @@
+[frida] connect device, package=com.apklab.target duration=25s
+[frida] device ok: Device(id='emulator-5554', name='Android Emulator 5554', dtype='usb')
+[frida] spawned pid=5467
+[frida] script loaded
+[probe] Java bridge OK
+[probe] loaded classes: 15745
+[probe] sample: android.content.pm.AndroidTestBaseUpdater,com.android.ims.internal.ContactNumberUtils,com.android.ims.-$$Lambda$RcsFeatureManager$1$rqTeBEm8F07p5ImfcN8N4QYwh9I,com.android.service.ims.presence.PresenceSubscriber,com.android.ims.-$$Lambda$szO0o3matefQqo-6NB-dzsr9eCw,com.android.ims.IFeatureConnector,com.android.ims.-$$Lambda$Yf9ItD61a0081yP58kECLYe-Vgo,com.android.ims.-$$Lambda$FeatureConnection$1$mBhvGbWAn00v-dYBusl3SIaffZ8,com.android.ims.RcsPresenceInfo$ServiceState,com.android.ims.RcsPresenceInfo,com.android.ims.internal.-$$Lambda$VideoPauseTracker$s27lPMyD4hPTfNQr9bbkfdTbLK8,com.android.ims.RcsFeatureConnection,com.android.service.ims.presence.ContactCapabilityResponse,com.android.ims.ImsManager$ImsExecutorFactory,com.android.service.ims.presence.PresencePublication$PublishRequest,com.android.ims.internal.ImsStreamMediaSession,com.android.ims.RcsFeatureManager$RcsFeatureCallbacks,com.android.ims.-$$Lambda$RcsFeatureManager$1$XFrzL5DP4wEdQYhQtAjXU4botXs,com.android.ims.-$$Lambda$FeatureConnector$1$Fr-H9dx1qByyvlwkxmZ3PK1oz7w,com.android.ims.ImsEcbm$ImsEcbmListenerProxy
+[frida] done
