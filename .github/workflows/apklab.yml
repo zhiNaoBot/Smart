@@ -93,6 +93,11 @@ jobs:
           name: apklab-${{ inputs.task_id }}-analyze
           path: work/out
 
+      - name: 开放 KVM 权限
+        run: |
+          sudo chmod 666 /dev/kvm
+          ls -l /dev/kvm
+
       - name: 起模拟器并跑 frida
         uses: reactivecircus/android-emulator-runner@v2
         with:
