@@ -42,17 +42,31 @@
     "app.apk",
     "badging.txt",
     "certs.txt",
+    "dynamic.json",
+    "frida.log",
     "inject.json",
     "injected.apk",
     "injected.apk.idsig",
+    "logcat.txt",
     "package.txt",
+    "result.json",
     "static.json"
   ],
-  "stage": "analyze",
-  "updated_at": "2026-12-31T16:34:35Z",
-  "artifact": "apklab-test-0006-analyze",
+  "stage": "dynamic",
+  "updated_at": "2026-12-31T16:37:21Z",
+  "artifact": "apklab-test-0006-dynamic",
   "downloads": [
     "injected.apk",
-    "static.json"
-  ]
+    "frida.log",
+    "static.json",
+    "dynamic.json"
+  ],
+  "dynamic": {
+    "task_id": "test-0006",
+    "package": "com.apklab.target",
+    "installed": true,
+    "frida_ran": true,
+    "frida_log": "[frida] connect device, package=com.apklab.target duration=25s\nTraceback (most recent call last):\n  File \"/home/runner/work/Smart/Smart/scripts/run_frida.py\", line 43, in <module>\n    sys.exit(main())\n             ~~~~^^\n  File \"/home/runner/work/Smart/Smart/scripts/run_frida.py\", line 16, in main\n    pid = device.spawn([pkg])\n  File \"/home/runner/.local/lib/python3.14/site-packages/frida/__init__.py\", line 654, in spawn\n    return _invoke(self._impl.spawn, (program, options, ))\n  File \"/home/runner/.local/lib/python3.14/site-packages/frida/__init__.py\", line 240, in _invoke\n    raise error\nfrida.NotSupportedError: need Gadget to attach on jailed Android; its default location is: /home/runner/.cache/frida/gadget-android-arm64.so\n",
+    "frida_ps": ""
+  }
 }
