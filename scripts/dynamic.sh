@@ -85,6 +85,17 @@ if [ -s work/out/app.apk ]; then
   log "installed=$INSTALLED package=$PACKAGE"
 fi
 
+# ---------- 授权（悬浮窗 / 存储），通用 ----------
+if [ -n "${PACKAGE}" ]; then
+  adb shell "appops set ${PACKAGE} SYSTEM_ALERT_WINDOW allow" >/dev/null 2>&1 || true
+  adb shell "appops set ${PACKAGE} MANAGE_EXTERNAL_STORAGE allow" >/dev/null 2>&1 || true
+  adb shell "pm grant ${PACKAGE} android.permission.WRITE_EXTERNAL_STORAGE" >/dev/null 2>&1 || true
+  adb shell "pm grant ${PACKAGE} android.permission.READ_EXTERNAL_STORAGE" >/dev/null 2>&1 || true
+fi
+# 后台定时截屏（frida 跑的同时）
+( for i in 1 2 3 4 5 6 7 8; do sleep 8; adb exec-out screencap -p > "work/out/screen${i}.png" 2>/dev/null; done ) &
+SHOT_PID=$!
+
 # ---------- 跑 frida ----------
 RESULT_JS="work/script.js"
 if [ ! -s "$RESULT_JS" ] && [ -s "jobs/${TASK_ID}/script.js" ]; then
