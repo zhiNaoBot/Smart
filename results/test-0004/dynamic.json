@@ -1,0 +1,8 @@
+{
+  "task_id": "test-0004",
+  "package": "com.apklab.target",
+  "installed": true,
+  "frida_ran": true,
+  "frida_log": "",
+  "frida_ps": ""
+}
