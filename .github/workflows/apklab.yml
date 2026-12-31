@@ -58,7 +58,10 @@ jobs:
         env:
           TASK_ID: ${{ inputs.task_id }}
           STAGE: analyze
-        run: python3 scripts/report.py
+        run: |
+          python3 scripts/report.py
+          mkdir -p work/out
+          cp "results/${TASK_ID}.json" work/out/result.json || echo '{}' > work/out/result.json
 
       - name: 上传产物
         uses: actions/upload-artifact@v4
@@ -84,6 +87,7 @@ jobs:
           ls -l /dev/kvm || echo "NO_KVM"
 
       - name: 下载上一步产物
+        continue-on-error: true
         uses: actions/download-artifact@v4
         with:
           name: apklab-${{ inputs.task_id }}-analyze
