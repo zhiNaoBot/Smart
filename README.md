@@ -5,6 +5,25 @@
 
 仓库：`zhiNaoBot/Smart`　分支：`main`　工作流：`.github/workflows/apklab.yml`
 
+**状态：全链路已实测通过**（static · inject · run · probe 都验证过，含 2 个任务并发跑通）。
+验证样例：`results/test-0010.json` / `test-0011.json`（注入版）/ `test-0013.json` / `test-0014.json`
+— `frida_log` 里有 `[hook] checkLicense() intercepted -> return true`，说明 hook 真的挂上并生效了。
+
+### 最省事的调法：直接用客户端
+
+`tools/apklab_client.py`（零依赖，urllib）：
+
+```bash
+export APKLAB_TOKEN=ghp_xxx
+python3 tools/apklab_client.py run <task_id> --apk app.apk --script hook.js --mode run --duration 25
+python3 tools/apklab_client.py status <task_id>
+python3 tools/apklab_client.py wait <task_id>
+```
+
+`run` 会做完全套：传 script.js → 传 APK → 写 task.json → 触发 workflow → 等结果 → 打印结果 JSON。
+脚本里也可以 `import apklab_client` 直接调 `submit()/wait()/status()/download()`。
+完整对接说明见 `docs/INTEGRATION.md`。
+
 ---
 
 ## 机器人怎么调（全部是 GitHub REST API）
@@ -93,10 +112,30 @@ task_id 规则：3~40 位 小写字母/数字/横线，例如 `t-20261231-a1b2`
 |---|---|---|
 | `static` | apktool 解包、包名/版本/权限/签名/Activity/Service/so/类名/关键字命中 | 1~2 分钟 |
 | `inject` | static + frida-gadget 注入 + 重签名，产出 `injected.apk`（免 root 可装） | 2~3 分钟 |
-| `run` | static + 起模拟器，adb root → frida-server → 装 APK → spawn 跑 frida 脚本 → 抓 logcat | 6~10 分钟 |
+| `run` | static + 起模拟器，adb root → frida-server → 装 APK → spawn 跑 frida 脚本 → 抓 logcat | 5~8 分钟 |
 | `probe` | 只起模拟器验证 frida 环境（自检用） | 4~6 分钟 |
 
 `run` 模式里 frida 脚本来自 `jobs/{task_id}/script.js`（没有就用默认探测脚本：打印 Java bridge 和 loaded classes）。
+
+**脚本写法注意**：frida 17 把 Java bridge 从核心里拆出去了（裸写 `Java.perform` 会报 `Java is not defined`）。
+工作流会自动用 frida-compile 把 `frida-java-bridge` 打进你的脚本再跑，所以任务里的 `script.js`
+按老写法直接写 `Java.perform(function(){ ... })` 就行，不用自己打包；脚本里已经 import 了 frida-java-bridge 的也不会重复打。
+
+**已验证的输出形状**（`results/<task_id>.json` → `dynamic.frida_log`）：
+
+```
+[frida] connect device, package=com.apklab.target duration=25s
+[frida] device ok: Device(id='emulator-5554', name='Android Emulator 5554', dtype='usb')
+[frida] spawned pid=5168
+[frida] script loaded
+[hook] frida attached, installing hooks
+[hook] hooks installed OK
+[hook] checkLicense() intercepted -> return true
+[frida] done
+```
+
+- `dynamic.frida_ran` 只有脚本真的 load 成功才为 `true`。
+- 自己 `console.log(...)` 的输出会进 `frida_log`（带 `[hook]` 前缀那种）。
 
 ---
 
