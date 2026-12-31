@@ -1,0 +1,6 @@
+[frida] connect device, package=com.apklab.target duration=25s
+[frida] device ok: Device(id='emulator-5554', name='Android Emulator 5554', dtype='usb')
+[frida] spawned pid=4824
+[frida-msg] {"type": "error", "description": "ReferenceError: 'Java' is not defined", "stack": "ReferenceError: 'Java' is not defined\n    at <eval> (/script1.js:1:1)", "fileName": "/script1.js", "lineNumber": 1, "columnNumber": 1}
+[frida] script loaded
+[frida] done
