@@ -1,0 +1,8 @@
+[frida] connect device, package=com.apklab.target duration=30s
+[frida] device ok: Device(id='emulator-5554', name='Android Emulator 5554', dtype='usb')
+[frida] spawned pid=5152
+[frida] script loaded
+[hook] frida attached, installing hooks
+[hook] hooks installed OK
+[hook] checkLicense() intercepted -> return true
+[frida] done
