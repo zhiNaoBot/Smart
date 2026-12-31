@@ -101,8 +101,9 @@ if __name__ == "__main__":
     if cmd == "run":
         apk = opt("--apk"); mode = opt("--mode", "run"); script = opt("--script")
         dur = int(opt("--duration", "25")); pkg = opt("--package", "")
+        inj = "--inject" in args
         sc = open(script).read() if script else None
-        submit(task_id, apk=apk, script=sc, mode=mode, package=pkg, duration=dur)
+        submit(task_id, apk=apk, script=sc, mode=mode, package=pkg, duration=dur, inject=inj)
         print("已提交，等待结果...")
         r = wait(task_id)
         print(json.dumps(r, ensure_ascii=False, indent=2)[:4000])

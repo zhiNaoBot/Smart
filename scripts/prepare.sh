@@ -76,8 +76,8 @@ if [ "$MODE" != "probe" ]; then
     exit 2
   fi
   # 文件头像 zip 吗
-  if ! file work/app.apk | grep -qi zip; then
-    echo "下载到的不是 APK/zip 文件"
+  if ! python3 -c "import sys; d=open('work/app.apk','rb').read(2); sys.exit(0 if d==b'PK' else 1)"; then
+    echo "下载到的不是 ZIP/APK 文件（文件头不对）"
     exit 2
   fi
   ls -lh work/app.apk
