@@ -93,11 +93,11 @@ res["artifact"] = f"apklab-{TASK_ID}-{STAGE}"
 os.makedirs(f"results/{TASK_ID}", exist_ok=True)
 
 # 关键产物放 results/<task_id>/ 下，机器人一次 GET 就能取
-for f in ("injected.apk", "frida.log", "static.json", "dynamic.json", "screen1.png", "screen2.png", "screen3.png", "screen4.png", "screen5.png", "screen6.png"):
+for f in ("injected.apk", "frida.log", "static.json", "dynamic.json", "logcat.txt", "screen1.png", "screen2.png", "screen3.png", "screen4.png", "screen5.png", "screen6.png"):
     p = f"work/out/{f}"
     if os.path.exists(p):
         put_file(f"results/{TASK_ID}/{f}", open(p, "rb").read())
-res["downloads"] = [f for f in ("injected.apk", "frida.log", "static.json", "dynamic.json", "screen1.png", "screen2.png", "screen3.png", "screen4.png", "screen5.png", "screen6.png")
+res["downloads"] = [f for f in ("injected.apk", "frida.log", "static.json", "dynamic.json", "logcat.txt", "screen1.png", "screen2.png", "screen3.png", "screen4.png", "screen5.png", "screen6.png")
                     if os.path.exists(f"work/out/{f}")]
 
 ok = put_file(f"results/{TASK_ID}.json", json.dumps(res, ensure_ascii=False, indent=2).encode())

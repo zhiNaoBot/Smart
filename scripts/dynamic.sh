@@ -161,7 +161,7 @@ else
 fi
 
 # logcat
-adb logcat -d -t 400 > work/out/logcat.txt 2>/dev/null || true
+adb logcat -d -t 1500 > work/out/logcat.txt 2>/dev/null || true
 
 # ---------- 汇总 ----------
 python3 - "$TASK_ID" "$PACKAGE" "$INSTALLED" "$FRIDA_OK" <<'PY'
@@ -170,7 +170,7 @@ task_id, pkg, installed, frida_ok = sys.argv[1:5]
 d = {"task_id": task_id, "package": pkg,
      "installed": installed == "true",
      "frida_ran": frida_ok == "true", "frida_log": "", "frida_ps": ""}
-for f, k in (("work/out/frida.log", "frida_log"), ("work/out/frida-ps.txt", "frida_ps")):
+for f, k in (("work/out/frida.log", "frida_log"), ("work/out/frida-ps.txt", "frida_ps"), ("work/out/logcat.txt", "logcat")):
     if os.path.exists(f):
         d[k] = open(f, encoding="utf-8", errors="ignore").read()[:20000]
 json.dump(d, open("work/out/dynamic.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
