@@ -1,0 +1,17 @@
+[frida] connect device, package=com.XFT.Kernel duration=60s
+[frida] device ok: Device(id='emulator-5554', name='Android Emulator 5554', dtype='usb')
+[frida] spawned pid=4865
+[frida] script loaded
+[ana] script start
+[ana] MainActivity hooked
+[ana] auto clicker armed
+[file] open /data/app/~~-Y6QtdV-zUQ6yhRteDfh0Q==/com.XFT.Kernel-ILrC7k-GSB9jlC9Z1rv3pQ==/base.apk
+[file] stat /data/app/~~-Y6QtdV-zUQ6yhRteDfh0Q==/com.XFT.Kernel-ILrC7k-GSB9jlC9Z1rv3pQ==/base.apk
+[file] stat /data/app/~~-Y6QtdV-zUQ6yhRteDfh0Q==/com.XFT.Kernel-ILrC7k-GSB9jlC9Z1rv3pQ==/base.apk
+[file] stat /data/app/~~-Y6QtdV-zUQ6yhRteDfh0Q==/com.XFT.Kernel-ILrC7k-GSB9jlC9Z1rv3pQ==/base.apk
+[file] stat /data/app/~~-Y6QtdV-zUQ6yhRteDfh0Q==/com.XFT.Kernel-ILrC7k-GSB9jlC9Z1rv3pQ==/base.apk
+[MA] onCreate
+[file] stat /data/app/~~-Y6QtdV-zUQ6yhRteDfh0Q==/com.XFT.Kernel-ILrC7k-GSB9jlC9Z1rv3pQ==/base.apk
+[file] stat /data/user/0/com.XFT.Kernel/shared_prefs/share_date_sp.xml
+[dialog] AlertDialog.show
+[frida] done
