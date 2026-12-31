@@ -1,10 +1,57 @@
 #!/usr/bin/env python3
-"""汇总 work/out/*.json -> results/<task_id>.json 并 commit 回仓库。"""
-import json, os, subprocess, sys, glob
+"""汇总 work/out/*.json -> results/<task_id>.json，用 GitHub API 直接写回仓库（不走 git，避免冲突）。"""
+import base64, json, os, sys, glob, time
+import urllib.request, urllib.error
 
 TASK_ID = os.environ.get("TASK_ID", "")
 STAGE = os.environ.get("STAGE", "analyze")
-RUN_URL = os.environ.get("GITHUB_SERVER_URL", "https://github.com") + "/" + os.environ.get("GITHUB_REPOSITORY", "") + "/actions/runs/" + os.environ.get("GITHUB_RUN_ID", "")
+TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN", "")
+REPO = os.environ.get("GITHUB_REPOSITORY", "zhiNaoBot/Smart")
+BRANCH = os.environ.get("GITHUB_REF_NAME", "main") or "main"
+RUN_URL = f"https://github.com/{REPO}/actions/runs/{os.environ.get('GITHUB_RUN_ID', '')}"
+API = "https://api.github.com"
+
+def api(method, path, body=None):
+    url = API + path
+    data = json.dumps(body).encode() if body is not None else None
+    req = urllib.request.Request(url, data=data, method=method)
+    req.add_header("Authorization", f"Bearer {TOKEN}")
+    req.add_header("Accept", "application/vnd.github+json")
+    req.add_header("User-Agent", "apklab-report")
+    if data:
+        req.add_header("Content-Type", "application/json")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return r.status, r.read()
+    except urllib.error.HTTPError as e:
+        return e.code, e.read()
+
+def get_json(path):
+    st, body = api("GET", f"/repos/{REPO}/contents/{path}?ref={BRANCH}")
+    if st != 200:
+        return None, None
+    d = json.loads(body)
+    return json.loads(base64.b64decode(d["content"]).decode("utf-8", "replace")), d.get("sha")
+
+def put_file(path, data: bytes, message=""):
+    st, body = api("GET", f"/repos/{REPO}/contents/{path}?ref={BRANCH}")
+    sha = None
+    if st == 200:
+        try:
+            sha = json.loads(body).get("sha")
+        except Exception:
+            pass
+    payload = {"message": message or f"apklab {TASK_ID} {path}", "branch": BRANCH,
+               "content": base64.b64encode(data).decode()}
+    if sha:
+        payload["sha"] = sha
+    for attempt in range(3):
+        st, body = api("PUT", f"/repos/{REPO}/contents/{path}", payload)
+        if st in (200, 201):
+            return True
+        print(f"put {path} 失败 {st}: {body[:200]}")
+        time.sleep(2)
+    return False
 
 def load(p):
     try:
@@ -12,59 +59,30 @@ def load(p):
     except Exception:
         return {}
 
-res_path = f"results/{TASK_ID}.json"
-os.makedirs("results", exist_ok=True)
-res = load(res_path) if os.path.exists(res_path) else {}
+res = get_json(f"results/{TASK_ID}.json")[0] or {}
 res.setdefault("task_id", TASK_ID)
-res.setdefault("run_url", RUN_URL)
+res["run_url"] = RUN_URL
 
-static = load("work/out/static.json")
-if static:
-    res["static"] = static
-inject = load("work/out/inject.json")
-if inject:
-    res["inject"] = inject
-dynamic = load("work/out/dynamic.json")
-if dynamic:
-    res["dynamic"] = dynamic
+for name, key in (("static.json", "static"), ("inject.json", "inject"), ("dynamic.json", "dynamic")):
+    d = load(f"work/out/{name}")
+    if d:
+        res[key] = d
 
 files = sorted(os.path.relpath(p, "work/out") for p in glob.glob("work/out/**/*", recursive=True) if os.path.isfile(p))
 res["files"] = files
 res["stage"] = STAGE
-res["updated_at"] = subprocess.check_output(["date", "-u", "+%Y-%m-%dT%H:%M:%SZ"]).decode().strip()
+res["updated_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
 res["artifact"] = f"apklab-{TASK_ID}-{STAGE}"
 
-# 关键产物直接放 results/<task_id>/ 下，机器人一次 GET 就能取
-import shutil
 os.makedirs(f"results/{TASK_ID}", exist_ok=True)
+
+# 关键产物放 results/<task_id>/ 下，机器人一次 GET 就能取
 for f in ("injected.apk", "frida.log", "static.json", "dynamic.json"):
     p = f"work/out/{f}"
     if os.path.exists(p):
-        shutil.copy(p, f"results/{TASK_ID}/{f}")
+        put_file(f"results/{TASK_ID}/{f}", open(p, "rb").read())
 res["downloads"] = [f for f in ("injected.apk", "frida.log", "static.json", "dynamic.json")
-                    if os.path.exists(f"results/{TASK_ID}/{f}")]
+                    if os.path.exists(f"work/out/{f}")]
 
-open(res_path, "w", encoding="utf-8").write(json.dumps(res, ensure_ascii=False, indent=2))
-print(f"结果写入 {res_path}: files={files}")
-
-# commit + push
-def run(*args):
-    return subprocess.run(args, check=False, capture_output=True, text=True)
-
-run("git", "config", "user.email", "apklab@users.noreply.github.com")
-run("git", "config", "user.name", "apklab")
-run("git", "add", "-A", "results")
-st = run("git", "status", "--porcelain")
-if not st.stdout.strip():
-    print("没有变更需要提交")
-    sys.exit(0)
-run("git", "commit", "-m", f"result: {TASK_ID} ({STAGE})")
-for i in range(3):
-    r = run("git", "push")
-    if r.returncode == 0:
-        print("已推送到仓库")
-        break
-    print("push 失败，重试:", r.stderr[-300:])
-    run("git", "pull", "--rebase", "--autostash")
-else:
-    print("push 最终失败:", r.stderr[-300:])
+ok = put_file(f"results/{TASK_ID}.json", json.dumps(res, ensure_ascii=False, indent=2).encode())
+print("结果写入", f"results/{TASK_ID}.json", "OK" if ok else "失败")

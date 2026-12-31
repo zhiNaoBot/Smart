@@ -58,6 +58,7 @@ jobs:
         env:
           TASK_ID: ${{ inputs.task_id }}
           STAGE: analyze
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 scripts/report.py
           mkdir -p work/out
@@ -117,6 +118,7 @@ jobs:
         env:
           TASK_ID: ${{ inputs.task_id }}
           STAGE: dynamic
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/report.py
 
       - name: 上传产物
