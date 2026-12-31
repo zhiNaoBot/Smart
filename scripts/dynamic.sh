@@ -158,6 +158,7 @@ PY
 
 if [ "$INSTALLED" = "true" ] && [ "$LAUNCH" = "true" ]; then
   log "spawn + hook: $PACKAGE"
+  adb logcat -c >/dev/null 2>&1 || true
   timeout $((DURATION + 25)) python3 scripts/run_frida.py "$PACKAGE" "$RUN_JS" "$DURATION" > "$FRIDA_OUT" 2>&1 &
   FRIDA_BG=$!
   sleep 7
@@ -184,8 +185,16 @@ else
   if grep -q 'PID' work/out/frida-ps.txt 2>/dev/null; then FRIDA_OK=true; fi
 fi
 
-# logcat
-adb logcat -d -t 1500 > work/out/logcat.txt 2>/dev/null || true
+# logcat（清过之后整段抓，只留关键行，避免太大）
+adb logcat -d -v time 2>/dev/null | grep -E "XFT|AndroidRuntime|FATAL|ActivityTaskManager|DEBUG|libmain|Unsatisfied|native.bridge|crash" | tail -n 1200 > work/out/logcat.txt || true
+{
+  echo "--- props ---"
+  adb shell getprop ro.product.cpu.abi 2>/dev/null
+  adb shell getprop ro.dalvik.vm.native.bridge 2>/dev/null
+  adb shell ls /system/lib64/ 2>/dev/null | grep -i -E "houdini|ndk_translation" 
+  echo "--- crash log ---"
+  adb shell "dumpsys dropbox --print 2>/dev/null | tail -c 3000" 2>/dev/null
+} >> work/out/logcat.txt 2>&1
 
 # ---------- 汇总 ----------
 python3 - "$TASK_ID" "$PACKAGE" "$INSTALLED" "$FRIDA_OK" <<'PY'
