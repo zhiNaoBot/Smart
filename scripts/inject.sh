@@ -4,7 +4,7 @@ set -euo pipefail
 mkdir -p work/out work/inj
 
 rm -rf work/inj
-apktool d -f -q work/app.apk -o work/inj
+java -jar "${APKTOOL_JAR:-/usr/local/bin/apktool.jar}" d -f -q work/app.apk -o work/inj
 
 # ---- frida 版本 ----
 FV="$(curl -s --max-time 30 https://api.github.com/repos/frida/frida/releases/latest | sed -n 's/.*"tag_name": *"\([^"]*\)".*/\1/p' | head -1)"
@@ -78,7 +78,7 @@ print("Manifest 已改写 -> com.apklab.GadgetApp")
 PY
 
 # ---- 回编译 ----
-apktool b work/inj -o work/unsigned.apk
+java -jar "${APKTOOL_JAR:-/usr/local/bin/apktool.jar}" b work/inj -o work/unsigned.apk
 
 # ---- 对齐 + 签名 ----
 [ -f work/lab.keystore ] || keytool -genkeypair -v -keystore work/lab.keystore \

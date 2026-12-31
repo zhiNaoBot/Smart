@@ -4,7 +4,7 @@ set -euo pipefail
 mkdir -p work/out work/dec
 
 echo "== 解包 =="
-apktool d -f -q work/app.apk -o work/dec || true
+java -jar "${APKTOOL_JAR:-/usr/local/bin/apktool.jar}" d -f -q work/app.apk -o work/dec || true
 
 echo "== aapt2 badging =="
 aapt2 dump badging work/app.apk > work/out/badging.txt 2>/dev/null || true
