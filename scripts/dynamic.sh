@@ -188,6 +188,9 @@ fi
 # logcat（清过之后整段抓，只留关键行，避免太大）
 adb logcat -d -v time 2>/dev/null | grep -E "XFT|AndroidRuntime|FATAL|ActivityTaskManager|DEBUG|libmain|Unsatisfied|native.bridge|crash" | tail -n 1200 > work/out/logcat.txt || true
 {
+  echo "--- pkg abi ---"
+  adb shell "dumpsys package ${PACKAGE} | grep -iE 'primaryCpuAbi|secondaryCpuAbi|nativeLibrary|codePath='" 2>/dev/null | head -8
+  adb shell "ls -la /data/app/*/${PACKAGE}*/lib/ 2>/dev/null; ls -la /data/app/*/${PACKAGE}*/lib/*/ 2>/dev/null" 2>/dev/null | head -10
   echo "--- props ---"
   echo -n "abi64="; adb shell getprop ro.product.cpu.abi 2>/dev/null
   echo -n "abilist="; adb shell getprop ro.product.cpu.abilist 2>/dev/null
