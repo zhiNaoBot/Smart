@@ -65,7 +65,11 @@ FRIDA_OUT="work/out/frida.log"
 
 if [ "$INSTALLED" = "true" ] && [ "$LAUNCH" = "true" ]; then
   log "spawn + hook: $PACKAGE"
-  timeout "$DURATION" frida -U -f "$PACKAGE" -l "$RESULT_JS" --no-pause -o "$FRIDA_OUT" -q || true
+  timeout $((DURATION + 25)) python3 scripts/run_frida.py "$PACKAGE" "$RESULT_JS" "$DURATION" > "$FRIDA_OUT" 2>&1 || true
+  if [ ! -s "$FRIDA_OUT" ]; then
+    log "python 方式无输出，回落 CLI"
+    timeout "$DURATION" frida -U -f "$PACKAGE" -l "$RESULT_JS" -q -o "$FRIDA_OUT" 2>&1 || true
+  fi
   FRIDA_OK=true
 else
   log "无包可装，跑 frida-ps 验证环境"
