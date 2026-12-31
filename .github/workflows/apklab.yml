@@ -34,6 +34,9 @@ jobs:
           python3 -c "import requests" 2>/dev/null || pip install --quiet --break-system-packages requests
           sudo curl -fsSL -o /usr/local/bin/apktool.jar https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar
           echo "APKTOOL_JAR=/usr/local/bin/apktool.jar" >> $GITHUB_ENV
+          BT=$(ls -d $ANDROID_HOME/build-tools/* 2>/dev/null | tail -1)
+          echo "build-tools: $BT"
+          echo "$BT" >> $GITHUB_PATH
           java -jar /usr/local/bin/apktool.jar --version || true
           java -version || true
 
