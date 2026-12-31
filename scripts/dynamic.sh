@@ -84,22 +84,48 @@ Java.perform(function () {
 JS
 fi
 
+# ---------- frida 17 需要把 Java bridge 打进脚本 ----------
+RUN_JS="$RESULT_JS"
+if command -v npm >/dev/null 2>&1; then
+  log "打包 frida 脚本（Java bridge）..."
+  mkdir -p work/jsbuild
+  (cd work/jsbuild && npm init -y >/dev/null 2>&1 && npm install --silent --no-audit --no-fund frida-compile frida-java-bridge >/dev/null 2>&1) || true
+  if [ ! -x work/jsbuild/node_modules/.bin/frida-compile ]; then
+    (cd work/jsbuild && npm install --silent --no-audit --no-fund frida-compile frida-java-bridge >/dev/null 2>&1) || true
+  fi
+  if [ -x work/jsbuild/node_modules/.bin/frida-compile ]; then
+    {
+      if ! grep -q 'frida-java-bridge' "$RESULT_JS"; then
+        printf 'import Java from "frida-java-bridge";\nglobalThis.Java = Java;\n'
+      fi
+      cat "$RESULT_JS"
+      printf '\n'
+    } > work/jsbuild/entry.js
+    if (cd work/jsbuild && ./node_modules/.bin/frida-compile entry.js -o ../script.bundle.js >/dev/null 2>&1) && [ -s work/script.bundle.js ]; then
+      RUN_JS="work/script.bundle.js"
+      log "打包完成 $(stat -c%s work/script.bundle.js) bytes"
+    else
+      log "打包失败，回落原脚本"
+    fi
+  fi
+fi
+
 FRIDA_OK=false
 FRIDA_OUT="work/out/frida.log"
 : > "$FRIDA_OUT"
 
 if [ "$INSTALLED" = "true" ] && [ "$LAUNCH" = "true" ]; then
   log "spawn + hook: $PACKAGE"
-  timeout $((DURATION + 25)) python3 scripts/run_frida.py "$PACKAGE" "$RESULT_JS" "$DURATION" > "$FRIDA_OUT" 2>&1 || true
+  timeout $((DURATION + 25)) python3 scripts/run_frida.py "$PACKAGE" "$RUN_JS" "$DURATION" > "$FRIDA_OUT" 2>&1 || true
   if ! grep -q '\[frida\] script loaded' "$FRIDA_OUT" 2>/dev/null; then
     log "python 方式未成功，回落 CLI"
-    timeout "$DURATION" frida -U -f "$PACKAGE" -l "$RESULT_JS" -q -o "$FRIDA_OUT" 2>&1 || true
+    timeout "$DURATION" frida -U -f "$PACKAGE" -l "$RUN_JS" -q -o "$FRIDA_OUT" 2>&1 || true
   fi
   if grep -q '\[frida\] script loaded' "$FRIDA_OUT" 2>/dev/null; then FRIDA_OK=true; fi
 else
   log "无包可装，跑 frida-ps 验证环境"
   frida-ps -U > work/out/frida-ps.txt 2>&1 || true
-  frida -U -l "$RESULT_JS" -o "$FRIDA_OUT" -q -n "gadget" 2>/dev/null || true
+  frida -U -l "$RUN_JS" -o "$FRIDA_OUT" -q -n "gadget" 2>/dev/null || true
   if grep -q 'PID' work/out/frida-ps.txt 2>/dev/null; then FRIDA_OK=true; fi
 fi
 
