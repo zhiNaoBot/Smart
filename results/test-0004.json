@@ -42,17 +42,31 @@
     "app.apk",
     "badging.txt",
     "certs.txt",
+    "dynamic.json",
+    "frida.log",
     "inject.json",
     "injected.apk",
     "injected.apk.idsig",
+    "logcat.txt",
     "package.txt",
+    "result.json",
     "static.json"
   ],
-  "stage": "analyze",
-  "updated_at": "2026-12-31T16:22:27Z",
-  "artifact": "apklab-test-0004-analyze",
+  "stage": "dynamic",
+  "updated_at": "2026-12-31T16:24:42Z",
+  "artifact": "apklab-test-0004-dynamic",
   "downloads": [
     "injected.apk",
-    "static.json"
-  ]
+    "frida.log",
+    "static.json",
+    "dynamic.json"
+  ],
+  "dynamic": {
+    "task_id": "test-0004",
+    "package": "com.apklab.target",
+    "installed": true,
+    "frida_ran": true,
+    "frida_log": "",
+    "frida_ps": ""
+  }
 }
