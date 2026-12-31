@@ -1,0 +1,9 @@
+{
+  "task_id": "probe-0004",
+  "run_url": "https://github.com/zhiNaoBot/Smart/actions/runs/52993533971",
+  "files": [],
+  "stage": "analyze",
+  "updated_at": "2026-12-31T15:47:43Z",
+  "artifact": "apklab-probe-0004-analyze",
+  "downloads": []
+}
