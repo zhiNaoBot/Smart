@@ -34,6 +34,16 @@ res["stage"] = STAGE
 res["updated_at"] = subprocess.check_output(["date", "-u", "+%Y-%m-%dT%H:%M:%SZ"]).decode().strip()
 res["artifact"] = f"apklab-{TASK_ID}-{STAGE}"
 
+# 关键产物直接放 results/<task_id>/ 下，机器人一次 GET 就能取
+import shutil
+os.makedirs(f"results/{TASK_ID}", exist_ok=True)
+for f in ("injected.apk", "frida.log", "static.json", "dynamic.json"):
+    p = f"work/out/{f}"
+    if os.path.exists(p):
+        shutil.copy(p, f"results/{TASK_ID}/{f}")
+res["downloads"] = [f for f in ("injected.apk", "frida.log", "static.json", "dynamic.json")
+                    if os.path.exists(f"results/{TASK_ID}/{f}")]
+
 open(res_path, "w", encoding="utf-8").write(json.dumps(res, ensure_ascii=False, indent=2))
 print(f"结果写入 {res_path}: files={files}")
 
@@ -43,7 +53,7 @@ def run(*args):
 
 run("git", "config", "user.email", "apklab@users.noreply.github.com")
 run("git", "config", "user.name", "apklab")
-run("git", "add", "-A", "results", "work/out" if os.path.exists("work/out") else "results")
+run("git", "add", "-A", "results")
 st = run("git", "status", "--porcelain")
 if not st.stdout.strip():
     print("没有变更需要提交")

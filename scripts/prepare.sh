@@ -14,7 +14,6 @@ fi
 TASK_JSON="jobs/${TASK_ID}/task.json"
 if [ ! -s "$TASK_JSON" ]; then
   echo "没有找到 jobs/${TASK_ID}/task.json，用默认任务"
-  echo '{}' > "$TASK_JSON"
   mkdir -p "jobs/${TASK_ID}"
   echo '{}' > "$TASK_JSON"
 fi
