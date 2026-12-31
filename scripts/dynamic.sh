@@ -196,6 +196,7 @@ adb logcat -d -v time 2>/dev/null | grep -E "XFT|AndroidRuntime|FATAL|ActivityTa
   echo -n "abilist="; adb shell getprop ro.product.cpu.abilist 2>/dev/null
   echo -n "bridge="; adb shell getprop ro.dalvik.vm.native.bridge 2>/dev/null
   echo -n "b64list="; adb shell getprop ro.product.cpu.abilist64 2>/dev/null
+  adb shell "getprop | grep -iE 'bridge|isa\.|arm' | head -20" 2>/dev/null
 } >> work/out/logcat.txt 2>&1
 
 # ---------- 汇总 ----------
