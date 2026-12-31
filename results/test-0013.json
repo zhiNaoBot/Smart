@@ -1,0 +1,45 @@
+{
+  "task_id": "test-0013",
+  "run_url": "https://github.com/zhiNaoBot/Smart/actions/runs/53006802421",
+  "static": {
+    "package": "com.apklab.target",
+    "version": "1.0",
+    "sdk": [
+      "30"
+    ],
+    "permissions": [],
+    "application_class": ".MainActivity",
+    "activities": [
+      ".MainActivity"
+    ],
+    "services": [],
+    "receivers": [],
+    "launch_activity": ".MainActivity",
+    "native_libs": [],
+    "class_count": 1,
+    "classes_sample": [
+      "com.apklab.target.MainActivity"
+    ],
+    "keyword_hits": {
+      "check": 1,
+      "license": 1,
+      "pro": 1
+    },
+    "urls": [],
+    "certs": "V3.0 Signer: certificate DN: CN=test\nV3.0 Signer: certificate SHA-256 digest: a182f76690d6ad12499f61c90f2f287420e9327ed35117cf0ef47f4ebc3b0401\nV3.0 Signer: certificate SHA-1 digest: 85f546079c97185b79f7149de199bbfa8052d44b\nV3.0 Signer: certificate MD5 digest: 2e67dfcc72b66a26c635665206234f19\n"
+  },
+  "files": [
+    "app.apk",
+    "badging.txt",
+    "certs.txt",
+    "package.txt",
+    "script.js",
+    "static.json"
+  ],
+  "stage": "analyze",
+  "updated_at": "2026-12-31T17:17:19Z",
+  "artifact": "apklab-test-0013-analyze",
+  "downloads": [
+    "static.json"
+  ]
+}
