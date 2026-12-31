@@ -1,0 +1,588 @@
+12-31 18:23:06.571 E/GEL_DELAYED_EVENT_DEBUG( 4606): Failed delayed event dispatch, no dispatchers.
+12-31 18:23:09.895 I/ActivityManager(  492): Force stopping com.XFT.Kernel appid=10167 user=0: from pid 3788
+12-31 18:23:09.912 I/ActivityTaskManager(  492): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.XFT.Kernel cmp=com.XFT.Kernel/.MainActivity} from uid 0
+12-31 18:23:10.134 I/ActivityManager(  492): Start proc 4969:com.XFT.Kernel/u0a167 for pre-top-activity {com.XFT.Kernel/com.XFT.Kernel.MainActivity}
+12-31 18:23:10.174 I/com.XFT.Kernel( 4969): Late-enabling -Xcheck:jni
+12-31 18:23:10.191 I/com.XFT.Kernel( 4969): Unquickening 12 vdex files!
+12-31 18:23:10.211 W/com.XFT.Kernel( 4969): Unexpected CPU variant for X86 using defaults: x86_64
+12-31 18:23:10.790 W/PhenotypeToGsaConfigs( 2051): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-31 18:23:10.868 W/com.XFT.Kernel( 4969): type=1400 audit(0.0:47): avc: denied { setopt } for scontext=u:r:untrusted_app_29:s0:c167,c256,c512,c768 tcontext=u:r:su:s0 tclass=unix_stream_socket permissive=0 app=com.XFT.Kernel
+12-31 18:23:11.012 W/com.XFT.Kernel( 4969): type=1400 audit(0.0:48): avc: denied { ioctl } for path="/proc/4969/maps" dev="proc" ino=83217 ioctlcmd=0x6611 scontext=u:r:untrusted_app_29:s0:c167,c256,c512,c768 tcontext=u:r:untrusted_app_29:s0:c167,c256,c512,c768 tclass=file permissive=0 app=com.XFT.Kernel
+12-31 18:23:11.056 W/com.XFT.Kernel( 4969): type=1400 audit(0.0:49): avc: denied { setopt } for laddr=::ffff:127.0.0.1 lport=34925 faddr=::ffff:127.0.0.1 fport=55825 scontext=u:r:untrusted_app_29:s0:c167,c256,c512,c768 tcontext=u:r:su:s0 tclass=tcp_socket permissive=0 app=com.XFT.Kernel
+12-31 18:23:11.988 I/ActivityTaskManager(  492): START u0 {act=android.content.pm.action.REQUEST_PERMISSIONS pkg=com.google.android.permissioncontroller cmp=com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity (has extras)} from uid 10167
+12-31 18:23:12.330 V/GrantPermissionsActivity(  737): Permission grant result requestId=2474627585092992557 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.ACCESS_COARSE_LOCATION isImplicit=false result=1
+12-31 18:23:12.330 V/GrantPermissionsActivity(  737): Permission grant result requestId=2474627585092992557 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.ACCESS_FINE_LOCATION isImplicit=false result=1
+12-31 18:23:12.330 V/GrantPermissionsActivity(  737): Permission grant result requestId=2474627585092992557 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.ACCESS_COARSE_LOCATION isImplicit=false result=1
+12-31 18:23:12.349 V/GrantPermissionsActivity(  737): Permission grant result requestId=2474627585092992557 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
+12-31 18:23:12.349 V/GrantPermissionsActivity(  737): Permission grant result requestId=2474627585092992557 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.RECORD_AUDIO isImplicit=false result=1
+12-31 18:23:12.349 V/GrantPermissionsActivity(  737): Permission grant result requestId=2474627585092992557 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.RESTART_PACKAGES isImplicit=false result=1
+12-31 18:23:12.350 V/GrantPermissionsActivity(  737): Permission grant result requestId=2474627585092992557 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.REQUEST_COMPANION_RUN_IN_BACKGROUND isImplicit=false result=1
+12-31 18:23:12.350 V/GrantPermissionsActivity(  737): Permission grant result requestId=2474627585092992557 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS isImplicit=false result=1
+12-31 18:23:12.350 V/GrantPermissionsActivity(  737): Permission grant result requestId=2474627585092992557 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.SYSTEM_ALERT_WINDOW isImplicit=false result=1
+12-31 18:23:12.353 V/GrantPermissionsActivity(  737): Permission grant result requestId=2474627585092992557 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.WRITE_EXTERNAL_STORAGE isImplicit=false result=5
+12-31 18:23:12.355 V/GrantPermissionsActivity(  737): Permission grant result requestId=2474627585092992557 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
+12-31 18:23:12.728 W/system_server(  492): Long monitor contention with owner Binder:492_21 (4784) at void com.android.server.wm.TaskChangeNotificationController.forAllLocalListeners(com.android.server.wm.TaskChangeNotificationController$TaskStackConsumer, android.os.Message)(TaskChangeNotificationController.java:351) waiters=1 in com.android.server.wm.WindowProcessController com.android.server.wm.ActivityTaskManagerService$LocalService.getTopApp() for 158ms
+12-31 18:23:12.938 W/system_server(  492): Long monitor contention with owner Binder:492_21 (4784) at void com.android.server.wm.ActivityTaskManagerService.activityPaused(android.os.IBinder)(ActivityTaskManagerService.java:1848) waiters=1 in boolean com.android.server.wm.WindowProcessController.hasActivitiesOrRecentTasks() for 198ms
+12-31 18:23:13.058 F/com.XFT.Kernel( 4969): java_vm_ext.cc:577] JNI DETECTED ERROR IN APPLICATION: use of invalid jobject 0x7ffc3e99f5d4
+12-31 18:23:13.058 F/com.XFT.Kernel( 4969): java_vm_ext.cc:577]     from void android.os.MessageQueue.nativePollOnce(long, int)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] Runtime aborting...
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] Dumping all threads without mutator lock held
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] All threads:
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] DALVIK THREADS (18):
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "main" prio=10 tid=1 Runnable
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=0 dsCount=0 flags=0 obj=0x72afc3a8 self=0x7328a28a2380
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=4969 nice=-10 cgrp=top-app sched=0/0 handle=0x7329c87a94f8
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=R schedstat=( 244921403 130841536 477 ) utm=13 stm=11 core=1 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7ffc3e1ab000-0x7ffc3e1ad000 stackSize=8192KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes= "abort lock" "mutator lock"(shared held)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 000000000054da9e  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::DumpNativeStack(std::__1::basic_ostream<char, std::__1::char_traits<char> >&, int, BacktraceMap*, char const*, art::ArtMethod*, void*, bool)+126)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 000000000069615c  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::Thread::DumpStack(std::__1::basic_ostream<char, std::__1::char_traits<char> >&, bool, BacktraceMap*, bool) const+380)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 00000000006b7320  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::DumpCheckpoint::Run(art::Thread*)+1088)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 00000000006b064d  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::ThreadList::RunCheckpoint(art::Closure*, art::Closure*)+557)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #04 pc 00000000006af729  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::ThreadList::Dump(std::__1::basic_ostream<char, std::__1::char_traits<char> >&, bool)+1817)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #05 pc 0000000000634745  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::Runtime::Abort(char const*)+1893)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #06 pc 0000000000019cfc  /system/lib64/libbase.so (android::base::SetAborter(std::__1::function<void (char const*)>&&)::$_3::__invoke(char const*)+60)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #07 pc 00000000000192a0  /system/lib64/libbase.so (android::base::LogMessage::~LogMessage()+368)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #08 pc 0000000000422022  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::JavaVMExt::JniAbort(char const*, char const*)+2786)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #09 pc 00000000004221b2  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::JavaVMExt::JniAbortF(char const*, char const*, ...)+242)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #10 pc 000000000069d26a  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::Thread::DecodeJObject(_jobject*) const+970)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #11 pc 000000000041217c  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::(anonymous namespace)::ScopedCheck::CheckInstance(art::ScopedObjectAccess&, art::(anonymous namespace)::ScopedCheck::InstanceKind, _jobject*, bool)+124)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #12 pc 0000000000410cdb  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::(anonymous namespace)::ScopedCheck::CheckPossibleHeapValue(art::ScopedObjectAccess&, char, art::(anonymous namespace)::JniValueType)+507)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #13 pc 0000000000410266  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::(anonymous namespace)::ScopedCheck::Check(art::ScopedObjectAccess&, bool, char const*, art::(anonymous namespace)::JniValueType*)+758)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #14 pc 0000000000415c5b  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::(anonymous namespace)::CheckJNI::CheckCallArgs(art::ScopedObjectAccess&, art::(anonymous namespace)::ScopedCheck&, _JNIEnv*, _jobject*, _jclass*, _jmethodID*, art::InvokeType, art::(anonymous namespace)::VarArgs const*)+155)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #15 pc 0000000000414ded  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::(anonymous namespace)::CheckJNI::CallMethodV(char const*, _JNIEnv*, _jobject*, _jclass*, _jmethodID*, __va_list_tag*, art::Primitive::Type, art::InvokeType)+829)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #16 pc 0000000000401f5c  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::(anonymous namespace)::CheckJNI::CallObjectMethod(_JNIEnv*, _jobject*, _jmethodID*, ...)+188)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #17 pc 0000000000fc6c89  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #18 pc 0000000000fc62d7  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #19 pc 0000000000fc5fe3  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #20 pc 0000000000e650dd  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #21 pc 0000000000e65c96  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #22 pc 0000000000e659d6  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #23 pc 0000000001068a13  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #24 pc 0000000001073395  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #25 pc 0000000001074273  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #26 pc 0000000001073036  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #27 pc 000000000108a2bc  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #28 pc 0000000001068bdd  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #29 pc 0000000001073395  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #30 pc 0000000001074273  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #31 pc 0000000001073036  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #32 pc 0000000000e5f44c  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #33 pc 0000000000e5f527  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #34 pc 0000000000e8d469  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #35 pc 0000000000e3a1c6  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #36 pc 0000000000000085  <anonymous:73272a3fb000> (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at android.os.MessageQueue.nativePollOnce(Native method)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at android.os.MessageQueue.next(MessageQueue.java:335)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at android.os.Looper.loop(Looper.java:183)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.reflect.Method.invoke(Native method)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "Runtime worker thread 0" prio=10 tid=2 Native (still starting up)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x0 self=0x7328a28a92c0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=4982 nice=-20 cgrp=top-app sched=0/0 handle=0x7329c28bfd00
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 101369 248498 3 ) utm=0 stm=0 core=1 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7329c28b1000-0x7329c28b3000 stackSize=63KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 000000000005a296  /apex/com.android.runtime/lib64/bionic/libc.so (syscall+22)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 0000000000212f1e  /apex/com.android.art/lib64/libart.so!libart.so (offset 20c000) (art::ConditionVariable::WaitHoldingLocks(art::Thread*)+110)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 00000000006b9245  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::ThreadPool::GetTask(art::Thread*)+101)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 00000000006b8390  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::ThreadPoolWorker::Run()+64)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #04 pc 00000000006b7ed8  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::ThreadPoolWorker::Callback(void*)+264)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #05 pc 00000000000c7d1a  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset c6000) (__pthread_start(void*)+58)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #06 pc 000000000005f0b7  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (__start_thread+55)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   (no managed stack frames)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "Signal Catcher" prio=10 tid=3 WaitingInMainSignalCatcherLoop
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x12fc0b00 self=0x7328a289d010
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=4984 nice=-20 cgrp=top-app sched=0/0 handle=0x732723bfbcf0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 110095 1195743 4 ) utm=0 stm=0 core=1 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x732723b04000-0x732723b06000 stackSize=995KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 00000000000b2b3a  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 6d000) (__rt_sigtimedwait+10)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 000000000006c214  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 6a000) (sigwait+148)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 000000000065d24a  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::SignalCatcher::WaitForSignal(art::Thread*, art::SignalSet&)+458)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 000000000065bc32  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::SignalCatcher::Run(void*)+274)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #04 pc 00000000000c7d1a  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset c6000) (__pthread_start(void*)+58)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #05 pc 000000000005f0b7  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (__start_thread+55)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   (no managed stack frames)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "perfetto_hprof_listener" prio=10 tid=4 Native (still starting up)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x0 self=0x7328a289ebe0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=4985 nice=-20 cgrp=top-app sched=0/0 handle=0x7322daf1fcf0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 93088 926661 3 ) utm=0 stm=0 core=1 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7322dae28000-0x7322dae2a000 stackSize=995KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 00000000000b1eb5  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 6d000) (read+5)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 000000000001cb70  /apex/com.android.art/lib64/libperfetto_hprof.so (void* std::__1::__thread_proxy<std::__1::tuple<std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struct> >, ArtPlugin_Initialize::$_29> >(void*)+288)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 00000000000c7d1a  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset c6000) (__pthread_start(void*)+58)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 000000000005f0b7  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (__start_thread+55)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   (no managed stack frames)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "ReferenceQueueDaemon" prio=5 tid=5 Waiting
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x12fc0b78 self=0x7328a28a3f50
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=4989 nice=4 cgrp=top-app sched=0/0 handle=0x7322dab18cf0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 611178 1985951 5 ) utm=0 stm=0 core=1 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7322daa15000-0x7322daa17000 stackSize=1043KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 000000000005a296  /apex/com.android.runtime/lib64/bionic/libc.so (syscall+22)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 0000000000212f1e  /apex/com.android.art/lib64/libart.so!libart.so (offset 20c000) (art::ConditionVariable::WaitHoldingLocks(art::Thread*)+110)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 00000000005489dd  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::Monitor::Wait(art::Thread*, long, int, bool, art::ThreadState)+557)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 000000000054a323  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::Monitor::Wait(art::Thread*, art::ObjPtr<art::mirror::Object>, long, int, bool, art::ThreadState)+291)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Object.wait(Native method)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   - waiting on <0x0e93db66> (a java.lang.Class<java.lang.ref.ReferenceQueue>)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Object.wait(Object.java:442)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Object.wait(Object.java:568)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Daemons$ReferenceQueueDaemon.runInternal(Daemons.java:217)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   - locked <0x0e93db66> (a java.lang.Class<java.lang.ref.ReferenceQueue>)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Daemons$Daemon.run(Daemons.java:139)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Thread.run(Thread.java:923)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "HeapTaskDaemon" prio=5 tid=6 WaitingForTaskProcessor
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x12fc1118 self=0x7328a28aae90
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=4988 nice=4 cgrp=top-app sched=0/0 handle=0x7322dac22cf0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 6679961 76431780 17 ) utm=0 stm=0 core=0 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7322dab1f000-0x7322dab21000 stackSize=1043KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 000000000005a298  /apex/com.android.runtime/lib64/bionic/libc.so (syscall+24)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 0000000000213324  /apex/com.android.art/lib64/libart.so!libart.so (offset 20c000) (art::ConditionVariable::TimedWait(art::Thread*, long, int)+148)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 000000000036fa90  /apex/com.android.art/lib64/libart.so!libart.so (offset 2cc000) (art::gc::TaskProcessor::GetTask(art::Thread*)+512)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 00000000003703a2  /apex/com.android.art/lib64/libart.so!libart.so (offset 2cc000) (art::gc::TaskProcessor::RunAllTasks(art::Thread*)+66)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at dalvik.system.VMRuntime.runHeapTasks(Native method)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Daemons$HeapTaskDaemon.runInternal(Daemons.java:531)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Daemons$Daemon.run(Daemons.java:139)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Thread.run(Thread.java:923)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "Jit thread pool worker thread 0" prio=5 tid=7 Native
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x12fc0bf0 self=0x7328a28b5570
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=4987 nice=0 cgrp=top-app sched=0/0 handle=0x7322dad27d00
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 1043829 5194684 7 ) utm=0 stm=0 core=1 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7322dac29000-0x7322dac2b000 stackSize=1023KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 000000000005a296  /apex/com.android.runtime/lib64/bionic/libc.so (syscall+22)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 0000000000212f1e  /apex/com.android.art/lib64/libart.so!libart.so (offset 20c000) (art::ConditionVariable::WaitHoldingLocks(art::Thread*)+110)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 00000000006b9245  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::ThreadPool::GetTask(art::Thread*)+101)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 00000000006b83c1  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::ThreadPoolWorker::Run()+113)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #04 pc 00000000006b7ed8  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::ThreadPoolWorker::Callback(void*)+264)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #05 pc 00000000000c7d1a  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset c6000) (__pthread_start(void*)+58)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #06 pc 000000000005f0b7  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (__start_thread+55)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   (no managed stack frames)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "FinalizerWatchdogDaemon" prio=5 tid=8 Waiting
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x12fc0c68 self=0x7328a28a5b20
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=4991 nice=4 cgrp=top-app sched=0/0 handle=0x7322da904cf0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 313506 2195652 5 ) utm=0 stm=0 core=1 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7322da801000-0x7322da803000 stackSize=1043KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 000000000005a296  /apex/com.android.runtime/lib64/bionic/libc.so (syscall+22)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 0000000000212f1e  /apex/com.android.art/lib64/libart.so!libart.so (offset 20c000) (art::ConditionVariable::WaitHoldingLocks(art::Thread*)+110)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 00000000005489dd  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::Monitor::Wait(art::Thread*, long, int, bool, art::ThreadState)+557)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 000000000054a323  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::Monitor::Wait(art::Thread*, art::ObjPtr<art::mirror::Object>, long, int, bool, art::ThreadState)+291)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Object.wait(Native method)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   - waiting on <0x08b1aea7> (a java.lang.Daemons$FinalizerWatchdogDaemon)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Object.wait(Object.java:442)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Object.wait(Object.java:568)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Daemons$FinalizerWatchdogDaemon.sleepUntilNeeded(Daemons.java:341)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   - locked <0x08b1aea7> (a java.lang.Daemons$FinalizerWatchdogDaemon)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Daemons$FinalizerWatchdogDaemon.runInternal(Daemons.java:321)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Daemons$Daemon.run(Daemons.java:139)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Thread.run(Thread.java:923)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "ADB-JDWP Connection Control Thread" prio=10 tid=9 WaitingInMainDebuggerLoop
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x12fc0ce0 self=0x7328a28b7140
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=4986 nice=-20 cgrp=top-app sched=0/0 handle=0x7322dae21cf0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 228619 13767870 5 ) utm=0 stm=0 core=1 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7322dad2a000-0x7322dad2c000 stackSize=995KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 00000000000b31fa  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset b2000) (__ppoll+10)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 000000000006974a  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 68000) (poll+74)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 000000000000a931  /apex/com.android.art/lib64/libadbconnection.so (adbconnection::AdbConnectionState::RunPollLoop(art::Thread*)+929)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 0000000000008e30  /apex/com.android.art/lib64/libadbconnection.so (adbconnection::CallbackFunction(void*)+1472)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #04 pc 00000000000c7d1a  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset c6000) (__pthread_start(void*)+58)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #05 pc 000000000005f0b7  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (__start_thread+55)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   (no managed stack frames)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "Runtime worker thread 1" prio=10 tid=10 Native (still starting up)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x0 self=0x7328a28b1dd0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=4983 nice=-20 cgrp=top-app sched=0/0 handle=0x732732877d00
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 63886 14973003 3 ) utm=0 stm=0 core=1 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x732732869000-0x73273286b000 stackSize=63KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 000000000005a296  /apex/com.android.runtime/lib64/bionic/libc.so (syscall+22)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 0000000000212f1e  /apex/com.android.art/lib64/libart.so!libart.so (offset 20c000) (art::ConditionVariable::WaitHoldingLocks(art::Thread*)+110)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 00000000006b9245  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::ThreadPool::GetTask(art::Thread*)+101)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 00000000006b8390  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::ThreadPoolWorker::Run()+64)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #04 pc 00000000006b7ed8  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::ThreadPoolWorker::Callback(void*)+264)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #05 pc 00000000000c7d1a  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset c6000) (__pthread_start(void*)+58)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #06 pc 000000000005f0b7  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (__start_thread+55)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   (no managed stack frames)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "FinalizerDaemon" prio=5 tid=11 Waiting
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x12fc0d58 self=0x7328a28a76f0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=4990 nice=4 cgrp=top-app sched=0/0 handle=0x7322daa0ecf0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 701131 16078709 5 ) utm=0 stm=0 core=1 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7322da90b000-0x7322da90d000 stackSize=1043KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 000000000005a296  /apex/com.android.runtime/lib64/bionic/libc.so (syscall+22)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 0000000000212f1e  /apex/com.android.art/lib64/libart.so!libart.so (offset 20c000) (art::ConditionVariable::WaitHoldingLocks(art::Thread*)+110)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 00000000005489dd  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::Monitor::Wait(art::Thread*, long, int, bool, art::ThreadState)+557)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 000000000054a323  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::Monitor::Wait(art::Thread*, art::ObjPtr<art::mirror::Object>, long, int, bool, art::ThreadState)+291)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Object.wait(Native method)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   - waiting on <0x03086f54> (a java.lang.Object)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Object.wait(Object.java:442)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:190)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   - locked <0x03086f54> (a java.lang.Object)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:211)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:273)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Daemons$Daemon.run(Daemons.java:139)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.Thread.run(Thread.java:923)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "Thread-2" prio=5 tid=12 Native
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x12fc0dd0 self=0x7328a28b39a0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=5010 nice=0 cgrp=top-app sched=0/0 handle=0x7322da0a3cf0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 201960081 430171171 219 ) utm=16 stm=3 core=0 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7322d9fac000-0x7322d9fae000 stackSize=995KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 00000000000b31fa  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset b2000) (__ppoll+10)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 00000000000698b9  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 68000) (ppoll64+233)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 00000000000697a8  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 68000) (ppoll+56)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 0000000000fdb694  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #04 pc 0000000000fdb818  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #05 pc 0000000000e54d90  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #06 pc 0000000000ff101b  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #07 pc 00000000000c7d1a  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset c6000) (__pthread_start(void*)+58)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #08 pc 000000000005f0b7  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (__start_thread+55)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   (no managed stack frames)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "Binder:4969_1" prio=5 tid=13 Native
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x12fc0e48 self=0x7328a28b8d10
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=5029 nice=0 cgrp=top-app sched=0/0 handle=0x7322d52aacf0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 407595 4083099 3 ) utm=0 stm=0 core=1 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7322d51b3000-0x7322d51b5000 stackSize=995KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 00000000000b2137  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 6d000) (__ioctl+7)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 00000000000670a8  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (ioctl+216)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 0000000000059e0f  /system/lib64/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+319)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 000000000005a010  /system/lib64/libbinder.so (android::IPCThreadState::getAndExecuteCommand()+16)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #04 pc 000000000005aa5d  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+45)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #05 pc 0000000000082a57  /system/lib64/libbinder.so (android::PoolThread::threadLoop()+23)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #06 pc 00000000000160f9  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+313)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #07 pc 00000000000b588c  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::javaThreadShell(void*)+140)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #08 pc 0000000000015980  /system/lib64/libutils.so (thread_data_t::trampoline(thread_data_t const*)+416)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #09 pc 00000000000c7d1a  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset c6000) (__pthread_start(void*)+58)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #10 pc 000000000005f0b7  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (__start_thread+55)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   (no managed stack frames)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "Binder:4969_2" prio=5 tid=14 Native
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x12fc0ec0 self=0x7328a28ba8e0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=5030 nice=0 cgrp=top-app sched=0/0 handle=0x7322d51accf0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 10055140 63064512 51 ) utm=0 stm=0 core=1 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7322d50b5000-0x7322d50b7000 stackSize=995KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 00000000000b2137  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 6d000) (__ioctl+7)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 00000000000670a8  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (ioctl+216)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 0000000000059e0f  /system/lib64/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+319)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 000000000005a010  /system/lib64/libbinder.so (android::IPCThreadState::getAndExecuteCommand()+16)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #04 pc 000000000005aa5d  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+45)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #05 pc 0000000000082a57  /system/lib64/libbinder.so (android::PoolThread::threadLoop()+23)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #06 pc 00000000000160f9  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+313)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #07 pc 00000000000b588c  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::javaThreadShell(void*)+140)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #08 pc 0000000000015980  /system/lib64/libutils.so (thread_data_t::trampoline(thread_data_t const*)+416)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #09 pc 00000000000c7d1a  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset c6000) (__pthread_start(void*)+58)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #10 pc 000000000005f0b7  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (__start_thread+55)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   (no managed stack frames)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "Binder:4969_3" prio=5 tid=15 Native
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x12fc0f38 self=0x7328a28be080
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=5031 nice=0 cgrp=top-app sched=0/0 handle=0x7322d50aecf0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 2450362 31135592 15 ) utm=0 stm=0 core=0 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7322d4fb7000-0x7322d4fb9000 stackSize=995KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 00000000000b2137  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 6d000) (__ioctl+7)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 00000000000670a8  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (ioctl+216)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 0000000000059e0f  /system/lib64/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+319)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 000000000005a010  /system/lib64/libbinder.so (android::IPCThreadState::getAndExecuteCommand()+16)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #04 pc 000000000005aa5d  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+45)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #05 pc 0000000000082a57  /system/lib64/libbinder.so (android::PoolThread::threadLoop()+23)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #06 pc 00000000000160f9  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+313)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #07 pc 00000000000b588c  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::javaThreadShell(void*)+140)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #08 pc 0000000000015980  /system/lib64/libutils.so (thread_data_t::trampoline(thread_data_t const*)+416)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #09 pc 00000000000c7d1a  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset c6000) (__pthread_start(void*)+58)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #10 pc 000000000005f0b7  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (__start_thread+55)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   (no managed stack frames)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "Binder:4969_4" prio=5 tid=16 Native
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x12fc0fb0 self=0x7328a28bc4b0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=5032 nice=0 cgrp=top-app sched=0/0 handle=0x7322d4fb0cf0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 796442 4108508 2 ) utm=0 stm=0 core=0 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7322d4eb9000-0x7322d4ebb000 stackSize=995KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 00000000000b2137  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 6d000) (__ioctl+7)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 00000000000670a8  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (ioctl+216)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 0000000000059e0f  /system/lib64/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+319)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 000000000005a010  /system/lib64/libbinder.so (android::IPCThreadState::getAndExecuteCommand()+16)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #04 pc 000000000005aa5d  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+45)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #05 pc 0000000000082a57  /system/lib64/libbinder.so (android::PoolThread::threadLoop()+23)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #06 pc 00000000000160f9  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+313)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #07 pc 00000000000b588c  /system/lib64/libandroid_runtime.so (android::AndroidRuntime::javaThreadShell(void*)+140)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #08 pc 0000000000015980  /system/lib64/libutils.so (thread_data_t::trampoline(thread_data_t const*)+416)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #09 pc 00000000000c7d1a  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset c6000) (__pthread_start(void*)+58)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #10 pc 000000000005f0b7  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (__start_thread+55)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   (no managed stack frames)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "Profile Saver" prio=5 tid=17 Native
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x12fc1028 self=0x7328a28c4fc0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=5033 nice=9 cgrp=top-app sched=0/0 handle=0x7322d3224cf0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 315995 5814679 2 ) utm=0 stm=0 core=0 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7322d312d000-0x7322d312f000 stackSize=995KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 000000000005a298  /apex/com.android.runtime/lib64/bionic/libc.so (syscall+24)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 0000000000213324  /apex/com.android.art/lib64/libart.so!libart.so (offset 20c000) (art::ConditionVariable::TimedWait(art::Thread*, long, int)+148)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 00000000003ec973  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::ProfileSaver::Run()+195)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 00000000003f2cfb  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::ProfileSaver::RunProfileSaverThread(void*)+171)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #04 pc 00000000000c7d1a  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset c6000) (__pthread_start(void*)+58)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #05 pc 000000000005f0b7  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (__start_thread+55)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   (no managed stack frames)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "RenderThread" prio=10 tid=18 Native
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=1 dsCount=0 flags=1 obj=0x12fc10a0 self=0x7328a28c1820
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=5034 nice=-10 cgrp=top-app sched=0/0 handle=0x7322d3126cf0
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=S schedstat=( 427826089 373067190 378 ) utm=1 stm=41 core=1 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7322d302f000-0x7322d3031000 stackSize=995KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes=
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 00000000000b30fa  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset b2000) (__epoll_pwait+10)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 000000000001a619  /system/lib64/libutils.so (android::Looper::pollInner(int)+249)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 000000000001a4be  /system/lib64/libutils.so (android::Looper::pollOnce(int, int*, int*, void**)+126)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 000000000026f565  /system/lib64/libhwui.so (android::uirenderer::ThreadBase::waitForWork()+133)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #04 pc 0000000000293d27  /system/lib64/libhwui.so (android::uirenderer::renderthread::RenderThread::threadLoop()+103)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #05 pc 00000000000160f9  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+313)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #06 pc 0000000000015980  /system/lib64/libutils.so (thread_data_t::trampoline(thread_data_t const*)+416)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #07 pc 00000000000c7d1a  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset c6000) (__pthread_start(void*)+58)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #08 pc 000000000005f0b7  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 5d000) (__start_thread+55)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   (no managed stack frames)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] Aborting thread:
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] "main" prio=10 tid=1 Native
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | group="" sCount=0 dsCount=0 flags=0 obj=0x72afc3a8 self=0x7328a28a2380
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | sysTid=4969 nice=-10 cgrp=top-app sched=0/0 handle=0x7329c87a94f8
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | state=R schedstat=( 283658254 137222278 562 ) utm=17 stm=11 core=1 HZ=100
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | stack=0x7ffc3e1ab000-0x7ffc3e1ad000 stackSize=8192KB
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   | held mutexes= "abort lock"
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #00 pc 000000000054da9e  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::DumpNativeStack(std::__1::basic_ostream<char, std::__1::char_traits<char> >&, int, BacktraceMap*, char const*, art::ArtMethod*, void*, bool)+126)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #01 pc 000000000069615c  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::Thread::DumpStack(std::__1::basic_ostream<char, std::__1::char_traits<char> >&, bool, BacktraceMap*, bool) const+380)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #02 pc 000000000064b16f  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::AbortState::DumpThread(std::__1::basic_ostream<char, std::__1::char_traits<char> >&, art::Thread*) const+47)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #03 pc 0000000000634994  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::Runtime::Abort(char const*)+2484)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #04 pc 0000000000019cfc  /system/lib64/libbase.so (android::base::SetAborter(std::__1::function<void (char const*)>&&)::$_3::__invoke(char const*)+60)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #05 pc 00000000000192a0  /system/lib64/libbase.so (android::base::LogMessage::~LogMessage()+368)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #06 pc 0000000000422022  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::JavaVMExt::JniAbort(char const*, char const*)+2786)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #07 pc 00000000004221b2  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::JavaVMExt::JniAbortF(char const*, char const*, ...)+242)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #08 pc 000000000069d26a  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::Thread::DecodeJObject(_jobject*) const+970)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #09 pc 000000000041217c  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::(anonymous namespace)::ScopedCheck::CheckInstance(art::ScopedObjectAccess&, art::(anonymous namespace)::ScopedCheck::InstanceKind, _jobject*, bool)+124)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #10 pc 0000000000410cdb  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::(anonymous namespace)::ScopedCheck::CheckPossibleHeapValue(art::ScopedObjectAccess&, char, art::(anonymous namespace)::JniValueType)+507)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #11 pc 0000000000410266  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::(anonymous namespace)::ScopedCheck::Check(art::ScopedObjectAccess&, bool, char const*, art::(anonymous namespace)::JniValueType*)+758)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #12 pc 0000000000415c5b  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::(anonymous namespace)::CheckJNI::CheckCallArgs(art::ScopedObjectAccess&, art::(anonymous namespace)::ScopedCheck&, _JNIEnv*, _jobject*, _jclass*, _jmethodID*, art::InvokeType, art::(anonymous namespace)::VarArgs const*)+155)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #13 pc 0000000000414ded  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::(anonymous namespace)::CheckJNI::CallMethodV(char const*, _JNIEnv*, _jobject*, _jclass*, _jmethodID*, __va_list_tag*, art::Primitive::Type, art::InvokeType)+829)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #14 pc 0000000000401f5c  /apex/com.android.art/lib64/libart.so!libart.so (offset 39d000) (art::(anonymous namespace)::CheckJNI::CallObjectMethod(_JNIEnv*, _jobject*, _jmethodID*, ...)+188)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #15 pc 0000000000fc6c89  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #16 pc 0000000000fc62d7  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #17 pc 0000000000fc5fe3  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #18 pc 0000000000e650dd  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #19 pc 0000000000e65c96  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #20 pc 0000000000e659d6  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #21 pc 0000000001068a13  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #22 pc 0000000001073395  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #23 pc 0000000001074273  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #24 pc 0000000001073036  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #25 pc 000000000108a2bc  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #26 pc 0000000001068bdd  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #27 pc 0000000001073395  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #28 pc 0000000001074273  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #29 pc 0000000001073036  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #30 pc 0000000000e5f44c  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #31 pc 0000000000e5f527  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #32 pc 0000000000e8d469  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #33 pc 0000000000e3a1c6  /memfd:frida-agent-64.so (deleted) (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   native: #34 pc 0000000000000085  <anonymous:73272a3fb000> (???)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at android.os.MessageQueue.nativePollOnce(Native method)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at android.os.MessageQueue.next(MessageQueue.java:335)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at android.os.Looper.loop(Looper.java:183)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at java.lang.reflect.Method.invoke(Native method)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655]   at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:655] 
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:663] JNI DETECTED ERROR IN APPLICATION: use of invalid jobject 0x7ffc3e99f5d4
+12-31 18:23:13.249 F/com.XFT.Kernel( 4969): runtime.cc:663]     from void android.os.MessageQueue.nativePollOnce(long, int)
+--------- beginning of crash
+12-31 18:23:13.250 F/libc    ( 4969): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 4969 (com.XFT.Kernel), pid 4969 (com.XFT.Kernel)
+12-31 18:23:13.284 I/crash_dump64( 5055): obtaining output fd from tombstoned, type: kDebuggerdTombstone
+12-31 18:23:13.289 I/tombstoned(  278): received crash request for pid 4969
+12-31 18:23:13.290 I/crash_dump64( 5055): performing dump of process 4969 (target tid = 4969)
+12-31 18:23:13.293 F/DEBUG   ( 5055): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-31 18:23:13.293 F/DEBUG   ( 5055): Build fingerprint: 'google/sdk_gphone_x86_64/generic_x86_64_arm64:11/RSR1.240422.006/12134477:userdebug/dev-keys'
+12-31 18:23:13.293 F/DEBUG   ( 5055): Revision: '0'
+12-31 18:23:13.293 F/DEBUG   ( 5055): ABI: 'x86_64'
+12-31 18:23:13.296 F/DEBUG   ( 5055): Timestamp: 2026-12-31 18:23:13+0000
+12-31 18:23:13.296 F/DEBUG   ( 5055): pid: 4969, tid: 4969, name: com.XFT.Kernel  >>> com.XFT.Kernel <<<
+12-31 18:23:13.296 F/DEBUG   ( 5055): uid: 10167
+12-31 18:23:13.296 F/DEBUG   ( 5055): signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-31 18:23:13.296 F/DEBUG   ( 5055): Abort message: 'JNI DETECTED ERROR IN APPLICATION: use of invalid jobject 0x7ffc3e99f5d4
+12-31 18:23:13.296 F/DEBUG   ( 5055):     from void android.os.MessageQueue.nativePollOnce(long, int)'
+12-31 18:23:13.296 F/DEBUG   ( 5055):     rax 0000000000000000  rbx 0000000000001369  rcx 00007329c331e298  rdx 0000000000000006
+12-31 18:23:13.296 F/DEBUG   ( 5055):     r8  00007329c4dd5bd1  r9  00007329c4dd5bd1  r10 00007ffc3e9a1c90  r11 0000000000000246
+12-31 18:23:13.296 F/DEBUG   ( 5055):     r12 0000000000000000  r13 0000000000000001  r14 00007ffc3e9a1c88  r15 0000000000001369
+12-31 18:23:13.296 F/DEBUG   ( 5055):     rdi 0000000000001369  rsi 0000000000001369
+12-31 18:23:13.296 F/DEBUG   ( 5055):     rbp 00007327f28bae70  rsp 00007ffc3e9a1c78  rip 00007329c331e298
+12-31 18:23:13.358 F/DEBUG   ( 5055): backtrace:
+12-31 18:23:13.358 F/DEBUG   ( 5055):       #00 pc 000000000005a298  /apex/com.android.runtime/lib64/bionic/libc.so (syscall+24) (BuildId: edf0af8d613e7bdf6a416ec8f4edeb0d)
+12-31 18:23:13.358 F/DEBUG   ( 5055):       #01 pc 000000000005d202  /apex/com.android.runtime/lib64/bionic/libc.so!libc.so (offset 0x5c000) (abort+194) (BuildId: edf0af8d613e7bdf6a416ec8f4edeb0d)
+12-31 18:23:13.358 F/DEBUG   ( 5055):       #02 pc 0000000000634927  /apex/com.android.art/lib64/libart.so!libart.so (offset 0x39d000) (art::Runtime::Abort(char const*)+2375) (BuildId: 7fbaf2a1a3317bd634b00eb90e32291e)
+12-31 18:23:13.358 F/DEBUG   ( 5055):       #03 pc 0000000000019cfc  /system/lib64/libbase.so (android::base::SetAborter(std::__1::function<void (char const*)>&&)::$_3::__invoke(char const*)+60) (BuildId: 7101d4565a51dea09dc23901546cbb64)
+12-31 18:23:13.358 F/DEBUG   ( 5055):       #04 pc 00000000000192a0  /system/lib64/libbase.so (android::base::LogMessage::~LogMessage()+368) (BuildId: 7101d4565a51dea09dc23901546cbb64)
+12-31 18:23:13.358 F/DEBUG   ( 5055):       #05 pc 0000000000422022  /apex/com.android.art/lib64/libart.so!libart.so (offset 0x39d000) (art::JavaVMExt::JniAbort(char const*, char const*)+2786) (BuildId: 7fbaf2a1a3317bd634b00eb90e32291e)
+12-31 18:23:13.358 F/DEBUG   ( 5055):       #06 pc 00000000004221b2  /apex/com.android.art/lib64/libart.so!libart.so (offset 0x39d000) (art::JavaVMExt::JniAbortF(char const*, char const*, ...)+242) (BuildId: 7fbaf2a1a3317bd634b00eb90e32291e)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #07 pc 000000000069d26a  /apex/com.android.art/lib64/libart.so!libart.so (offset 0x39d000) (art::Thread::DecodeJObject(_jobject*) const+970) (BuildId: 7fbaf2a1a3317bd634b00eb90e32291e)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #08 pc 000000000041217c  /apex/com.android.art/lib64/libart.so!libart.so (offset 0x39d000) (art::(anonymous namespace)::ScopedCheck::CheckInstance(art::ScopedObjectAccess&, art::(anonymous namespace)::ScopedCheck::InstanceKind, _jobject*, bool)+124) (BuildId: 7fbaf2a1a3317bd634b00eb90e32291e)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #09 pc 0000000000410cdb  /apex/com.android.art/lib64/libart.so!libart.so (offset 0x39d000) (art::(anonymous namespace)::ScopedCheck::CheckPossibleHeapValue(art::ScopedObjectAccess&, char, art::(anonymous namespace)::JniValueType)+507) (BuildId: 7fbaf2a1a3317bd634b00eb90e32291e)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #10 pc 0000000000410266  /apex/com.android.art/lib64/libart.so!libart.so (offset 0x39d000) (art::(anonymous namespace)::ScopedCheck::Check(art::ScopedObjectAccess&, bool, char const*, art::(anonymous namespace)::JniValueType*)+758) (BuildId: 7fbaf2a1a3317bd634b00eb90e32291e)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #11 pc 0000000000415c5b  /apex/com.android.art/lib64/libart.so!libart.so (offset 0x39d000) (art::(anonymous namespace)::CheckJNI::CheckCallArgs(art::ScopedObjectAccess&, art::(anonymous namespace)::ScopedCheck&, _JNIEnv*, _jobject*, _jclass*, _jmethodID*, art::InvokeType, art::(anonymous namespace)::VarArgs const*)+155) (BuildId: 7fbaf2a1a3317bd634b00eb90e32291e)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #12 pc 0000000000414ded  /apex/com.android.art/lib64/libart.so!libart.so (offset 0x39d000) (art::(anonymous namespace)::CheckJNI::CallMethodV(char const*, _JNIEnv*, _jobject*, _jclass*, _jmethodID*, __va_list_tag*, art::Primitive::Type, art::InvokeType)+829) (BuildId: 7fbaf2a1a3317bd634b00eb90e32291e)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #13 pc 0000000000401f5c  /apex/com.android.art/lib64/libart.so!libart.so (offset 0x39d000) (art::(anonymous namespace)::CheckJNI::CallObjectMethod(_JNIEnv*, _jobject*, _jmethodID*, ...)+188) (BuildId: 7fbaf2a1a3317bd634b00eb90e32291e)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #14 pc 0000000000fc6c89  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #15 pc 0000000000fc62d7  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #16 pc 0000000000fc5fe3  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #17 pc 0000000000e650dd  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #18 pc 0000000000e65c96  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #19 pc 0000000000e659d6  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #20 pc 0000000001068a13  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #21 pc 0000000001073395  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #22 pc 0000000001074273  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #23 pc 0000000001073036  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #24 pc 000000000108a2bc  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #25 pc 0000000001068bdd  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #26 pc 0000000001073395  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #27 pc 0000000001074273  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #28 pc 0000000001073036  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #29 pc 0000000000e5f44c  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #30 pc 0000000000e5f527  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #31 pc 0000000000e8d469  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #32 pc 0000000000e3a1c6  /memfd:frida-agent-64.so (deleted)
+12-31 18:23:13.359 F/DEBUG   ( 5055):       #33 pc 0000000000000085  <anonymous:73272a3fb000>
+12-31 18:23:14.049 W/ActivityTaskManager(  492):   Force finishing activity com.XFT.Kernel/.MainActivity
+12-31 18:23:14.053 I/DropBoxManagerService(  492): add tag=data_app_native_crash isTagEnabled=true flags=0x2
+12-31 18:23:14.217 I/WindowManager(  492): WIN DEATH: Window{aadb5a3 u0 com.XFT.Kernel/com.XFT.Kernel.MainActivity}
+12-31 18:23:14.222 W/InputDispatcher(  492): Attempted to unregister already unregistered input channel 'aadb5a3 com.XFT.Kernel/com.XFT.Kernel.MainActivity (server)'
+12-31 18:23:14.232 I/WindowManager(  492): WIN DEATH: Window{1b4c82a u0 com.XFT.Kernel/com.XFT.Kernel.MainActivity}
+12-31 18:23:14.232 W/InputDispatcher(  492): Attempted to unregister already unregistered input channel '1b4c82a com.XFT.Kernel/com.XFT.Kernel.MainActivity (server)'
+12-31 18:23:14.234 I/ActivityManager(  492): Process com.XFT.Kernel (pid 4969) has died: prcp TOP 
+12-31 18:23:14.551 W/ActivityTaskManager(  492): Activity top resumed state loss timeout for ActivityRecord{f7de8f8 u0 com.XFT.Kernel/.MainActivity t-1 f}}
+12-31 18:23:15.647 W/BroadcastQueue(  492): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.XFT.Kernel flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-31 18:23:15.648 W/BroadcastQueue(  492): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.XFT.Kernel flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 18:23:15.648 W/BroadcastQueue(  492): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.XFT.Kernel flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 18:23:15.648 W/BroadcastQueue(  492): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.XFT.Kernel flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 18:23:15.648 W/BroadcastQueue(  492): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.XFT.Kernel flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 18:23:15.648 W/BroadcastQueue(  492): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.XFT.Kernel flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 18:23:15.846 E/GEL_DELAYED_EVENT_DEBUG( 5110): Failed delayed event dispatch, no dispatchers.
+12-31 18:23:16.937 D/AndroidRuntime( 5269): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 18:23:16.939 I/AndroidRuntime( 5269): Using default boot image
+12-31 18:23:16.939 I/AndroidRuntime( 5269): Leaving lock profiling enabled
+12-31 18:23:17.104 D/AndroidRuntime( 5269): Calling main entry com.android.commands.uiautomator.Launcher
+12-31 18:23:17.321 W/PhenotypeToGsaConfigs( 2051): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-31 18:23:17.778 W/DynamiteModule( 5319): Local module descriptor class for com.google.android.gms.crash not found.
+12-31 18:23:17.801 I/DynamiteModule( 5319): Considering local module com.google.android.gms.crash:0 and remote module com.google.android.gms.crash:215
+12-31 18:23:17.801 I/DynamiteModule( 5319): Selected remote version of com.google.android.gms.crash, version >= 215
+12-31 18:23:17.845 W/DynamiteModule( 5319): Local module descriptor class for com.google.android.gms.crash not found.
+12-31 18:23:18.002 I/GAv4    ( 5359):   adb shell setprop log.tag.GAv4 DEBUG
+12-31 18:23:18.221 D/AndroidRuntime( 5269): Shutting down VM
+12-31 18:23:18.299 W/PhenotypeToGsaConfigs( 2051): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-31 18:23:18.538 W/DynamiteModule( 5458): Local module descriptor class for com.google.android.gms.crash not found.
+12-31 18:23:18.540 I/DynamiteModule( 5458): Considering local module com.google.android.gms.crash:0 and remote module com.google.android.gms.crash:215
+12-31 18:23:18.540 I/DynamiteModule( 5458): Selected remote version of com.google.android.gms.crash, version >= 215
+12-31 18:23:18.570 W/DynamiteModule( 5458): Local module descriptor class for com.google.android.gms.crash not found.
+12-31 18:23:19.562 W/PhenotypeToGsaConfigs( 2051): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-31 18:23:21.260 W/PhenotypeToGsaConfigs( 2051): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-31 18:23:23.728 W/PhenotypeToGsaConfigs( 2051): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-31 18:23:26.228 I/FirebaseCrash( 5319): Sending crashes
+12-31 18:23:27.606 I/PackageDexOptimizer(  492): Running dexopt (dexoptNeeded=1) on: /data/app/~~jvBwwP6c-_l26aWJ8zx4dg==/com.XFT.Kernel-22wScGklHcmSVr5U32sqwg==/base.apk pkg=com.XFT.Kernel isa=x86_64 dexoptFlags=boot_complete,debuggable,public,enable_hidden_api_checks targetFilter=verify oatDir=/data/app/~~jvBwwP6c-_l26aWJ8zx4dg==/com.XFT.Kernel-22wScGklHcmSVr5U32sqwg==/oat classLoaderContext=PCL[]{PCL[/system/framework/android.test.base.jar]}
+12-31 18:23:27.607 V/installd(  422): DexInv: --- BEGIN '/data/app/~~jvBwwP6c-_l26aWJ8zx4dg==/com.XFT.Kernel-22wScGklHcmSVr5U32sqwg==/base.apk' ---
+12-31 18:23:27.619 I/dex2oat32( 5637): /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --debuggable --classpath-dir=/data/app/~~jvBwwP6c-_l26aWJ8zx4dg==/com.XFT.Kernel-22wScGklHcmSVr5U32sqwg== --class-loader-context=PCL[]{PCL[/system/framework/android.test.base.jar]} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-31 18:23:27.764 V/installd(  422): DexInv: --- END '/data/app/~~jvBwwP6c-_l26aWJ8zx4dg==/com.XFT.Kernel-22wScGklHcmSVr5U32sqwg==/base.apk' (success) ---
+12-31 18:23:27.774 I/BackgroundDexOptService(  492): Pinning optimized code {android, com.XFT.Kernel}
+12-31 18:23:27.781 D/IorapForwardingService(  492): onPackagesUpdated: com.XFT.Kernel
+12-31 18:23:31.661 I/FirebaseCrash( 5458): Sending crashes
+12-31 18:23:44.174 E/GEL_DELAYED_EVENT_DEBUG( 5707): Failed delayed event dispatch, no dispatchers.
+--- props ---
+x86_64
+libndk_translation.so
+libndk_translation.so
+libndk_translation_proxy_libEGL.so
+libndk_translation_proxy_libGLESv1_CM.so
+libndk_translation_proxy_libGLESv2.so
+libndk_translation_proxy_libGLESv3.so
+libndk_translation_proxy_libOpenMAXAL.so
+libndk_translation_proxy_libOpenSLES.so
+libndk_translation_proxy_libaaudio.so
+libndk_translation_proxy_libamidi.so
+libndk_translation_proxy_libandroid.so
+libndk_translation_proxy_libandroid_runtime.so
+libndk_translation_proxy_libbinder_ndk.so
+libndk_translation_proxy_libc.so
+libndk_translation_proxy_libcamera2ndk.so
+libndk_translation_proxy_libicui18n.so
+libndk_translation_proxy_libicuuc.so
+libndk_translation_proxy_libjnigraphics.so
+libndk_translation_proxy_libmediandk.so
+libndk_translation_proxy_libnativehelper.so
+libndk_translation_proxy_libnativewindow.so
+libndk_translation_proxy_libneuralnetworks.so
+libndk_translation_proxy_libvulkan.so
+libndk_translation_proxy_libwebviewchromium_plat_support.so
+--- crash log ---
+e.SQLiteDatabase.openDatabase(SQLiteDatabase.java:751)
+	at android.database.sqlite.SQLiteOpenHelper.getDatabaseLocked(SQLiteOpenHelper.java:373)
+	at android.database.sqlite.SQLiteOpenHelper.getReadableDatabase(SQLiteOpenHelper.java:340)
+	at com.android.server.net.watchlist.WatchlistReportDbHelper.getAggregatedRecords(WatchlistReportDbHelper.java:151)
+	at com.android.server.net.watchlist.WatchlistLoggingHandler.tryAggregateRecords(WatchlistLoggingHandler.java:270)
+	at com.android.server.net.watchlist.WatchlistLoggingHandler.handleMessage(WatchlistLoggingHandler.java:120)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:223)
+	at android.os.HandlerThread.run(HandlerThread.java:67)
+	at com.android.server.ServiceThread.run(ServiceThread.java:44)
+
+
+========================================
+2026-12-31 18:23:25 system_server_strictmode (text, 2094 bytes)
+Process: unknown
+Build: google/sdk_gphone_x86_64/generic_x86_64_arm64:11/RSR1.240422.006/12134477:userdebug/dev-keys
+System-App: true
+Uptime-Millis: 20326
+Loop-Violation-Number: 10
+Duration-Millis: 59978
+
+android.os.strictmode.DiskReadViolation
+	at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1596)
+	at android.database.sqlite.SQLiteConnection.applyBlockGuardPolicy(SQLiteConnection.java:1197)
+	at android.database.sqlite.SQLiteConnection.executeForLong(SQLiteConnection.java:747)
+	at android.database.sqlite.SQLiteConnection.setAutoCheckpointInterval(SQLiteConnection.java:301)
+	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:260)
+	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:205)
+	at android.database.sqlite.SQLiteConnectionPool.openConnectionLocked(SQLiteConnectionPool.java:505)
+	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:206)
+	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:198)
+	at android.database.sqlite.SQLiteDatabase.openInner(SQLiteDatabase.java:918)
+	at android.database.sqlite.SQLiteDatabase.open(SQLiteDatabase.java:898)
+	at android.database.sqlite.SQLiteDatabase.openDatabase(SQLiteDatabase.java:762)
+	at android.database.sqlite.SQLiteDatabase.openDatabase(SQLiteDatabase.java:751)
+	at android.database.sqlite.SQLiteOpenHelper.getDatabaseLocked(SQLiteOpenHelper.java:373)
+	at android.database.sqlite.SQLiteOpenHelper.getReadableDatabase(SQLiteOpenHelper.java:340)
+	at com.android.server.net.watchlist.WatchlistReportDbHelper.getAggregatedRecords(WatchlistReportDbHelper.java:151)
+	at com.android.server.net.watchlist.WatchlistLoggingHandler.tryAggregateRecords(WatchlistLoggingHandler.java:270)
+	at com.android.server.net.watchlist.WatchlistLoggingHandler.handleMessage(WatchlistLoggingHandler.java:120)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:223)
+	at android.os.HandlerThread.run(HandlerThread.java:67)
+	at com.android.server.ServiceThread.run(ServiceThread.java:44)
+
+

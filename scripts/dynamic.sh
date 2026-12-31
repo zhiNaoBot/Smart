@@ -189,11 +189,10 @@ fi
 adb logcat -d -v time 2>/dev/null | grep -E "XFT|AndroidRuntime|FATAL|ActivityTaskManager|DEBUG|libmain|Unsatisfied|native.bridge|crash" | tail -n 1200 > work/out/logcat.txt || true
 {
   echo "--- props ---"
-  adb shell getprop ro.product.cpu.abi 2>/dev/null
-  adb shell getprop ro.dalvik.vm.native.bridge 2>/dev/null
-  adb shell ls /system/lib64/ 2>/dev/null | grep -i -E "houdini|ndk_translation" 
-  echo "--- crash log ---"
-  adb shell "dumpsys dropbox --print 2>/dev/null | tail -c 3000" 2>/dev/null
+  echo -n "abi64="; adb shell getprop ro.product.cpu.abi 2>/dev/null
+  echo -n "abilist="; adb shell getprop ro.product.cpu.abilist 2>/dev/null
+  echo -n "bridge="; adb shell getprop ro.dalvik.vm.native.bridge 2>/dev/null
+  echo -n "b64list="; adb shell getprop ro.product.cpu.abilist64 2>/dev/null
 } >> work/out/logcat.txt 2>&1
 
 # ---------- 汇总 ----------

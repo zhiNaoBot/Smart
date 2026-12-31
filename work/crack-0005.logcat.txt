@@ -1,0 +1,172 @@
+12-31 18:28:50.849 I/GAv4    ( 4187):   adb shell setprop log.tag.GAv4 DEBUG
+12-31 18:28:51.628 W/ActivityManager(  496): Scheduling restart of crashed service com.google.android.gm/com.android.email.job.UpgradeJob$UpgradeJobService in 1000ms for connection
+12-31 18:28:51.628 W/ActivityManager(  496): Scheduling restart of crashed service com.google.android.gm/.job.GmailInitialSetupJob$GmailInitialSetupJobService in 11000ms for connection
+12-31 18:28:53.293 I/GAv4    ( 4448):   adb shell setprop log.tag.GAv4 DEBUG
+12-31 18:28:54.037 I/ActivityManager(  496): Force stopping com.XFT.Kernel appid=10167 user=0: from pid 3657
+12-31 18:28:54.056 I/ActivityTaskManager(  496): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.XFT.Kernel cmp=com.XFT.Kernel/.MainActivity} from uid 0
+12-31 18:28:54.249 I/ActivityManager(  496): Start proc 4609:com.XFT.Kernel/u0a167 for pre-top-activity {com.XFT.Kernel/com.XFT.Kernel.MainActivity}
+12-31 18:28:54.281 I/com.XFT.Kernel( 4609): Late-enabling -Xcheck:jni
+12-31 18:28:54.299 I/com.XFT.Kernel( 4609): Unquickening 12 vdex files!
+12-31 18:28:54.357 W/com.XFT.Kernel( 4609): Unexpected CPU variant for X86 using defaults: x86_64
+12-31 18:28:56.020 E/GEL_DELAYED_EVENT_DEBUG( 4677): Failed delayed event dispatch, no dispatchers.
+12-31 18:28:55.840 W/com.XFT.Kernel( 4609): type=1400 audit(0.0:41): avc: denied { setopt } for scontext=u:r:untrusted_app_29:s0:c167,c256,c512,c768 tcontext=u:r:su:s0 tclass=unix_stream_socket permissive=0 app=com.XFT.Kernel
+12-31 18:28:57.728 I/ActivityTaskManager(  496): START u0 {act=android.content.pm.action.REQUEST_PERMISSIONS pkg=com.google.android.permissioncontroller cmp=com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity (has extras)} from uid 10167
+12-31 18:28:57.772 I/Bugle   ( 4906): bugle_enable_primes_crash_metrics: true
+12-31 18:28:58.012 V/GrantPermissionsActivity(  719): Permission grant result requestId=1874181873822961981 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.ACCESS_COARSE_LOCATION isImplicit=false result=1
+12-31 18:28:58.013 V/GrantPermissionsActivity(  719): Permission grant result requestId=1874181873822961981 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.ACCESS_FINE_LOCATION isImplicit=false result=1
+12-31 18:28:58.013 V/GrantPermissionsActivity(  719): Permission grant result requestId=1874181873822961981 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.ACCESS_COARSE_LOCATION isImplicit=false result=1
+12-31 18:28:58.022 V/GrantPermissionsActivity(  719): Permission grant result requestId=1874181873822961981 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
+12-31 18:28:58.023 V/GrantPermissionsActivity(  719): Permission grant result requestId=1874181873822961981 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.RECORD_AUDIO isImplicit=false result=1
+12-31 18:28:58.023 V/GrantPermissionsActivity(  719): Permission grant result requestId=1874181873822961981 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.RESTART_PACKAGES isImplicit=false result=1
+12-31 18:28:58.023 V/GrantPermissionsActivity(  719): Permission grant result requestId=1874181873822961981 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.REQUEST_COMPANION_RUN_IN_BACKGROUND isImplicit=false result=1
+12-31 18:28:58.023 V/GrantPermissionsActivity(  719): Permission grant result requestId=1874181873822961981 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS isImplicit=false result=1
+12-31 18:28:58.023 V/GrantPermissionsActivity(  719): Permission grant result requestId=1874181873822961981 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.SYSTEM_ALERT_WINDOW isImplicit=false result=1
+12-31 18:28:58.026 V/GrantPermissionsActivity(  719): Permission grant result requestId=1874181873822961981 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.WRITE_EXTERNAL_STORAGE isImplicit=false result=5
+12-31 18:28:58.032 V/GrantPermissionsActivity(  719): Permission grant result requestId=1874181873822961981 callingUid=10167 callingPackage=com.XFT.Kernel permission=android.permission.READ_EXTERNAL_STORAGE isImplicit=false result=5
+12-31 18:29:00.541 W/PhenotypeToGsaConfigs( 1877): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-31 18:29:00.633 I/ActivityTaskManager(  496): Displayed com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity: +4s707ms
+12-31 18:29:01.111 D/AndroidRuntime( 5076): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 18:29:01.115 I/AndroidRuntime( 5076): Using default boot image
+12-31 18:29:01.115 I/AndroidRuntime( 5076): Leaving lock profiling enabled
+12-31 18:29:01.272 I/iorapd  (  428): Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.XFT.Kernel/29/com.XFT.Kernel.MainActivity/raw_traces/1798741740467781058.perfetto_trace.pb
+12-31 18:29:01.316 D/AndroidRuntime( 5076): Calling main entry com.android.commands.uiautomator.Launcher
+12-31 18:29:02.157 W/BroadcastQueue(  496): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.XFT.Kernel flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-31 18:29:02.157 W/BroadcastQueue(  496): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.XFT.Kernel flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-31 18:29:02.157 W/BroadcastQueue(  496): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.XFT.Kernel flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-31 18:29:02.157 W/BroadcastQueue(  496): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.XFT.Kernel flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-31 18:29:02.157 W/BroadcastQueue(  496): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.XFT.Kernel flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-31 18:29:02.157 W/BroadcastQueue(  496): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.XFT.Kernel flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-31 18:29:02.380 D/AndroidRuntime( 5076): Shutting down VM
+12-31 18:29:02.941 D/AndroidRuntime( 5150): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-31 18:29:02.946 I/AndroidRuntime( 5150): Using default boot image
+12-31 18:29:02.946 I/AndroidRuntime( 5150): Leaving lock profiling enabled
+12-31 18:29:02.980 W/DynamiteModule( 5139): Local module descriptor class for com.google.android.gms.crash not found.
+12-31 18:29:02.984 I/DynamiteModule( 5139): Considering local module com.google.android.gms.crash:0 and remote module com.google.android.gms.crash:215
+12-31 18:29:02.984 I/DynamiteModule( 5139): Selected remote version of com.google.android.gms.crash, version >= 215
+12-31 18:29:03.026 W/DynamiteModule( 5139): Local module descriptor class for com.google.android.gms.crash not found.
+12-31 18:29:03.114 W/DynamiteModule( 5173): Local module descriptor class for com.google.android.gms.crash not found.
+12-31 18:29:03.120 I/DynamiteModule( 5173): Considering local module com.google.android.gms.crash:0 and remote module com.google.android.gms.crash:215
+12-31 18:29:03.120 I/DynamiteModule( 5173): Selected remote version of com.google.android.gms.crash, version >= 215
+12-31 18:29:03.148 D/AndroidRuntime( 5150): Calling main entry com.android.commands.input.Input
+12-31 18:29:03.166 D/AndroidRuntime( 5150): Shutting down VM
+12-31 18:29:03.172 I/AndroidRuntime( 5150): NOTE: attach of thread 'Binder:5150_2' failed
+12-31 18:29:03.180 W/DynamiteModule( 5173): Local module descriptor class for com.google.android.gms.crash not found.
+12-31 18:29:03.193 W/PhenotypeToGsaConfigs( 1877): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-31 18:29:03.260 D/AndroidRuntime( 4609): Shutting down VM
+--------- beginning of crash
+12-31 18:29:03.266 E/AndroidRuntime( 4609): FATAL EXCEPTION: main
+12-31 18:29:03.266 E/AndroidRuntime( 4609): Process: com.XFT.Kernel, PID: 4609
+12-31 18:29:03.266 E/AndroidRuntime( 4609): java.lang.UnsatisfiedLinkError: dlopen failed: library "libmain.so" not found
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at java.lang.Runtime.loadLibrary0(Runtime.java:1098)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at java.lang.Runtime.loadLibrary0(Runtime.java:1008)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at java.lang.System.loadLibrary(System.java:1664)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at java.lang.System.loadLibrary(Native Method)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at com.XFT.Kernel.MainActivity.ActivityMain(MainActivity.java:341)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at com.XFT.Kernel.MainActivity.access$1000030(Unknown Source:0)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at com.XFT.Kernel.MainActivity$100000013.onClick(MainActivity.java:450)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at android.view.View.performClick(View.java:7448)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at android.view.View.performClickInternal(View.java:7425)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at android.view.View.access$3600(View.java:810)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at android.view.View$PerformClick.run(View.java:28305)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at android.os.Looper.loop(Looper.java:223)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at android.app.ActivityThread.main(ActivityThread.java:7656)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at java.lang.reflect.Method.invoke(Native Method)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-31 18:29:03.266 E/AndroidRuntime( 4609): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:947)
+12-31 18:29:03.331 I/DropBoxManagerService(  496): add tag=data_app_crash isTagEnabled=true flags=0x2
+12-31 18:29:03.355 W/ActivityTaskManager(  496):   Force finishing activity com.XFT.Kernel/.MainActivity
+12-31 18:29:03.509 I/WindowManager(  496): WIN DEATH: Window{1f98bd7 u0 com.XFT.Kernel/com.XFT.Kernel.MainActivity}
+12-31 18:29:03.518 W/InputDispatcher(  496): Attempted to unregister already unregistered input channel '1f98bd7 com.XFT.Kernel/com.XFT.Kernel.MainActivity (server)'
+12-31 18:29:03.533 I/ActivityManager(  496): Process com.XFT.Kernel (pid 4609) has died: prcp TOP 
+12-31 18:29:03.858 W/ActivityTaskManager(  496): Activity top resumed state loss timeout for ActivityRecord{12c7f04 u0 com.XFT.Kernel/.MainActivity t-1 f}}
+12-31 18:29:04.468 E/GEL_DELAYED_EVENT_DEBUG( 5249): Failed delayed event dispatch, no dispatchers.
+12-31 18:29:07.409 W/PhenotypeToGsaConfigs( 1877): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-31 18:29:07.655 I/GAv4    ( 5427):   adb shell setprop log.tag.GAv4 DEBUG
+12-31 18:29:07.940 W/PhenotypeToGsaConfigs( 1877): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-31 18:29:10.444 I/FirebaseCrash( 5139): Sending crashes
+12-31 18:29:10.790 W/PhenotypeToGsaConfigs( 1877): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-31 18:29:12.790 W/PhenotypeToGsaConfigs( 1877): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-31 18:29:13.001 W/PhenotypeToGsaConfigs( 1877): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+12-31 18:29:13.323 I/PackageDexOptimizer(  496): Running dexopt (dexoptNeeded=1) on: /data/app/~~8oGmfFBHnxs8OJL6qaMCGw==/com.XFT.Kernel-RebHR5nMAkgtwk9ZJ1rytg==/base.apk pkg=com.XFT.Kernel isa=x86_64 dexoptFlags=boot_complete,debuggable,public,enable_hidden_api_checks targetFilter=verify oatDir=/data/app/~~8oGmfFBHnxs8OJL6qaMCGw==/com.XFT.Kernel-RebHR5nMAkgtwk9ZJ1rytg==/oat classLoaderContext=PCL[]{PCL[/system/framework/android.test.base.jar]}
+12-31 18:29:13.325 V/installd(  427): DexInv: --- BEGIN '/data/app/~~8oGmfFBHnxs8OJL6qaMCGw==/com.XFT.Kernel-RebHR5nMAkgtwk9ZJ1rytg==/base.apk' ---
+12-31 18:29:13.337 I/dex2oat32( 5626): /apex/com.android.art/bin/dex2oat32 --input-vdex-fd=-1 --output-vdex-fd=9 --updatable-bcp-packages-file=/system/etc/updatable-bcp-packages.txt --resolve-startup-const-strings=true --max-image-block-size=524288 --compiler-filter=verify --debuggable --classpath-dir=/data/app/~~8oGmfFBHnxs8OJL6qaMCGw==/com.XFT.Kernel-RebHR5nMAkgtwk9ZJ1rytg== --class-loader-context=PCL[]{PCL[/system/framework/android.test.base.jar]} --generate-mini-debug-info --compact-dex-level=none --compilation-reason=boot
+12-31 18:29:13.554 V/installd(  427): DexInv: --- END '/data/app/~~8oGmfFBHnxs8OJL6qaMCGw==/com.XFT.Kernel-RebHR5nMAkgtwk9ZJ1rytg==/base.apk' (success) ---
+12-31 18:29:13.582 I/BackgroundDexOptService(  496): Pinning optimized code {android, com.XFT.Kernel}
+12-31 18:29:13.588 D/IorapForwardingService(  496): onPackagesUpdated: com.XFT.Kernel
+12-31 18:29:15.367 I/FirebaseCrash( 5173): Sending crashes
+12-31 18:29:28.993 E/GEL_DELAYED_EVENT_DEBUG( 5721): Failed delayed event dispatch, no dispatchers.
+--- props ---
+x86_64
+libndk_translation.so
+libndk_translation.so
+libndk_translation_proxy_libEGL.so
+libndk_translation_proxy_libGLESv1_CM.so
+libndk_translation_proxy_libGLESv2.so
+libndk_translation_proxy_libGLESv3.so
+libndk_translation_proxy_libOpenMAXAL.so
+libndk_translation_proxy_libOpenSLES.so
+libndk_translation_proxy_libaaudio.so
+libndk_translation_proxy_libamidi.so
+libndk_translation_proxy_libandroid.so
+libndk_translation_proxy_libandroid_runtime.so
+libndk_translation_proxy_libbinder_ndk.so
+libndk_translation_proxy_libc.so
+libndk_translation_proxy_libcamera2ndk.so
+libndk_translation_proxy_libicui18n.so
+libndk_translation_proxy_libicuuc.so
+libndk_translation_proxy_libjnigraphics.so
+libndk_translation_proxy_libmediandk.so
+libndk_translation_proxy_libnativehelper.so
+libndk_translation_proxy_libnativewindow.so
+libndk_translation_proxy_libneuralnetworks.so
+libndk_translation_proxy_libvulkan.so
+libndk_translation_proxy_libwebviewchromium_plat_support.so
+--- crash log ---
+e.SQLiteDatabase.openDatabase(SQLiteDatabase.java:751)
+	at android.database.sqlite.SQLiteOpenHelper.getDatabaseLocked(SQLiteOpenHelper.java:373)
+	at android.database.sqlite.SQLiteOpenHelper.getReadableDatabase(SQLiteOpenHelper.java:340)
+	at com.android.server.net.watchlist.WatchlistReportDbHelper.getAggregatedRecords(WatchlistReportDbHelper.java:151)
+	at com.android.server.net.watchlist.WatchlistLoggingHandler.tryAggregateRecords(WatchlistLoggingHandler.java:270)
+	at com.android.server.net.watchlist.WatchlistLoggingHandler.handleMessage(WatchlistLoggingHandler.java:120)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:223)
+	at android.os.HandlerThread.run(HandlerThread.java:67)
+	at com.android.server.ServiceThread.run(ServiceThread.java:44)
+
+
+========================================
+2026-12-31 18:29:14 system_server_strictmode (text, 2094 bytes)
+Process: unknown
+Build: google/sdk_gphone_x86_64/generic_x86_64_arm64:11/RSR1.240422.006/12134477:userdebug/dev-keys
+System-App: true
+Uptime-Millis: 20833
+Loop-Violation-Number: 10
+Duration-Millis: 63097
+
+android.os.strictmode.DiskReadViolation
+	at android.os.StrictMode$AndroidBlockGuardPolicy.onReadFromDisk(StrictMode.java:1596)
+	at android.database.sqlite.SQLiteConnection.applyBlockGuardPolicy(SQLiteConnection.java:1197)
+	at android.database.sqlite.SQLiteConnection.executeForLong(SQLiteConnection.java:747)
+	at android.database.sqlite.SQLiteConnection.setAutoCheckpointInterval(SQLiteConnection.java:301)
+	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:260)
+	at android.database.sqlite.SQLiteConnection.open(SQLiteConnection.java:205)
+	at android.database.sqlite.SQLiteConnectionPool.openConnectionLocked(SQLiteConnectionPool.java:505)
+	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:206)
+	at android.database.sqlite.SQLiteConnectionPool.open(SQLiteConnectionPool.java:198)
+	at android.database.sqlite.SQLiteDatabase.openInner(SQLiteDatabase.java:918)
+	at android.database.sqlite.SQLiteDatabase.open(SQLiteDatabase.java:898)
+	at android.database.sqlite.SQLiteDatabase.openDatabase(SQLiteDatabase.java:762)
+	at android.database.sqlite.SQLiteDatabase.openDatabase(SQLiteDatabase.java:751)
+	at android.database.sqlite.SQLiteOpenHelper.getDatabaseLocked(SQLiteOpenHelper.java:373)
+	at android.database.sqlite.SQLiteOpenHelper.getReadableDatabase(SQLiteOpenHelper.java:340)
+	at com.android.server.net.watchlist.WatchlistReportDbHelper.getAggregatedRecords(WatchlistReportDbHelper.java:151)
+	at com.android.server.net.watchlist.WatchlistLoggingHandler.tryAggregateRecords(WatchlistLoggingHandler.java:270)
+	at com.android.server.net.watchlist.WatchlistLoggingHandler.handleMessage(WatchlistLoggingHandler.java:120)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loop(Looper.java:223)
+	at android.os.HandlerThread.run(HandlerThread.java:67)
+	at com.android.server.ServiceThread.run(ServiceThread.java:44)
+
+
