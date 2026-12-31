@@ -7,8 +7,11 @@ rm -rf work/inj
 java -jar "${APKTOOL_JAR:-/usr/local/bin/apktool.jar}" d -f -q work/app.apk -o work/inj
 
 # ---- frida 版本 ----
-FV="$(curl -s --max-time 30 https://api.github.com/repos/frida/frida/releases/latest | sed -n 's/.*"tag_name": *"\([^"]*\)".*/\1/p' | head -1)"
-[ -z "$FV" ] && FV="16.5.9"
+FV="${FRIDA_VERSION:-}"
+if [ -z "$FV" ]; then
+  FV="$(curl -s --max-time 30 https://api.github.com/repos/frida/frida/releases/latest | sed -n 's/.*"tag_name": *"\([^"]*\)".*/\1/p' | head -1)"
+fi
+[ -z "$FV" ] && FV="17.32.3"
 echo "frida version: $FV"
 
 download_gadget() {

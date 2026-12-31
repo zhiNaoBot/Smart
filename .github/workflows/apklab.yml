@@ -37,6 +37,8 @@ jobs:
           BT=$(ls -d $ANDROID_HOME/build-tools/* 2>/dev/null | tail -1)
           echo "build-tools: $BT"
           echo "$BT" >> $GITHUB_PATH
+          pip install --quiet --break-system-packages frida || true
+          echo "FRIDA_VERSION=$(python3 -c 'import frida;print(frida.__version__)' 2>/dev/null || echo 17.32.3)" >> $GITHUB_ENV
           java -jar /usr/local/bin/apktool.jar --version || true
           java -version || true
 

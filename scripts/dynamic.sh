@@ -21,8 +21,9 @@ adb shell id || true
 adb shell getprop ro.product.cpu.abi || true
 
 # ---------- frida-server ----------
-FV="$(curl -s --max-time 30 https://api.github.com/repos/frida/frida/releases/latest | sed -n 's/.*"tag_name": *"\([^"]*\)".*/\1/p' | head -1)"
-[ -z "$FV" ] && FV="16.5.9"
+pip install --quiet --break-system-packages frida frida-tools || true
+FV="$(python3 -c 'import frida;print(frida.__version__)' 2>/dev/null || true)"
+[ -z "$FV" ] && FV="17.32.3"
 log "frida $FV"
 curl -fL --retry 3 --max-time 300 -o work/frida-server.xz \
   "https://github.com/frida/frida/releases/download/${FV}/frida-server-${FV}-android-x86_64.xz"
@@ -33,8 +34,6 @@ adb shell "pkill -f frida-server 2>/dev/null; /data/local/tmp/frida-server >/dev
 sleep 4
 adb shell "ps -A | grep frida" || true
 
-pip install --quiet --break-system-packages frida frida-tools || true
-frida-version-check() { frida --version || true; }
 log "frida client: $(frida --version 2>/dev/null || echo none)"
 
 # ---------- 装 APK ----------
