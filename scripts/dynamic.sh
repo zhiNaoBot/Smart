@@ -8,6 +8,20 @@ PACKAGE="${PACKAGE:-${PKG:-}}"
 DURATION="${DURATION:-25}"
 LAUNCH="${LAUNCH:-true}"
 
+# dynamic job 没有 analyze 阶段的 plan.env，从任务文件补齐 duration / launch
+if [ -s "jobs/${TASK_ID}/task.json" ]; then
+  eval "$(python3 - "$TASK_ID" <<'PY'
+import json, shlex, sys
+try:
+    d = json.load(open(f"jobs/{sys.argv[1]}/task.json"))
+except Exception:
+    d = {}
+if d.get("duration"): print("DURATION=" + shlex.quote(str(d["duration"])))
+if "launch" in d: print("LAUNCH=" + ("true" if d["launch"] else "false"))
+PY
+)"
+fi
+
 log() { echo "[dynamic] $*"; }
 
 log "等待设备..."
@@ -73,6 +87,12 @@ fi
 
 # ---------- 跑 frida ----------
 RESULT_JS="work/script.js"
+if [ ! -s "$RESULT_JS" ] && [ -s "jobs/${TASK_ID}/script.js" ]; then
+  cp "jobs/${TASK_ID}/script.js" "$RESULT_JS"
+fi
+if [ ! -s "$RESULT_JS" ] && [ -s work/out/script.js ]; then
+  cp work/out/script.js "$RESULT_JS"
+fi
 if [ ! -s "$RESULT_JS" ]; then
   cat > "$RESULT_JS" <<'JS'
 Java.perform(function () {

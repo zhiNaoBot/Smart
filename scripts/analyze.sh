@@ -95,4 +95,7 @@ PY
 if [ -s work/app.apk ] && [ ! -s work/out/app.apk ]; then
   cp work/app.apk work/out/app.apk
 fi
+if [ -s work/script.js ] && [ ! -s work/out/script.js ]; then
+  cp work/script.js work/out/script.js
+fi
 echo "静态分析完成"
