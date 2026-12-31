@@ -14,17 +14,30 @@ API = "https://api.github.com"
 def api(method, path, body=None):
     url = API + path
     data = json.dumps(body).encode() if body is not None else None
-    req = urllib.request.Request(url, data=data, method=method)
-    req.add_header("Authorization", f"Bearer {TOKEN}")
-    req.add_header("Accept", "application/vnd.github+json")
-    req.add_header("User-Agent", "apklab-report")
-    if data:
-        req.add_header("Content-Type", "application/json")
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return r.status, r.read()
-    except urllib.error.HTTPError as e:
-        return e.code, e.read()
+    last = None
+    for attempt in range(5):
+        req = urllib.request.Request(url, data=data, method=method)
+        req.add_header("Authorization", f"Bearer {TOKEN}")
+        req.add_header("Accept", "application/vnd.github+json")
+        req.add_header("User-Agent", "apklab-report")
+        if data:
+            req.add_header("Content-Type", "application/json")
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.status, r.read()
+        except urllib.error.HTTPError as e:
+            if e.code < 500 and e.code != 429:
+                return e.code, e.read()
+            last = e
+            try:
+                e.read()
+            except Exception:
+                pass
+        except Exception as e:  # IncompleteRead / 超时 / 连接断
+            last = e
+        time.sleep(1.5 * (attempt + 1))
+    print("api 失败", method, path, last)
+    return 0, b""
 
 def get_json(path):
     st, body = api("GET", f"/repos/{REPO}/contents/{path}?ref={BRANCH}")
@@ -34,23 +47,26 @@ def get_json(path):
     return json.loads(base64.b64decode(d["content"]).decode("utf-8", "replace")), d.get("sha")
 
 def put_file(path, data: bytes, message=""):
-    st, body = api("GET", f"/repos/{REPO}/contents/{path}?ref={BRANCH}")
-    sha = None
-    if st == 200:
-        try:
-            sha = json.loads(body).get("sha")
-        except Exception:
-            pass
-    payload = {"message": message or f"apklab {TASK_ID} {path}", "branch": BRANCH,
-               "content": base64.b64encode(data).decode()}
-    if sha:
-        payload["sha"] = sha
-    for attempt in range(3):
+    content = base64.b64encode(data).decode()
+    last = None
+    for attempt in range(8):
+        # 每次都重新取最新 sha：并发写同一个仓库时，别人刚提交过就会冲突
+        st, body = api("GET", f"/repos/{REPO}/contents/{path}?ref={BRANCH}")
+        sha = None
+        if st == 200:
+            try:
+                sha = json.loads(body).get("sha")
+            except Exception:
+                pass
+        payload = {"message": message or f"apklab {TASK_ID} {path}", "branch": BRANCH, "content": content}
+        if sha:
+            payload["sha"] = sha
         st, body = api("PUT", f"/repos/{REPO}/contents/{path}", payload)
         if st in (200, 201):
             return True
-        print(f"put {path} 失败 {st}: {body[:200]}")
-        time.sleep(2)
+        last = (st, body[:200])
+        time.sleep(1 + attempt * 0.7)
+    print(f"put {path} 失败 {last}")
     return False
 
 def load(p):

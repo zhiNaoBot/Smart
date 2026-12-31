@@ -17,17 +17,29 @@ API = "https://api.github.com"
 def _req(method, path, body=None, raw=False):
     url = path if path.startswith("http") else API + path
     data = json.dumps(body).encode() if body is not None else None
-    req = urllib.request.Request(url, data=data, method=method)
-    req.add_header("Authorization", f"Bearer {TOKEN}")
-    req.add_header("Accept", "application/vnd.github.raw" if raw else "application/vnd.github+json")
-    req.add_header("User-Agent", "apklab-client")
-    if data:
-        req.add_header("Content-Type", "application/json")
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return r.status, r.read()
-    except urllib.error.HTTPError as e:
-        return e.code, e.read()
+    last = None
+    for attempt in range(5):
+        req = urllib.request.Request(url, data=data, method=method)
+        req.add_header("Authorization", f"Bearer {TOKEN}")
+        req.add_header("Accept", "application/vnd.github.raw" if raw else "application/vnd.github+json")
+        req.add_header("User-Agent", "apklab-client")
+        if data:
+            req.add_header("Content-Type", "application/json")
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.status, r.read()
+        except urllib.error.HTTPError as e:
+            if e.code < 500 and e.code != 429:
+                return e.code, e.read()
+            last = e
+            try:
+                e.read()
+            except Exception:
+                pass
+        except Exception as e:
+            last = e
+        time.sleep(1.5 * (attempt + 1))
+    return 0, str(last).encode()
 
 def put_file(task_id, name, content_bytes):
     b64 = base64.b64encode(content_bytes).decode()
