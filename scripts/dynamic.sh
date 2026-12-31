@@ -145,9 +145,33 @@ FRIDA_OK=false
 FRIDA_OUT="work/out/frida.log"
 : > "$FRIDA_OUT"
 
+CLICKS="$(python3 - "$TASK_ID" <<'PY'
+import json, sys
+try:
+    d = json.load(open(f"jobs/{sys.argv[1]}/task.json"))
+except Exception:
+    d = {}
+for c in (d.get("clicks") or []):
+    print(c)
+PY
+)"
+
 if [ "$INSTALLED" = "true" ] && [ "$LAUNCH" = "true" ]; then
   log "spawn + hook: $PACKAGE"
-  timeout $((DURATION + 25)) python3 scripts/run_frida.py "$PACKAGE" "$RUN_JS" "$DURATION" > "$FRIDA_OUT" 2>&1 || true
+  timeout $((DURATION + 25)) python3 scripts/run_frida.py "$PACKAGE" "$RUN_JS" "$DURATION" > "$FRIDA_OUT" 2>&1 &
+  FRIDA_BG=$!
+  sleep 7
+  UI_IDX=0
+  if [ -n "$CLICKS" ]; then
+    while IFS= read -r line; do
+      [ -z "$line" ] && continue
+      UI_IDX=$((UI_IDX + 1))
+      log "click: $line"
+      python3 scripts/autoclick.py "$line" "work/out/ui_${UI_IDX}.xml" || true
+      sleep 4
+    done <<< "$CLICKS"
+  fi
+  wait $FRIDA_BG 2>/dev/null || true
   if ! grep -q '\[frida\] script loaded' "$FRIDA_OUT" 2>/dev/null; then
     log "python 方式未成功，回落 CLI"
     timeout "$DURATION" frida -U -f "$PACKAGE" -l "$RUN_JS" -q -o "$FRIDA_OUT" 2>&1 || true

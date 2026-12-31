@@ -59,8 +59,10 @@ def put_file(task_id, name, content_bytes):
         raise RuntimeError(f"put {name} 失败 {st}: {body[:200]}")
     return st
 
-def submit(task_id, apk=None, apk_url="", script=None, mode="run", package="", duration=25, inject=False):
+def submit(task_id, apk=None, apk_url="", script=None, mode="run", package="", duration=25, inject=False, extra=None):
     task = {"mode": mode, "duration": duration}
+    if extra:
+        task.update(extra)
     if package: task["package"] = package
     if apk_url: task["apk_url"] = apk_url
     if inject: task["inject"] = True
