@@ -1,0 +1,120 @@
+name: apklab
+
+on:
+  workflow_dispatch:
+    inputs:
+      task_id:
+        description: "任务ID 只能用小写字母数字和横线"
+        required: true
+        type: string
+      mode:
+        description: "auto | static | inject | run | probe"
+        required: false
+        default: "auto"
+        type: string
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.plan.outputs.mode }}
+      package: ${{ steps.plan.outputs.package }}
+      run_dynamic: ${{ steps.plan.outputs.run_dynamic }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 装依赖
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq apktool aapt zip unzip python3 xz-utils
+          python3 -c "import requests" 2>/dev/null || pip install --quiet --break-system-packages requests
+          apktool --version || true
+          java -version || true
+
+      - name: 读取任务并下载APK
+        id: plan
+        env:
+          TASK_ID: ${{ inputs.task_id }}
+          MODE: ${{ inputs.mode }}
+        run: bash scripts/prepare.sh
+
+      - name: 静态分析
+        if: steps.plan.outputs.do_static == 'true'
+        env:
+          TASK_ID: ${{ inputs.task_id }}
+        run: bash scripts/analyze.sh
+
+      - name: frida-gadget 注入 + 重签名
+        if: steps.plan.outputs.do_inject == 'true'
+        env:
+          TASK_ID: ${{ inputs.task_id }}
+        run: bash scripts/inject.sh
+
+      - name: 写结果并回传仓库
+        env:
+          TASK_ID: ${{ inputs.task_id }}
+          STAGE: analyze
+        run: python3 scripts/report.py
+
+      - name: 上传产物
+        uses: actions/upload-artifact@v4
+        with:
+          name: apklab-${{ inputs.task_id }}-analyze
+          path: work/out/
+          retention-days: 14
+          if-no-files-found: warn
+
+  dynamic:
+    needs: analyze
+    if: needs.analyze.outputs.run_dynamic == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 装依赖
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq python3 xz-utils
+          python3 -c "import requests" 2>/dev/null || pip install --quiet --break-system-packages requests
+          echo "--- kvm ---"
+          ls -l /dev/kvm || echo "NO_KVM"
+
+      - name: 下载上一步产物
+        uses: actions/download-artifact@v4
+        with:
+          name: apklab-${{ inputs.task_id }}-analyze
+          path: work/out
+
+      - name: 起模拟器并跑 frida
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          target: google_apis
+          arch: x86_64
+          profile: pixel_2
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -memory 2048 -partition-size 4096
+          script: bash scripts/dynamic.sh
+        env:
+          TASK_ID: ${{ inputs.task_id }}
+          PACKAGE: ${{ needs.analyze.outputs.package }}
+
+      - name: 写结果并回传仓库
+        if: always()
+        env:
+          TASK_ID: ${{ inputs.task_id }}
+          STAGE: dynamic
+        run: python3 scripts/report.py
+
+      - name: 上传产物
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: apklab-${{ inputs.task_id }}-dynamic
+          path: work/out/
+          retention-days: 14
+          if-no-files-found: warn
