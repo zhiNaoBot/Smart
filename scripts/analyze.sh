@@ -91,4 +91,8 @@ if out["package"]:
 print(json.dumps({k: out[k] for k in ("package", "version", "class_count", "native_libs")}, ensure_ascii=False))
 PY
 
+# 给 dynamic 阶段用：原包也放进产物（若后面做了注入，inject.sh 会用注入版覆盖 app.apk）
+if [ -s work/app.apk ] && [ ! -s work/out/app.apk ]; then
+  cp work/app.apk work/out/app.apk
+fi
 echo "静态分析完成"
