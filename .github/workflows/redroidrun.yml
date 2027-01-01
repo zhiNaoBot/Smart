@@ -121,7 +121,7 @@ jobs:
           mkdir -p out
           adb -s $SERIAL logcat -d -v time > out/logcat.txt 2>/dev/null
 
-      - name: frida 动态 attach
+      - name: frida 动态 attach（先挂钩子，再点界面触发 native 加载）
         run: |
           set +e
           pip install --quiet --break-system-packages frida
@@ -130,19 +130,33 @@ jobs:
           URL="https://github.com/frida/frida/releases/download/${FV}/frida-server-${FV}-android-arm64.xz"
           curl -fL --retry 3 --max-time 420 -o /tmp/fs.xz "$URL" || { echo SERVER_DL_FAIL; exit 0; }
           xz -dc /tmp/fs.xz > /tmp/frida-server; chmod +x /tmp/frida-server
-          ls -l /tmp/frida-server
           adb -s $SERIAL root 2>&1 | tail -1; sleep 3
-          adb -s $SERIAL push /tmp/frida-server /data/local/tmp/frida-server 2>&1 | tail -2
+          adb -s $SERIAL push /tmp/frida-server /data/local/tmp/frida-server 2>&1 | tail -1
           adb -s $SERIAL shell "chmod 755 /data/local/tmp/frida-server"
-          adb -s $SERIAL shell "nohup /data/local/tmp/frida-server -D >/data/local/tmp/fs.log 2>&1 &" 2>&1
+          adb -s $SERIAL shell "killall frida-server 2>/dev/null; nohup /data/local/tmp/frida-server -D >/data/local/tmp/fs.log 2>&1 &" 2>&1
           sleep 6
-          echo "--- server 活着吗 ---"
-          adb -s $SERIAL shell "ps -A | grep -i frida" 2>&1
-          adb -s $SERIAL shell "cat /data/local/tmp/fs.log 2>/dev/null | tail -5" 2>&1
+          echo "--- server 状态 ---"; adb -s $SERIAL shell "ps -A | grep -i frida" 2>&1 | head -3
           adb -s $SERIAL forward tcp:27042 tcp:27042 2>&1
-          PID=$(adb -s $SERIAL shell "pidof ${{ inputs.package }}" | tr -d "\r")
+          PKG="${{ inputs.package }}"
+          PID=$(adb -s $SERIAL shell "pidof $PKG" | tr -d '\r')
           echo "目标 pid=[$PID]"
-          python3 scripts/probe_dynamic.py "${{ inputs.package }}" "${{ inputs.duration }}" "$PID" 2>&1 | tail -80
+          mkdir -p out
+          # 先挂上钩子再点按钮：native 库往往是点「框架/ROOT/启动」之后才 loadLibrary 的，
+          # 顺序反了就抓不到 RegisterNatives（上一单就是这么空的）
+          nohup python3 scripts/probe_dynamic.py "$PKG" 110 "$PID" > out/probe.log 2>&1 &
+          PROBE=$!
+          sleep 12
+          echo "===== 驱动界面（第一轮）====="
+          python3 scripts/ui_drive.py $SERIAL 5 2>&1 | tail -30
+          sleep 8
+          echo "===== 驱动界面（第二轮）====="
+          python3 scripts/ui_drive.py $SERIAL 4 2>&1 | tail -20
+          echo "===== 期间 native 库有没有出来 ====="
+          adb -s $SERIAL shell "dumpsys meminfo $PKG 2>/dev/null | grep -iE 'libmain|\.so' | head -10"
+          wait $PROBE
+          echo "===== 探针输出 ====="
+          tail -50 out/probe.log
+          adb -s $SERIAL logcat -d -v time 2>/dev/null | grep -iE "libmain|Unsatisfied|dlopen|JNI|FATAL" | tail -30
 
       - name: 截图取证
         run: |
