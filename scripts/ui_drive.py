@@ -74,9 +74,22 @@ def pick(nodes: list[dict]) -> dict | None:
     return scored[0][1]
 
 
+DESKTOP_HINTS = ("Gallery", "Contacts", "WebView Browser Tester", "Settings", "Clock", "Calendar")
+
+
+def relaunch(serial: str, pkg: str) -> None:
+    """界面飘到桌面/设置去了就把目标拉回前台（点完权限页按返回容易飘走）。"""
+    if not pkg:
+        return
+    sh(["adb", "-s", serial, "shell", "monkey", "-p", pkg, "-c",
+        "android.intent.category.LAUNCHER", "1"], 40)
+    time.sleep(3)
+
+
 def main() -> int:
     serial = sys.argv[1] if len(sys.argv) > 1 else "127.0.0.1:5555"
     rounds = int(sys.argv[2]) if len(sys.argv) > 2 else 4
+    pkg = sys.argv[3] if len(sys.argv) > 3 else ""
     os.makedirs("out", exist_ok=True)
     steps: list[dict] = []
 
@@ -86,6 +99,15 @@ def main() -> int:
         target = pick(nodes)
         step = {"round": i, "screen": texts[:14], "clicked": None}
         print(f"[ui {i}] 屏上: {texts[:10]}")
+        if pkg and texts and all((not t) or any(d.lower() in t.lower() for d in DESKTOP_HINTS) for t in texts[:5]):
+            print(f"[ui {i}] 跑到桌面/系统页了，把 {pkg} 拉回前台")
+            relaunch(serial, pkg)
+            _, nodes = dump(serial)
+            texts = [n["text"] for n in nodes if n["text"]][:20]
+            target = pick(nodes)
+            step["relaunched"] = True
+            step["screen"] = texts[:14]
+            print(f"[ui {i}] 拉回后屏上: {texts[:10]}")
         if target:
             cmd = ["adb", "-s", serial, "shell", "input", "tap", str(target["cx"]), str(target["cy"])]
             sh(cmd, 30)
