@@ -18,6 +18,28 @@ JS = r"""
 (function () {
   function send2(o) { try { send(o); } catch (e) {} }
 
+  // frida 17 把 findExportByName 收起来了，统一走这一层（不然 attach 直接 not a function）
+  function findExport(name) {
+    try {
+      if (typeof Module.findGlobalExportByName === "function") return Module.findGlobalExportByName(name);
+      if (typeof Module.findExportByName === "function") return Module.findExportByName(null, name);
+      if (typeof Module.getGlobalExportByName === "function") return Module.getGlobalExportByName(name);
+      var p = Process.findModuleByName(null);
+      if (p && p.findExportByName) return p.findExportByName(name);
+    } catch (e) {}
+    return null;
+  }
+
+  // frida 16.1+ enumerateExports 是异步的，直接当同步用会拿到 Promise
+  function enumExports(name, cb) {
+    try {
+      var r = Module.enumerateExports(name);
+      if (r && typeof r.then === "function") {
+        r.then(cb).catch(function (e) { send2({type: "exports_err", lib: name, err: String(e)}); });
+      } else { cb(r); }
+    } catch (e) { send2({type: "exports_err", lib: name, err: String(e)}); }
+  }
+
   function dumpModules() {
     var mods = Process.enumerateModules();
     var hot = mods.filter(function (m) {
@@ -28,17 +50,17 @@ JS = r"""
     send2({type: "modules_hot", count: hot.length,
            list: hot.map(function (m) { return {name: m.name, base: String(m.base), size: m.size, path: m.path}; })});
     hot.forEach(function (m) {
-      try {
-        var ex = Module.enumerateExports(m.name);
-        send2({type: "exports", lib: m.name, total: ex.length,
-               sample: ex.slice(0, 120).map(function (e) { return e.name + "|" + e.type; })});
-      } catch (e) { send2({type: "exports_err", lib: m.name, err: String(e)}); }
+      enumExports(m.name, function (ex) {
+        var arr = ex || [];
+        send2({type: "exports", lib: m.name, total: arr.length,
+               sample: arr.slice(0, 150).map(function (e) { return e.name + "|" + e.type; })});
+      });
     });
   }
 
   // JNI RegisterNatives：把 native 方法注册表整张掏出来（这就是写 hook 的索引）
   function hookRegisterNatives() {
-    var f = Module.findExportByName(null, "RegisterNatives");
+    var f = findExport("RegisterNatives");
     if (!f) { send2({type: "reg_err", err: "no RegisterNatives"}); return; }
     send2({type: "reg_hooked", addr: String(f)});
     Interceptor.attach(f, {
@@ -61,7 +83,7 @@ JS = r"""
 
   function hookDlopen() {
     ["android_dlopen_ext", "dlopen"].forEach(function (n) {
-      var p = Module.findExportByName(null, n);
+      var p = findExport(n);
       if (!p) return;
       try {
         Interceptor.attach(p, {
@@ -88,14 +110,13 @@ JS = r"""
         var h = Module.load(n);
         send2({type: "force_load", lib: n, handle: String(h)});
         try {
-          var jl = Module.findExportByName(n, "JNI_OnLoad");
+          var jl = findExport("JNI_OnLoad");
           if (jl) { send2({type: "has_JNI_OnLoad", lib: n, addr: String(jl)}); }
         } catch (e) {}
-        try {
-          var ex = Module.enumerateExports(n);
-          send2({type: "exports", lib: n, total: ex.length,
-                 sample: ex.slice(0, 150).map(function (e) { return e.name + "|" + e.type; })});
-        } catch (e) {}
+        enumExports(n, function (ex) {
+          send2({type: "exports", lib: n, total: (ex || []).length,
+                 sample: (ex || []).slice(0, 150).map(function (e) { return e.name + "|" + e.type; })});
+        });
       } catch (e) { send2({type: "force_load_err", lib: n, err: String(e)}); }
     });
   }
