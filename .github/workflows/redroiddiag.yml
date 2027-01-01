@@ -1,0 +1,113 @@
+name: redroiddiag
+
+# 一次把 redroid 在 ARM runner 上跑不通的原因挖穿：
+# 宿主内核 binder → binderfs 挂载 → 容器全量日志 → adb 三种连法 → 装 XFT 包实测 libmain.so
+on:
+  workflow_dispatch:
+
+jobs:
+  diag:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 一、宿主环境
+        run: |
+          set +e
+          uname -a; nproc; free -h; df -h /
+          echo "--- binder 设备 ---"; ls -l /dev/binder* 2>/dev/null || echo NO_BINDER_DEV
+          echo "--- binder 文件系统 ---"; grep -i binder /proc/filesystems || echo NO_BINDER_FS
+          echo "--- 内核模块 ---"; ls /lib/modules/$(uname -r)/kernel/drivers/android/ 2>/dev/null || echo NO_ANDROID_MODDIR
+          modinfo binder_linux 2>/dev/null | head -5 || echo NO_MODINFO
+
+      - name: 二、装 binder 并挂 binderfs
+        run: |
+          set +e
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq linux-modules-extra-$(uname -r) 2>&1 | tail -3 || echo NO_MODULES_EXTRA
+          sudo modprobe binder_linux devices="binder,hwbinder,vndbinder" 2>&1 || echo MODPROBE_FAIL
+          echo "--- modprobe 后 ---"; ls -l /dev/binder* 2>/dev/null || echo STILL_NO_DEV
+          grep -i binder /proc/filesystems || true
+          sudo mkdir -p /dev/binderfs
+          sudo mount -t binder binder /dev/binderfs 2>&1 || echo BINDERFS_MOUNT_FAIL
+          echo "--- binderfs 内容 ---"; ls -l /dev/binderfs 2>/dev/null || true
+          for d in binder hwbinder vndbinder; do sudo ln -sf /dev/binderfs/$d /dev/$d 2>/dev/null || true; done
+          ls -l /dev/binder* 2>/dev/null || echo NO_DEV_AFTER_LINK
+
+      - name: 三、起 redroid
+        run: |
+          set +e
+          mkdir -p /tmp/rd
+          sudo docker rm -f redroid 2>/dev/null
+          sudo docker run -d --privileged --name redroid \
+            -v /tmp/rd:/data \
+            -v /dev/binderfs:/dev/binderfs \
+            -p 5555:5555 \
+            redroid/redroid:12.0.0_64only-latest \
+            androidboot.hardware=redroid androidboot.redroid_width=1080 androidboot.redroid_height=1920 androidboot.redroid_dpi=320 androidboot.redroid_gpu_mode=guest
+          echo "--- 等 30 秒 ---"; sleep 30
+          echo "===== docker ps ====="; sudo docker ps -a
+          echo "===== docker logs（全量）====="; sudo docker logs redroid 2>&1 | tail -120
+          echo "===== inspect ====="; sudo docker inspect -f '{{.State.Status}} exit={{.State.ExitCode}} err={{.State.Error}}' redroid
+          echo "===== 容器内进程 ====="; sudo docker exec redroid ps -A 2>&1 | head -40
+          echo "===== 容器内 binder ====="; sudo docker exec redroid ls -l /dev/binder* 2>&1 | head -10
+          echo "===== 容器内 getprop ====="; sudo docker exec redroid getprop 2>&1 | head -20
+          echo "===== 端口监听 ====="; (ss -tlnp 2>/dev/null | grep 5555) || echo NO_5555_LISTEN
+
+      - name: 四、adb 连接（三种方式）
+        run: |
+          set +e
+          which adb || sudo apt-get install -y -qq android-tools-adb
+          adb kill-server; adb start-server
+          sleep 2
+          for tgt in 127.0.0.1:5555 localhost:5555; do
+            echo "--- connect $tgt ---"; adb connect $tgt; sleep 3; adb devices -l
+          done
+          for i in $(seq 1 24); do
+            st=$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
+            abi=$(adb shell getprop ro.product.cpu.abi 2>/dev/null | tr -d '\r')
+            echo "try $i boot=[$st] abi=[$abi]"
+            [ "$st" = "1" ] && break
+            sleep 5
+          done
+          echo "===== 最终 devices ====="; adb devices -l
+          echo "===== uname ====="; adb shell uname -a 2>&1 | head -3
+          echo "===== getprop 关键 ====="; adb shell "getprop ro.product.cpu.abi; getprop ro.build.version.release; getprop ro.build.version.sdk" 2>&1
+          echo "===== adb 错误诊断 ====="; adb shell echo PING 2>&1
+
+      - name: 五、装 XFT 靶包看 libmain.so
+        run: |
+          set +e
+          APK=jobs/crack-0018/apk
+          ls -l $APK || { echo NO_APK; exit 0; }
+          echo "===== install ====="; adb install -r -g $APK 2>&1 | tail -5
+          adb shell pm list packages 2>/dev/null | grep -i xft || echo NOT_INSTALLED
+          adb shell dumpsys package com.XFT.Kernel 2>/dev/null | grep -iE 'primaryCpuAbi|codePath|legacyNativeLibraryDir' | head -5
+          adb shell "appops set com.XFT.Kernel SYSTEM_ALERT_WINDOW allow" 2>&1
+          adb logcat -c 2>&1
+          adb shell monkey -p com.XFT.Kernel -c android.intent.category.LAUNCHER 1 2>&1 | tail -3
+          sleep 15
+          echo "===== 进程 ====="; adb shell ps -A 2>/dev/null | grep -i xft || echo NO_PROCESS
+          echo "===== native 库解压情况 ====="; adb shell "ls -l /data/app/*/*/com.XFT.Kernel*/lib/arm64/ 2>/dev/null | head" 2>&1
+          echo "===== logcat 关键行 ====="
+          adb logcat -d -v time 2>/dev/null | grep -iE "XFT|libmain|Unsatisfied|FATAL|AndroidRuntime|dlopen|linker" | tail -50 || echo NO_LOG
+
+      - name: 六、结论摘要
+        if: always()
+        run: |
+          set +e
+          echo "===== 结论 ====="
+          echo "host_arch: $(uname -m)"
+          echo "binder_dev: $(ls /dev/binder* 2>/dev/null | tr '\n' ' ' || echo NONE)"
+          echo "binder_fs: $(grep -c binder /proc/filesystems 2>/dev/null)"
+          echo "container: $(sudo docker inspect -f '{{.State.Status}}' redroid 2>/dev/null)"
+          echo "boot_completed: $(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')"
+          echo "abi: $(adb shell getprop ro.product.cpu.abi 2>/dev/null | tr -d '\r')"
+          echo "xft_installed: $(adb shell pm list packages 2>/dev/null | grep -ci xft)"
+          echo "xft_proc: $(adb shell ps -A 2>/dev/null | grep -ci xft)"
+          adb logcat -d 2>/dev/null | grep -ciE "UnsatisfiedLinkError" | sed 's/^/unsatisfied_count: /'
+
+      - name: 收尾
+        if: always()
+        run: sudo docker rm -f redroid 2>/dev/null || true
