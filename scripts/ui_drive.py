@@ -19,6 +19,8 @@ import sys
 import time
 
 WANT = [
+    ("开启悬浮窗", 12), ("悬浮窗", 11), ("去开启", 11), ("立即开启", 11), ("授权", 9),
+    ("下一步", 9), ("跳过", 7), ("我知道了", 8), ("允许", 9),
     ("框架", 10), ("运行环境", 8), ("启动", 9), ("运行", 9), ("开始", 9),
     ("ROOT", 7), ("允许", 8), ("同意", 8), ("确定", 7), ("继续", 7), ("我知道了", 6),
     ("install", 5), ("Install", 5), ("安装", 6),
@@ -100,6 +102,14 @@ def main() -> int:
         _ = mods
         pids = sh(["adb", "-s", serial, "shell", "ps -A"], 30)
         step["procs"] = [l.split()[-1] for l in pids.splitlines() if "XFT" in l or "Kernel" in l][:5]
+        # 点完停在系统页（比如"在其他应用上层显示"设置页）就退回来，不然永远卡这
+        _, nodes2 = dump(serial)
+        texts2 = [n["text"] for n in nodes2 if n["text"]]
+        if target and texts2 and texts2 == step["screen"]:
+            sh(["adb", "-s", serial, "shell", "input", "keyevent", "KEYCODE_BACK"], 20)
+            step["back"] = True
+            print(f"[ui {i}] 界面没动，按了返回键")
+            time.sleep(3)
 
     json.dump({"steps": steps}, open("out/ui_steps.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     return 0
