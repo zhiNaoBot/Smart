@@ -1,0 +1,11 @@
+[frida] connect device, package=com.XFT.Kernel duration=30s mode=attach
+[frida] device ok: Device(id='emulator-5554', name='Android Emulator 5554', dtype='usb')
+[frida] attach pid=4650
+[path] dir=/data/app/~~bZyem5Il051TRG0QB-iQtA==/com.XFT.Kernel-4JLWORYy5Ci6IIy3Q5r0qg==/lib/arm64 apk=/data/app/~~bZyem5Il051TRG0QB-iQtA==/com.XFT.Kernel-4JLWORYy5Ci6IIy3Q5r0qg==/base.apk
+[getns] system -> 0x0 err=null
+[getns] default -> 0x7ff88c9055d0 err=null
+[create] ns=0x7ff89899c290 err=null
+[loadext] libmain.so -> 0x0 err=dlopen failed: library "liblog.so" not found: needed by /data/app/~~bZyem5Il051TRG0QB-iQtA==/com.XFT.Kernel-4JLWORYy5Ci6IIy3Q5r0qg==/lib/arm64/libmain.so in namespace testns
+[loadext] abs -> 0x0 err=dlopen failed: library "liblog.so" not found: needed by /data/app/~~bZyem5Il051TRG0QB-iQtA==/com.XFT.Kernel-4JLWORYy5Ci6IIy3Q5r0qg==/lib/arm64/libmain.so in namespace testns
+[frida] script loaded
+[frida] done
