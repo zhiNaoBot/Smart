@@ -1,0 +1,105 @@
+01-01 11:31:17.940 D/AndroidRuntime( 4490): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-01 11:31:17.949 I/AndroidRuntime( 4490): Using default boot image
+01-01 11:31:17.949 I/AndroidRuntime( 4490): Leaving lock profiling enabled
+01-01 11:31:18.167 D/AndroidRuntime( 4490): Calling main entry com.android.commands.monkey.Monkey
+01-01 11:31:18.168 W/Monkey  ( 4490): args: [-p, com.XFT.Kernel, -c, android.intent.category.LAUNCHER, 1]
+01-01 11:31:18.168 W/Monkey  ( 4490):  arg: "com.XFT.Kernel"
+01-01 11:31:18.169 W/Monkey  ( 4490): data="com.XFT.Kernel"
+01-01 11:31:18.524 V/SplashScreenExceptionList(  526): SplashScreen checking exception for package com.XFT.Kernel (target sdk:29) -> false
+01-01 11:31:18.542 I/ActivityTaskManager(  526): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.XFT.Kernel/.MainActivity} with LAUNCH_MULTIPLE from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+01-01 11:31:18.555 V/WindowManagerShell(  839): Transition requested: android.os.BinderProxy@f9da4bb TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.XFT.Kernel/.MainActivity } baseActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} topActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} origActivity=null realActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} numActivities=1 lastActiveTime=61111 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@1f24dd8} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{4f32531 com.XFT.Kernel.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+01-01 11:31:18.584 I/ActivityManager(  526): Start proc 4513:com.XFT.Kernel/u0a192 for next-top-activity {com.XFT.Kernel/com.XFT.Kernel.MainActivity}
+01-01 11:31:18.607 I/com.XFT.Kernel( 4513): Late-enabling -Xcheck:jni
+01-01 11:31:18.654 I/com.XFT.Kernel( 4513): Using CollectorTypeCC GC.
+01-01 11:31:18.655 W/com.XFT.Kernel( 4513): Unexpected CPU variant for x86: x86_64.
+01-01 11:31:18.655 W/com.XFT.Kernel( 4513): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-01 11:31:18.758 I/AndroidRuntime( 4490): VM exiting with result code 0.
+01-01 11:31:18.871 W/ActivityTaskManager(  526): takeTaskSnapshot: taskId=8 not found or not visible
+01-01 11:31:18.976 D/CoreBackPreview(  526): Window{1bf2ee u0 Splash Screen com.XFT.Kernel}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b489a2, mPriority=0, mIsAnimationCallback=false}
+01-01 11:31:19.264 W/ziparchive( 4513): Unable to open '/data/app/~~Cax8a1BrKxGKQzWgp-dFEw==/com.XFT.Kernel-qrWnVVqD6b10O_UfcViXGw==/base.dm': No such file or directory
+01-01 11:31:19.264 W/ziparchive( 4513): Unable to open '/data/app/~~Cax8a1BrKxGKQzWgp-dFEw==/com.XFT.Kernel-qrWnVVqD6b10O_UfcViXGw==/base.dm': No such file or directory
+01-01 11:31:19.316 V/WindowManager(  526): Sent Transition #7 createdAt=01-01 11:31:18.480 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.XFT.Kernel/.MainActivity } baseActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} topActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} origActivity=null realActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} numActivities=1 lastActiveTime=61111 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{f3c8fe0 Task{53989a5 #8 type=standard A=10192:com.XFT.Kernel}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{7dfb299 com.XFT.Kernel.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+01-01 11:31:19.321 V/WindowManager(  526):     info={id=7 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{f3c8fe0 Task{53989a5 #8 type=standard A=10192:com.XFT.Kernel}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0x8c4ee12 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0},{WCT{RemoteToken{dffd95e Task{a3973a5 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x5e5d9e4 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0}]}
+01-01 11:31:19.464 D/nativeloader( 4513): Configuring clns-6 for other apk /data/app/~~Cax8a1BrKxGKQzWgp-dFEw==/com.XFT.Kernel-qrWnVVqD6b10O_UfcViXGw==/base.apk. target_sdk_version=29, uses_libraries=, library_path=/data/app/~~Cax8a1BrKxGKQzWgp-dFEw==/com.XFT.Kernel-qrWnVVqD6b10O_UfcViXGw==/lib/arm64:/data/app/~~Cax8a1BrKxGKQzWgp-dFEw==/com.XFT.Kernel-qrWnVVqD6b10O_UfcViXGw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.XFT.Kernel
+01-01 11:31:19.493 V/GraphicsEnvironment( 4513): ANGLE GameManagerService for com.XFT.Kernel: false
+01-01 11:31:19.493 V/GraphicsEnvironment( 4513): com.XFT.Kernel is not listed in per-application setting
+01-01 11:31:19.680 I/BlockstoreStorage( 1470): Clearing Blockstore Data for package com.XFT.Kernel [CONTEXT service_id=258 ]
+01-01 11:31:19.751 V/WindowManagerShell(  839): Transition requested: android.os.BinderProxy@d217d4e TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.XFT.Kernel/.MainActivity } baseActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} topActivity=ComponentInfo{com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity} origActivity=null realActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} numActivities=2 lastActiveTime=62336 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@3c44e6f} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{355677c com.android.permissioncontroller.permission.ui.GrantPermissionsActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+01-01 11:31:19.751 I/ActivityTaskManager(  526): START u0 {act=android.content.pm.action.REQUEST_PERMISSIONS pkg=com.google.android.permissioncontroller cmp=com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity (has extras)} with LAUNCH_MULTIPLE from uid 10192 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+01-01 11:31:19.917 D/CoreBackPreview(  526): Window{cd0b8e7 u0 com.XFT.Kernel/com.XFT.Kernel.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@aa58730, mPriority=0, mIsAnimationCallback=false}
+01-01 11:31:20.319 I/ActivityTaskManager(  526): Displayed com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity for user 0: +2s69ms
+01-01 11:31:20.319 V/WindowManager(  526): Sent Transition #8 createdAt=01-01 11:31:19.719 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.XFT.Kernel/.MainActivity } baseActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} topActivity=ComponentInfo{com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity} origActivity=null realActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} numActivities=2 lastActiveTime=62336 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{f3c8fe0 Task{53989a5 #8 type=standard A=10192:com.XFT.Kernel}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{a41c449 com.android.permissioncontroller.permission.ui.GrantPermissionsActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+01-01 11:31:20.793 D/CoreBackPreview(  526): Window{d81dddf u0 com.XFT.Kernel/com.XFT.Kernel.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ab37f3f, mPriority=0, mIsAnimationCallback=false}
+01-01 11:31:20.800 W/InputManager-JNI(  526): Input channel object '1bf2ee Splash Screen com.XFT.Kernel (client)' was disposed without first being removed with the input manager!
+01-01 11:31:22.987 I/AiAiEcho( 1715): Settings changed for uri: content://settings/secure/dropbox:data_app_crash
+01-01 11:31:24.809 D/AndroidRuntime( 4668): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-01 11:31:24.819 I/AndroidRuntime( 4668): Using default boot image
+01-01 11:31:24.819 I/AndroidRuntime( 4668): Leaving lock profiling enabled
+01-01 11:31:25.009 D/AndroidRuntime( 4668): Calling main entry com.android.commands.uiautomator.Launcher
+01-01 11:31:25.554 I/AiAiEcho( 1715): Settings changed for uri: content://settings/secure/dropbox:data_app_crash
+01-01 11:31:26.107 D/AndroidRuntime( 4668): Shutting down VM
+01-01 11:31:27.015 D/CoreBackPreview(  526): Window{cd0b8e7 u0 com.XFT.Kernel/com.XFT.Kernel.MainActivity}: Setting back callback null
+01-01 11:31:27.026 W/InputManager-JNI(  526): Input channel object 'cd0b8e7 com.XFT.Kernel/com.XFT.Kernel.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 11:31:27.188 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:27.283 I/ImeTracker(  526): com.XFT.Kernel:f3796586: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 11:31:27.284 I/ImeTracker(  526): com.XFT.Kernel:f3796586: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 11:31:27.287 I/GoogleInputMethodService( 1558): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.XFT.Kernel fieldId=0 fieldName=null extras=null}, false)
+01-01 11:31:31.144 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:32.046 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:34.710 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:34.964 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:35.245 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:35.266 W/ActivityManager(  526): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.RoutinesJobIntentService in 1000ms for connection
+01-01 11:31:35.266 W/ActivityManager(  526): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.ComputeNewInferencesJobService in 11000ms for connection
+01-01 11:31:35.266 W/ActivityManager(  526): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.PruneDatabaseJobService in 21000ms for connection
+01-01 11:31:36.724 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:37.669 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:37.890 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:38.114 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:38.447 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:38.804 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:39.022 E/AppOps  (  526): 	at com.android.server.wm.ActivityTaskManagerService.hasSystemAlertWindowPermission(ActivityTaskManagerService.java:1076)
+01-01 11:31:39.022 E/AppOps  (  526): 	at com.android.server.wm.ActivityTaskManagerService$LocalService.hasSystemAlertWindowPermission(ActivityTaskManagerService.java:7006)
+01-01 11:31:39.487 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:40.096 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:40.476 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:40.497 I/ContentCaptureHelper( 1096): Setting logging level to DEBUG
+01-01 11:31:40.555 I/ActivityTaskManager(  526): Activity reported stop, but no longer stopping: ActivityRecord{83fe5db u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} STOPPED
+01-01 11:31:42.140 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:42.267 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:42.404 W/A       ( 1834): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 11:31:43.292 I/NamespaceManager( 1421): Package com.google.android.crashrecovery name not found! Using module version.
+01-01 11:31:43.299 I/NamespaceManager( 1421): Package com.google.android.crashrecovery name not found! Using module version.
+--- pkg abi ---
+    codePath=/data/app/~~Cax8a1BrKxGKQzWgp-dFEw==/com.XFT.Kernel-qrWnVVqD6b10O_UfcViXGw==
+    legacyNativeLibraryDir=/data/app/~~Cax8a1BrKxGKQzWgp-dFEw==/com.XFT.Kernel-qrWnVVqD6b10O_UfcViXGw==/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+total 24
+drwxr-xr-x 3 system system 4096 2027-01-01 11:31 .
+drwxrwxr-x 3 system system 4096 2027-01-01 11:31 ..
+drwxr-xr-x 2 system system 4096 2027-01-01 11:31 arm64
+total 6440
+drwxr-xr-x 2 system system    4096 2027-01-01 11:31 .
+drwxr-xr-x 3 system system    4096 2027-01-01 11:31 ..
+-rwxr-xr-x 1 system system 6571936 2026-12-05 13:22 libmain.so
+--- props ---
+abi64=x86_64
+abilist=x86_64,arm64-v8a
+bridge=libndk_translation.so
+b64list=x86_64,arm64-v8a
+[dalvik.vm.isa.x86_64.features]: [default]
+[dalvik.vm.isa.x86_64.variant]: [x86_64]
+[ro.config.alarm_alert]: [Alarm_Classic.ogg]
+[ro.dalvik.vm.isa.arm]: [x86]
+[ro.dalvik.vm.isa.arm64]: [x86_64]
+[ro.dalvik.vm.native.bridge]: [libndk_translation.so]
+[ro.enable.native.bridge.exec]: [1]
+[ro.odm.product.cpu.abilist]: [x86_64,arm64-v8a]
+[ro.odm.product.cpu.abilist64]: [x86_64,arm64-v8a]
+[ro.product.cpu.abilist]: [x86_64,arm64-v8a]
+[ro.product.cpu.abilist64]: [x86_64,arm64-v8a]
+[ro.system.product.cpu.abilist]: [x86_64,arm64-v8a]
+[ro.system.product.cpu.abilist64]: [x86_64,arm64-v8a]
+[ro.vendor.product.cpu.abilist]: [x86_64,arm64-v8a]
+[ro.vendor.product.cpu.abilist64]: [x86_64,arm64-v8a]
