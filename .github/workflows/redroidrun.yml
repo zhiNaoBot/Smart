@@ -1,4 +1,5 @@
 name: redroidrun
+run-name: apklab-${{ inputs.task_id }}
 
 # 原生 arm64 安卓盒子里跑一单真动态：
 # redroid(arm64) → adb 固定设备口 → 装包 → 启动 → 抓 libmain 加载 → frida attach → 掏内存模块/导出符号 → 截图
