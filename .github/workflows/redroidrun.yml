@@ -1,0 +1,180 @@
+name: redroidrun
+
+# 原生 arm64 安卓盒子里跑一单真动态：
+# redroid(arm64) → adb 固定设备口 → 装包 → 启动 → 抓 libmain 加载 → frida attach → 掏内存模块/导出符号 → 截图
+on:
+  workflow_dispatch:
+    inputs:
+      task_id:
+        description: "任务ID"
+        required: true
+        default: "run-0001"
+      apk_path:
+        description: "仓库里的 APK 路径"
+        required: true
+        default: "jobs/crack-0018/apk"
+      package:
+        description: "包名（空则自动从 manifest 读）"
+        required: false
+        default: "com.XFT.Kernel"
+      duration:
+        description: "跑多久（秒）"
+        required: false
+        default: "40"
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 45
+    env:
+      SERIAL: "127.0.0.1:5555"
+      TID: ${{ inputs.task_id }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 准备 binder + 起 redroid
+        run: |
+          set +e
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq linux-modules-extra-$(uname -r) || true
+          sudo modprobe binder_linux devices="binder,hwbinder,vndbinder" || true
+          sudo mkdir -p /dev/binderfs
+          sudo mount -t binder binder /dev/binderfs || true
+          for d in binder hwbinder vndbinder; do sudo ln -sf /dev/binderfs/$d /dev/$d 2>/dev/null; done
+          ls -l /dev/binder* || true
+          mkdir -p /tmp/rd
+          sudo docker rm -f redroid 2>/dev/null
+          sudo docker run -d --privileged --name redroid \
+            -v /tmp/rd:/data -v /dev/binderfs:/dev/binderfs -p 5555:5555 \
+            redroid/redroid:12.0.0_64only-latest \
+            androidboot.hardware=redroid androidboot.redroid_width=1080 \
+            androidboot.redroid_height=1920 androidboot.redroid_dpi=320 \
+            androidboot.redroid_gpu_mode=guest
+          sleep 25
+
+      - name: 等设备起来（固定一个口）
+        run: |
+          set +e
+          which adb || sudo apt-get install -y -qq android-tools-adb
+          adb kill-server; adb start-server; sleep 2
+          adb connect 127.0.0.1:5555 >/dev/null
+          adb disconnect localhost:5555 >/dev/null 2>&1
+          for i in $(seq 1 40); do
+            st=$(adb -s $SERIAL shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
+            echo "try $i boot=[$st]"
+            [ "$st" = "1" ] && break
+            sleep 5
+          done
+          adb devices -l
+          echo "abi=$(adb -s $SERIAL shell getprop ro.product.cpu.abi | tr -d '\r')"
+          echo "sdk=$(adb -s $SERIAL shell getprop ro.build.version.sdk | tr -d '\r')"
+          echo "arch=$(adb -s $SERIAL shell uname -m | tr -d '\r')"
+
+      - name: 装包并启动
+        run: |
+          set +e
+          APK="${{ inputs.apk_path }}"
+          ls -l "$APK" || { echo NO_APK; exit 1; }
+          adb -s $SERIAL install -r -g "$APK" 2>&1 | tail -3
+          adb -s $SERIAL shell "appops set ${{ inputs.package }} SYSTEM_ALERT_WINDOW allow" 2>&1
+          adb -s $SERIAL shell "appops set ${{ inputs.package }} MANAGE_EXTERNAL_STORAGE allow" 2>&1
+          echo "--- 装到哪了 ---"
+          adb -s $SERIAL shell "dumpsys package ${{ inputs.package }}" 2>/dev/null | grep -iE 'primaryCpuAbi|codePath|legacyNativeLibraryDir' | head -5
+          adb -s $SERIAL logcat -c
+          adb -s $SERIAL shell monkey -p ${{ inputs.package }} -c android.intent.category.LAUNCHER 1 2>&1 | tail -2
+          sleep 12
+          echo "--- 进程 ---"; adb -s $SERIAL shell "ps -A" 2>/dev/null | grep -iE "xft|Kernel" || echo NO_PROC
+          echo "--- 解压出的 native 库 ---"
+          adb -s $SERIAL shell "ls -l /data/app/*/*/lib/arm64/ 2>/dev/null | head" 2>&1 | head -12
+          echo "--- libmain 加载情况 ---"
+          adb -s $SERIAL logcat -d 2>/dev/null | grep -iE "libmain|Unsatisfied|dlopen|JNI|XFT|FATAL" | tail -40
+          mkdir -p out
+          adb -s $SERIAL logcat -d -v time > out/logcat.txt 2>/dev/null
+
+      - name: frida 动态 attach
+        run: |
+          set +e
+          pip install --quiet --break-system-packages frida
+          FV=$(python3 -c 'import frida;print(frida.__version__)')
+          echo "frida client=$FV"
+          URL="https://github.com/frida/frida/releases/download/${FV}/frida-server-${FV}-android-arm64.xz"
+          curl -fL --retry 3 --max-time 420 -o /tmp/fs.xz "$URL" || { echo SERVER_DL_FAIL; exit 0; }
+          xz -dc /tmp/fs.xz > /tmp/frida-server; chmod +x /tmp/frida-server
+          ls -l /tmp/frida-server
+          adb -s $SERIAL root 2>&1 | tail -1; sleep 3
+          adb -s $SERIAL push /tmp/frida-server /data/local/tmp/frida-server 2>&1 | tail -2
+          adb -s $SERIAL shell "chmod 755 /data/local/tmp/frida-server"
+          adb -s $SERIAL shell "nohup /data/local/tmp/frida-server -D >/data/local/tmp/fs.log 2>&1 &" 2>&1
+          sleep 6
+          echo "--- server 活着吗 ---"
+          adb -s $SERIAL shell "ps -A | grep -i frida" 2>&1
+          adb -s $SERIAL shell "cat /data/local/tmp/fs.log 2>/dev/null | tail -5" 2>&1
+          adb -s $SERIAL forward tcp:27042 tcp:27042 2>&1
+          python3 scripts/probe_dynamic.py "${{ inputs.package }}" "${{ inputs.duration }}" 2>&1 | tail -80
+
+      - name: 截图取证
+        run: |
+          set +e
+          mkdir -p out/shots
+          adb -s $SERIAL shell input keyevent KEYCODE_WAKEUP 2>/dev/null
+          for i in 1 2 3; do
+            adb -s $SERIAL exec-out screencap -p > out/shots/shot$i.png 2>/dev/null
+            sleep 3
+          done
+          ls -l out/shots/
+          adb -s $SERIAL shell uiautomator dump /sdcard/ui.xml 2>/dev/null >/dev/null
+          adb -s $SERIAL pull /sdcard/ui.xml out/ui.xml 2>/dev/null | tail -1
+
+      - name: 写结果回仓库
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set +e
+          mkdir -p results
+          python3 - <<'PY'
+          import json, os, glob, subprocess, time
+          tid = os.environ.get("TID", "run")
+          out = {
+            "task_id": tid,
+            "run_url": f"{os.environ.get('GITHUB_SERVER_URL','https://github.com')}/{os.environ.get('GITHUB_REPOSITORY','')}/actions/runs/{os.environ.get('GITHUB_RUN_ID','')}",
+            "stage": "dynamic",
+            "updated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            "shots": sorted(os.path.basename(p) for p in glob.glob("out/shots/*.png")),
+            "logcat_bytes": os.path.getsize("out/logcat.txt") if os.path.exists("out/logcat.txt") else 0,
+          }
+          probe = "out/probe.json"
+          if os.path.exists(probe):
+              try: out["probe"] = json.load(open(probe, encoding="utf-8"))
+              except Exception as e: out["probe_err"] = str(e)
+          # logcat 关键行
+          if os.path.exists("out/logcat.txt"):
+              txt = open("out/logcat.txt", encoding="utf-8", errors="replace").read()
+              keys = [l for l in txt.splitlines() if any(k in l for k in
+                      ("libmain", "UnsatisfiedLinkError", "dlopen", "FATAL", "XFT", "JNI"))]
+              out["logcat_key"] = keys[-60:]
+              out["libmain_loaded"] = any("libmain" in l and "loaded" in l.lower() or "libmain.so" in l for l in txt.splitlines())
+              out["unsatisfied"] = sum(1 for l in txt.splitlines() if "UnsatisfiedLinkError" in l)
+          open(f"results/{tid}.json", "w", encoding="utf-8").write(json.dumps(out, ensure_ascii=False, indent=2))
+          print(json.dumps(out, ensure_ascii=False)[:1500])
+          PY
+          git config user.name apklab
+          git config user.email apklab@local
+          git add "results/${TID}.json" || true
+          git commit -m "dynamic result ${TID}" || true
+          git push || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dynamic-${{ inputs.task_id }}
+          path: out/
+          retention-days: 14
+          if-no-files-found: warn
+
+      - name: 收尾
+        if: always()
+        run: sudo docker rm -f redroid 2>/dev/null || true
