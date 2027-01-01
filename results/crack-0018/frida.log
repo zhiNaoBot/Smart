@@ -1,0 +1,10 @@
+[frida] connect device, package=com.XFT.Kernel duration=30s mode=attach
+[frida] device ok: Device(id='emulator-5554', name='Android Emulator 5554', dtype='usb')
+[frida] attach pid=4645
+[path] dir=/data/app/~~wtmLUWYavAEKz-PdUxG91Q==/com.XFT.Kernel-ZNKptS0HArjpE9Vv4bP6IA==/lib/arm64
+[create] ns=0x7938e99db290 err=null
+[getns] default=0x7936364055d0 err=null
+[link] r=1 err=null
+[loadext] libmain.so -> 0x0 err=dlopen failed: library "libz.so" not found: needed by /data/app/~~wtmLUWYavAEKz-PdUxG91Q==/com.XFT.Kernel-ZNKptS0HArjpE9Vv4bP6IA==/lib/arm64/libmain.so in namespace t2
+[frida] script loaded
+[frida] done
