@@ -157,9 +157,9 @@ PY
 )"
 
 if [ "$INSTALLED" = "true" ] && [ "$LAUNCH" = "true" ]; then
-  log "spawn + hook: $PACKAGE"
+  log "attach + hook: $PACKAGE"
   adb logcat -c >/dev/null 2>&1 || true
-  timeout $((DURATION + 25)) python3 scripts/run_frida.py "$PACKAGE" "$RUN_JS" "$DURATION" > "$FRIDA_OUT" 2>&1 &
+  timeout $((DURATION + 40)) python3 scripts/run_frida.py "$PACKAGE" "$RUN_JS" "$DURATION" attach > "$FRIDA_OUT" 2>&1 &
   FRIDA_BG=$!
   sleep 7
   UI_IDX=0
@@ -175,7 +175,7 @@ if [ "$INSTALLED" = "true" ] && [ "$LAUNCH" = "true" ]; then
   wait $FRIDA_BG 2>/dev/null || true
   if ! grep -q '\[frida\] script loaded' "$FRIDA_OUT" 2>/dev/null; then
     log "python 方式未成功，回落 CLI"
-    timeout "$DURATION" frida -U -f "$PACKAGE" -l "$RUN_JS" -q -o "$FRIDA_OUT" 2>&1 || true
+    timeout "$DURATION" frida -U -n "$PACKAGE" -l "$RUN_JS" -q -o "$FRIDA_OUT" 2>&1 || true
   fi
   if grep -q '\[frida\] script loaded' "$FRIDA_OUT" 2>/dev/null; then FRIDA_OK=true; fi
 else
