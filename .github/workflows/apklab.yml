@@ -109,7 +109,7 @@ jobs:
       - name: 起模拟器并跑 frida
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 30
+          api-level: 34
           target: google_apis
           arch: x86_64
           profile: pixel_2
