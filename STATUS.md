@@ -2,6 +2,8 @@
 
 - 仓库：zhiNaoBot/Smart（main）
 - 当前版本：全链路打通（2027-01-01 00:39 北京时间）
+- 2027-01-01 18:00 新增 docs/HOW-IT-WORKS.md：讲清"没有本地设备怎么跑动态分析"（云端 runner + Android 模拟器）、
+  关键坑、机器人三步接入（submit/wait/read）。apklab-smart.zip 已重新打包（含最新 scripts 与该文档）。
 
 ## 本轮修掉的问题（已排除原因）
 
