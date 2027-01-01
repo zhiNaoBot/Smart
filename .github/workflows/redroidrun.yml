@@ -76,21 +76,48 @@ jobs:
       - name: 装包并启动
         run: |
           set +e
-          APK="${{ inputs.apk_path }}"
-          ls -l "$APK" || { echo NO_APK; exit 1; }
-          adb -s $SERIAL install -r -g "$APK" 2>&1 | tail -3
-          adb -s $SERIAL shell "appops set ${{ inputs.package }} SYSTEM_ALERT_WINDOW allow" 2>&1
-          adb -s $SERIAL shell "appops set ${{ inputs.package }} MANAGE_EXTERNAL_STORAGE allow" 2>&1
-          echo "--- 装到哪了 ---"
-          adb -s $SERIAL shell "dumpsys package ${{ inputs.package }}" 2>/dev/null | grep -iE 'primaryCpuAbi|codePath|legacyNativeLibraryDir' | head -5
+          SRC="${{ inputs.apk_path }}"
+          PKG="${{ inputs.package }}"
+          ls -l "$SRC" || { echo "没有包: $SRC"; exit 1; }
+          # adb 只认 .apk 结尾的文件名，直接传没有后缀的文件会被拒装（踩过：装都没装，后面全空跑）
+          cp "$SRC" /tmp/app.apk
+          ls -l /tmp/app.apk
+          echo "===== install ====="
+          OUT=$(adb -s $SERIAL install -r -g /tmp/app.apk 2>&1)
+          echo "$OUT"
+          echo "$OUT" | grep -qi "Success" || { echo "INSTALL_FAILED"; }
+          echo "===== 确认装上了 ====="
+          adb -s $SERIAL shell pm list packages 2>/dev/null | grep -i "$PKG" || echo NOT_INSTALLED
+          adb -s $SERIAL shell "dumpsys package $PKG" 2>/dev/null | grep -iE 'primaryCpuAbi|codePath|legacyNativeLibraryDir|versionName' | head -6
+          echo "===== 授权 ====="
+          adb -s $SERIAL shell "appops set $PKG SYSTEM_ALERT_WINDOW allow" 2>&1
+          adb -s $SERIAL shell "appops set $PKG MANAGE_EXTERNAL_STORAGE allow" 2>&1
+          adb -s $SERIAL shell "pm grant $PKG android.permission.READ_EXTERNAL_STORAGE" 2>&1 | head -1
+          echo "===== 启动（先点名 Activity，拉不起来再 monkey）====="
           adb -s $SERIAL logcat -c
-          adb -s $SERIAL shell monkey -p ${{ inputs.package }} -c android.intent.category.LAUNCHER 1 2>&1 | tail -2
-          sleep 12
-          echo "--- 进程 ---"; adb -s $SERIAL shell "ps -A" 2>/dev/null | grep -iE "xft|Kernel" || echo NO_PROC
-          echo "--- 解压出的 native 库 ---"
-          adb -s $SERIAL shell "ls -l /data/app/*/*/lib/arm64/ 2>/dev/null | head" 2>&1 | head -12
-          echo "--- libmain 加载情况 ---"
-          adb -s $SERIAL logcat -d 2>/dev/null | grep -iE "libmain|Unsatisfied|dlopen|JNI|XFT|FATAL" | tail -40
+          ACT=$(adb -s $SERIAL shell "cmd package resolve-activity --brief $PKG" 2>/dev/null | tail -1 | tr -d '\r')
+          echo "resolve-activity: [$ACT]"
+          if echo "$ACT" | grep -q "/"; then
+            adb -s $SERIAL shell "am start -W -n $ACT" 2>&1 | tail -6
+          fi
+          sleep 3
+          if ! adb -s $SERIAL shell "pidof $PKG" 2>/dev/null | tr -d '\r' | grep -q .; then
+            echo "点名启动没起，换 monkey"
+            adb -s $SERIAL shell "am start -W -a android.intent.action.MAIN -c android.intent.category.LAUNCHER $PKG" 2>&1 | tail -4
+            sleep 5
+          fi
+          echo "===== 进程 ====="
+          for i in 1 2 3 4 5 6; do
+            P=$(adb -s $SERIAL shell "pidof $PKG" 2>/dev/null | tr -d '\r')
+            echo "try $i pid=[$P]"
+            [ -n "$P" ] && break
+            sleep 3
+          done
+          adb -s $SERIAL shell "ps -A" 2>/dev/null | grep -iE "xft|Kernel" | head -5 || echo NO_PROC
+          echo "===== 解压出的 native 库 ====="
+          adb -s $SERIAL shell "ls -l /data/app/*/*$PKG*/lib/arm64/ 2>/dev/null | head" 2>&1 | head -10
+          echo "===== libmain 加载情况 ====="
+          adb -s $SERIAL logcat -d 2>/dev/null | grep -iE "libmain|Unsatisfied|dlopen|JNI|FATAL|AndroidRuntime|linker" | tail -40
           mkdir -p out
           adb -s $SERIAL logcat -d -v time > out/logcat.txt 2>/dev/null
 
@@ -113,7 +140,9 @@ jobs:
           adb -s $SERIAL shell "ps -A | grep -i frida" 2>&1
           adb -s $SERIAL shell "cat /data/local/tmp/fs.log 2>/dev/null | tail -5" 2>&1
           adb -s $SERIAL forward tcp:27042 tcp:27042 2>&1
-          python3 scripts/probe_dynamic.py "${{ inputs.package }}" "${{ inputs.duration }}" 2>&1 | tail -80
+          PID=$(adb -s $SERIAL shell "pidof ${{ inputs.package }}" | tr -d "\r")
+          echo "目标 pid=[$PID]"
+          python3 scripts/probe_dynamic.py "${{ inputs.package }}" "${{ inputs.duration }}" "$PID" 2>&1 | tail -80
 
       - name: 截图取证
         run: |
