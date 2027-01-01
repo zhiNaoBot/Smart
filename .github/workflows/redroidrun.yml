@@ -73,6 +73,13 @@ jobs:
           echo "sdk=$(adb -s $SERIAL shell getprop ro.build.version.sdk | tr -d '\r')"
           echo "arch=$(adb -s $SERIAL shell uname -m | tr -d '\r')"
 
+      - name: 读 native 符号表（不依赖 frida，先把 hook 目标找出来）
+        run: |
+          set +e
+          python3 scripts/elf_symbols.py "${{ inputs.apk_path }}" out/lib 2>&1 | tail -8
+          mkdir -p out
+          python3 scripts/sum_kb.py 2>/dev/null || echo "（跳过摘要）"
+
       - name: 装包并启动
         run: |
           set +e
@@ -189,6 +196,10 @@ jobs:
             "shots": sorted(os.path.basename(p) for p in glob.glob("out/shots/*.png")),
             "logcat_bytes": os.path.getsize("out/logcat.txt") if os.path.exists("out/logcat.txt") else 0,
           }
+          sym = "out/native_symbols.json"
+          if os.path.exists(sym):
+              try: out["native_symbols"] = json.load(open(sym, encoding="utf-8"))
+              except Exception as e: out["native_symbols_err"] = str(e)
           probe = "out/probe.json"
           if os.path.exists(probe):
               try: out["probe"] = json.load(open(probe, encoding="utf-8"))
