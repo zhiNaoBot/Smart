@@ -1,0 +1,327 @@
+{
+  "task_id": "run-0003",
+  "run_url": "https://github.com/zhiNaoBot/Smart/actions/runs/53163101028",
+  "stage": "dynamic",
+  "updated_at": "2027-01-01T16:06:59Z",
+  "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png"
+  ],
+  "logcat_bytes": 14699,
+  "probe": {
+    "info": {
+      "package": "com.XFT.Kernel",
+      "duration": 40,
+      "attach_mode": "attach-pid",
+      "ok": true,
+      "frida": "17.32.3",
+      "device": "redroid12 arm64 only",
+      "device_kind": "usb",
+      "pid": 1847,
+      "events": 21,
+      "hot_libs": [
+        {
+          "name": "libnativeloader.so",
+          "base": "0xfb6c53a55000",
+          "size": 151552,
+          "path": "/apex/com.android.art/lib64/libnativeloader.so"
+        },
+        {
+          "name": "libappfuse.so",
+          "base": "0xfb6c486e6000",
+          "size": 53248,
+          "path": "/system/lib64/libappfuse.so"
+        },
+        {
+          "name": "libnativebridge_lazy.so",
+          "base": "0xfb6c5e5de000",
+          "size": 16384,
+          "path": "/system/lib64/libnativebridge_lazy.so"
+        },
+        {
+          "name": "libnativeloader_lazy.so",
+          "base": "0xfb6c627e9000",
+          "size": 16384,
+          "path": "/system/lib64/libnativeloader_lazy.so"
+        },
+        {
+          "name": "libnativedisplay.so",
+          "base": "0xfb6c5e3c3000",
+          "size": 77824,
+          "path": "/system/lib64/libnativedisplay.so"
+        },
+        {
+          "name": "libnativewindow.so",
+          "base": "0xfb6c585b5000",
+          "size": 28672,
+          "path": "/system/lib64/libnativewindow.so"
+        },
+        {
+          "name": "libnativebridge.so",
+          "base": "0xfb6c5701a000",
+          "size": 24576,
+          "path": "/apex/com.android.art/lib64/libnativebridge.so"
+        },
+        {
+          "name": "libnativehelper.so",
+          "base": "0xfb6c63289000",
+          "size": 32768,
+          "path": "/apex/com.android.art/lib64/libnativehelper.so"
+        }
+      ],
+      "libmain_loaded": false,
+      "jni_registrations": 0,
+      "jni_methods": [],
+      "exports_libs": {},
+      "dlopen_seen": [],
+      "结论": "frida 已挂上，但目标库没看到（可能启动即崩或库在别的进程）"
+    },
+    "events": [
+      {
+        "type": "reg_err",
+        "err": "TypeError: not a function",
+        "_t": 1798819567.7
+      },
+      {
+        "type": "env",
+        "pid": 1847,
+        "arch": "arm64",
+        "ptrSize": 8,
+        "module_count": 302,
+        "_t": 1798819568.9
+      },
+      {
+        "type": "modules_hot",
+        "count": 8,
+        "list": [
+          {
+            "name": "libnativeloader.so",
+            "base": "0xfb6c53a55000",
+            "size": 151552,
+            "path": "/apex/com.android.art/lib64/libnativeloader.so"
+          },
+          {
+            "name": "libappfuse.so",
+            "base": "0xfb6c486e6000",
+            "size": 53248,
+            "path": "/system/lib64/libappfuse.so"
+          },
+          {
+            "name": "libnativebridge_lazy.so",
+            "base": "0xfb6c5e5de000",
+            "size": 16384,
+            "path": "/system/lib64/libnativebridge_lazy.so"
+          },
+          {
+            "name": "libnativeloader_lazy.so",
+            "base": "0xfb6c627e9000",
+            "size": 16384,
+            "path": "/system/lib64/libnativeloader_lazy.so"
+          },
+          {
+            "name": "libnativedisplay.so",
+            "base": "0xfb6c5e3c3000",
+            "size": 77824,
+            "path": "/system/lib64/libnativedisplay.so"
+          },
+          {
+            "name": "libnativewindow.so",
+            "base": "0xfb6c585b5000",
+            "size": 28672,
+            "path": "/system/lib64/libnativewindow.so"
+          },
+          {
+            "name": "libnativebridge.so",
+            "base": "0xfb6c5701a000",
+            "size": 24576,
+            "path": "/apex/com.android.art/lib64/libnativebridge.so"
+          },
+          {
+            "name": "libnativehelper.so",
+            "base": "0xfb6c63289000",
+            "size": 32768,
+            "path": "/apex/com.android.art/lib64/libnativehelper.so"
+          }
+        ],
+        "_t": 1798819568.9
+      },
+      {
+        "type": "exports_err",
+        "lib": "libnativeloader.so",
+        "err": "TypeError: not a function",
+        "_t": 1798819568.9
+      },
+      {
+        "type": "exports_err",
+        "lib": "libappfuse.so",
+        "err": "TypeError: not a function",
+        "_t": 1798819568.9
+      },
+      {
+        "type": "exports_err",
+        "lib": "libnativebridge_lazy.so",
+        "err": "TypeError: not a function",
+        "_t": 1798819568.9
+      },
+      {
+        "type": "exports_err",
+        "lib": "libnativeloader_lazy.so",
+        "err": "TypeError: not a function",
+        "_t": 1798819568.9
+      },
+      {
+        "type": "exports_err",
+        "lib": "libnativedisplay.so",
+        "err": "TypeError: not a function",
+        "_t": 1798819568.9
+      },
+      {
+        "type": "exports_err",
+        "lib": "libnativewindow.so",
+        "err": "TypeError: not a function",
+        "_t": 1798819568.9
+      },
+      {
+        "type": "exports_err",
+        "lib": "libnativebridge.so",
+        "err": "TypeError: not a function",
+        "_t": 1798819568.9
+      },
+      {
+        "type": "exports_err",
+        "lib": "libnativehelper.so",
+        "err": "TypeError: not a function",
+        "_t": 1798819568.9
+      },
+      {
+        "type": "env",
+        "pid": 1847,
+        "arch": "arm64",
+        "ptrSize": 8,
+        "module_count": 302,
+        "_t": 1798819573.71
+      },
+      {
+        "type": "modules_hot",
+        "count": 8,
+        "list": [
+          {
+            "name": "libnativeloader.so",
+            "base": "0xfb6c53a55000",
+            "size": 151552,
+            "path": "/apex/com.android.art/lib64/libnativeloader.so"
+          },
+          {
+            "name": "libappfuse.so",
+            "base": "0xfb6c486e6000",
+            "size": 53248,
+            "path": "/system/lib64/libappfuse.so"
+          },
+          {
+            "name": "libnativebridge_lazy.so",
+            "base": "0xfb6c5e5de000",
+            "size": 16384,
+            "path": "/system/lib64/libnativebridge_lazy.so"
+          },
+          {
+            "name": "libnativeloader_lazy.so",
+            "base": "0xfb6c627e9000",
+            "size": 16384,
+            "path": "/system/lib64/libnativeloader_lazy.so"
+          },
+          {
+            "name": "libnativedisplay.so",
+            "base": "0xfb6c5e3c3000",
+            "size": 77824,
+            "path": "/system/lib64/libnativedisplay.so"
+          },
+          {
+            "name": "libnativewindow.so",
+            "base": "0xfb6c585b5000",
+            "size": 28672,
+            "path": "/system/lib64/libnativewindow.so"
+          },
+          {
+            "name": "libnativebridge.so",
+            "base": "0xfb6c5701a000",
+            "size": 24576,
+            "path": "/apex/com.android.art/lib64/libnativebridge.so"
+          },
+          {
+            "name": "libnativehelper.so",
+            "base": "0xfb6c63289000",
+            "size": 32768,
+            "path": "/apex/com.android.art/lib64/libnativehelper.so"
+          }
+        ],
+        "_t": 1798819573.71
+      },
+      {
+        "type": "exports_err",
+        "lib": "libnativeloader.so",
+        "err": "TypeError: not a function",
+        "_t": 1798819573.71
+      },
+      {
+        "type": "exports_err",
+        "lib": "libappfuse.so",
+        "err": "TypeError: not a function",
+        "_t": 1798819573.71
+      },
+      {
+        "type": "exports_err",
+        "lib": "libnativebridge_lazy.so",
+        "err": "TypeError: not a function",
+        "_t": 1798819573.71
+      },
+      {
+        "type": "exports_err",
+        "lib": "libnativeloader_lazy.so",
+        "err": "TypeError: not a function",
+        "_t": 1798819573.71
+      },
+      {
+        "type": "exports_err",
+        "lib": "libnativedisplay.so",
+        "err": "TypeError: not a function",
+        "_t": 1798819573.71
+      },
+      {
+        "type": "exports_err",
+        "lib": "libnativewindow.so",
+        "err": "TypeError: not a function",
+        "_t": 1798819573.71
+      },
+      {
+        "type": "exports_err",
+        "lib": "libnativebridge.so",
+        "err": "TypeError: not a function",
+        "_t": 1798819573.71
+      },
+      {
+        "type": "exports_err",
+        "lib": "libnativehelper.so",
+        "err": "TypeError: not a function",
+        "_t": 1798819573.71
+      }
+    ]
+  },
+  "logcat_key": [
+    "01-01 16:05:49.550 I/ActivityTaskManager(  387): START u0 {flg=0x10000000 cmp=com.XFT.Kernel/.MainActivity} from uid 2000",
+    "01-01 16:05:49.556 V/SplashScreenExceptionList(  387): SplashScreen checking exception for package com.XFT.Kernel (target sdk:29) -> false",
+    "01-01 16:05:49.557 D/StartingSurfaceDrawer(  552): addSplashScreen com.XFT.Kernel theme=7f060000 task=11 suggestType=3",
+    "01-01 16:05:49.567 I/ActivityManager(  387): Start proc 1847:com.XFT.Kernel/u0a70 for pre-top-activity {com.XFT.Kernel/com.XFT.Kernel.MainActivity}",
+    "01-01 16:05:49.576 I/com.XFT.Kernel( 1847): Late-enabling -Xcheck:jni",
+    "01-01 16:05:49.621 V/GraphicsEnvironment( 1847): ANGLE Developer option for 'com.XFT.Kernel' set to: 'default'",
+    "01-01 16:05:49.625 D/libEGL  ( 1847): dlopen (libGLESv2_angle.so) success at 0xf5c0c7045a355941",
+    "01-01 16:05:49.709 D/libEGL  ( 1847): dlopen (libGLESv2_angle.so) success at 0xf5c0c7045a355941",
+    "01-01 16:05:49.720 D/vulkan  ( 1847): searching for layers in '/data/app/~~_nEneLWtNR5tzKD_Kk0FVQ==/com.XFT.Kernel-IFvQXeV5I9xw7bfa1vglUg==/lib/arm64'",
+    "01-01 16:05:49.720 D/vulkan  ( 1847): searching for layers in '/data/app/~~_nEneLWtNR5tzKD_Kk0FVQ==/com.XFT.Kernel-IFvQXeV5I9xw7bfa1vglUg==/base.apk!/lib/arm64-v8a'",
+    "01-01 16:05:49.969 D/libEGL  (  387): dlopen (libGLESv2_angle.so) success at 0xf5c0c7045a355941",
+    "01-01 16:05:50.044 W/InputManager-JNI(  387): Input channel object 'de69e0c com.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity (client)' was disposed without first being removed with the input manager!",
+    "01-01 16:05:50.304 W/InputManager-JNI(  387): Input channel object 'c20264d Splash Screen com.XFT.Kernel (client)' was disposed without first being removed with the input manager!"
+  ],
+  "libmain_loaded": false,
+  "unsatisfied": 0
+}
