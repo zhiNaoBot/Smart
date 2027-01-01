@@ -19,7 +19,7 @@ permissions:
 
 jobs:
   analyze:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.RUNNER_LABEL || 'ubuntu-latest' }}
     outputs:
       mode: ${{ steps.plan.outputs.mode }}
       package: ${{ steps.plan.outputs.package }}
@@ -82,7 +82,7 @@ jobs:
   dynamic:
     needs: analyze
     if: needs.analyze.outputs.run_dynamic == 'true'
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.RUNNER_LABEL || 'ubuntu-latest' }}
     steps:
       - uses: actions/checkout@v4
 
