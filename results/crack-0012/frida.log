@@ -1,0 +1,5 @@
+[frida] connect device, package=com.XFT.Kernel duration=30s mode=attach
+[frida] device ok: Device(id='emulator-5554', name='Android Emulator 5554', dtype='usb')
+[frida] 枚举了 147 个进程，没匹配到 com.XFT.Kernel（last_err=None）
+[frida] 进程样本: ['init', 'init', 'ueventd', 'prng_seeder', 'logd', 'lmkd', 'servicemanager', 'hwservicemanager', 'sh', 'qemu-props', 'vold', 'android.system.suspend-service', 'keystore', 'android.hardware.atrace@1.0-service', 'android.hardware.security.keymint-service', 'tombstoned', 'dhcpclient', 'statsd', 'netd', 'zygote64', 'android.hidl.allocator@1.0-service', 'android.hardware.audio.service', 'android.hardware.authsecret-service.example', 'android.hardware.camera.provider.ranchu', 'iptables-restore', 'ip6tables-restore', 'android.hardware.camera.provider@2.7-service-google', 'android.hardware.gatekeeper@1.0-service.software', 'android.hardware.graphics.allocator@3.0-service.ranchu', 'android.hardware.health-service.example']
+[frida] attach: 没找到运行中的进程
