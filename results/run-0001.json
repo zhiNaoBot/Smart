@@ -1,0 +1,41 @@
+{
+  "task_id": "run-0001",
+  "run_url": "https://github.com/zhiNaoBot/Smart/actions/runs/53162614066",
+  "stage": "dynamic",
+  "updated_at": "2027-01-01T16:02:34Z",
+  "shots": [
+    "shot1.png",
+    "shot2.png",
+    "shot3.png"
+  ],
+  "logcat_bytes": 7875,
+  "probe": {
+    "info": {
+      "package": "com.XFT.Kernel",
+      "duration": 40,
+      "attach_mode": null,
+      "ok": false,
+      "frida": "17.32.3",
+      "device": "redroid12 arm64 only",
+      "device_kind": "usb",
+      "spawn_error": "unable to find application with identifier 'com.XFT.Kernel'",
+      "attach_error": "unable to find process with name 'com.XFT.Kernel'",
+      "events": 0,
+      "hot_libs": [],
+      "libmain_loaded": false,
+      "jni_registrations": 0,
+      "jni_methods": [],
+      "exports_libs": {},
+      "dlopen_seen": [],
+      "结论": "frida 没挂上"
+    },
+    "events": []
+  },
+  "logcat_key": [
+    "01-01 16:01:55.170 W/Monkey  ( 1801): args: [-p, com.XFT.Kernel, -c, android.intent.category.LAUNCHER, 1]",
+    "01-01 16:01:55.170 W/Monkey  ( 1801):  arg: \"com.XFT.Kernel\"",
+    "01-01 16:01:55.170 W/Monkey  ( 1801): data=\"com.XFT.Kernel\""
+  ],
+  "libmain_loaded": false,
+  "unsatisfied": 0
+}
