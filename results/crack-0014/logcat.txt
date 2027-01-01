@@ -1,0 +1,369 @@
+01-01 12:24:38.224 D/PermissionCache(  399): checking android.permission.DUMP for uid=10131 => granted (153 us)
+01-01 12:24:38.239 I/ActivityManager(  515): Force stopping com.XFT.Kernel appid=10192 user=0: from pid 4395
+01-01 12:24:38.257 D/CarrierSvcBindHelper( 1041): onHandleForceStop: [com.XFT.Kernel]
+01-01 12:24:38.735 W/SQLiteLog( 3996): (28) double-quoted string literal: "com.android.permissioncontroller"
+01-01 12:24:38.735 W/SQLiteLog( 3996): (28) double-quoted string literal: "com.android.permissioncontroller.role"
+01-01 12:24:38.735 W/SQLiteLog( 3996): (28) double-quoted string literal: "com.android.permissioncontroller.safetycenter"
+01-01 12:24:38.795 W/IndexDataConverter( 3996): Skipping index for null-key item IndexData.Builder {title: Wireless debugging,package: com.android.settings}
+01-01 12:24:38.840 I/GmsDebugLogger( 1443): [53] +tflite_dynamite:-1
+01-01 12:24:39.580 D/AndroidRuntime( 4421): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-01 12:24:39.600 I/AndroidRuntime( 4421): Using default boot image
+01-01 12:24:39.600 I/AndroidRuntime( 4421): Leaving lock profiling enabled
+01-01 12:24:39.867 D/AndroidRuntime( 4421): Calling main entry com.android.commands.monkey.Monkey
+01-01 12:24:39.867 W/Monkey  ( 4421): args: [-p, com.XFT.Kernel, -c, android.intent.category.LAUNCHER, 1]
+01-01 12:24:39.867 W/Monkey  ( 4421):  arg: "com.XFT.Kernel"
+01-01 12:24:39.867 W/Monkey  ( 4421): data="com.XFT.Kernel"
+01-01 12:24:39.982 V/SplashScreenExceptionList(  515): SplashScreen checking exception for package com.XFT.Kernel (target sdk:29) -> false
+01-01 12:24:39.987 V/WindowManagerShell(  826): Transition requested: android.os.BinderProxy@3f2644a TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.XFT.Kernel/.MainActivity } baseActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} topActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} origActivity=null realActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} numActivities=1 lastActiveTime=57603 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@3ff6fbb} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{d6fbcd8 com.XFT.Kernel.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+01-01 12:24:39.988 I/ActivityTaskManager(  515): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.XFT.Kernel/.MainActivity} with LAUNCH_MULTIPLE from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+01-01 12:24:40.010 I/ActivityManager(  515): Start proc 4437:com.XFT.Kernel/u0a192 for next-top-activity {com.XFT.Kernel/com.XFT.Kernel.MainActivity}
+01-01 12:24:40.084 I/AndroidRuntime( 4421): VM exiting with result code 0.
+01-01 12:24:40.249 W/ActivityTaskManager(  515): takeTaskSnapshot: taskId=8 not found or not visible
+01-01 12:24:40.321 I/com.XFT.Kernel( 4437): Late-enabling -Xcheck:jni
+01-01 12:24:40.362 I/com.XFT.Kernel( 4437): Using CollectorTypeCC GC.
+01-01 12:24:40.363 W/com.XFT.Kernel( 4437): Unexpected CPU variant for x86: x86_64.
+01-01 12:24:40.363 W/com.XFT.Kernel( 4437): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-01 12:24:40.437 D/CoreBackPreview(  515): Window{30bc33 u0 Splash Screen com.XFT.Kernel}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5211823, mPriority=0, mIsAnimationCallback=false}
+01-01 12:24:40.467 I/ndk_translation( 4437): Initialized NDK translation (aarch64), version 0.2.3
+01-01 12:24:40.631 V/WindowManagerShell(  826):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@5363b94, appThread = android.app.IApplicationThread$Stub$Proxy@6b6a63d, debugName = LauncherToDream }}
+01-01 12:24:40.632 V/WindowManagerShell(  826):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@2998e32, appThread = android.app.IApplicationThread$Stub$Proxy@160f783, debugName = QuickstepLaunchHome }}
+01-01 12:24:40.634 V/WindowManager(  515): Sent Transition #6 createdAt=01-01 12:24:39.924 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.XFT.Kernel/.MainActivity } baseActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} topActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} origActivity=null realActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} numActivities=1 lastActiveTime=57603 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{5977b95 Task{81ef73e #8 type=standard A=10192:com.XFT.Kernel}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{36534aa com.XFT.Kernel.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+01-01 12:24:40.634 V/WindowManager(  515):     info={id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{5977b95 Task{81ef73e #8 type=standard A=10192:com.XFT.Kernel}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0x31a0ad9 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0},{WCT{RemoteToken{1a0f438 Task{78909c1 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xb3e6dc3 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0}]}
+01-01 12:24:41.089 W/ziparchive( 4437): Unable to open '/data/app/~~n2475ocShUf00y0HmCETRw==/com.XFT.Kernel-HJ_AfhyWkAsXgwEhCsAJUw==/base.dm': No such file or directory
+01-01 12:24:41.090 W/ziparchive( 4437): Unable to open '/data/app/~~n2475ocShUf00y0HmCETRw==/com.XFT.Kernel-HJ_AfhyWkAsXgwEhCsAJUw==/base.dm': No such file or directory
+01-01 12:24:41.212 D/nativeloader( 4437): Configuring clns-6 for other apk /data/app/~~n2475ocShUf00y0HmCETRw==/com.XFT.Kernel-HJ_AfhyWkAsXgwEhCsAJUw==/base.apk. target_sdk_version=29, uses_libraries=, library_path=/data/app/~~n2475ocShUf00y0HmCETRw==/com.XFT.Kernel-HJ_AfhyWkAsXgwEhCsAJUw==/lib/arm64:/data/app/~~n2475ocShUf00y0HmCETRw==/com.XFT.Kernel-HJ_AfhyWkAsXgwEhCsAJUw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.XFT.Kernel
+01-01 12:24:41.250 D/BtGatt.GattService( 1017): enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
+01-01 12:24:41.257 V/GraphicsEnvironment( 4437): ANGLE GameManagerService for com.XFT.Kernel: false
+01-01 12:24:41.257 V/GraphicsEnvironment( 4437): com.XFT.Kernel is not listed in per-application setting
+01-01 12:24:41.458 I/AiAiEcho( 1603): Settings changed for uri: content://settings/secure/dropbox:data_app_crash
+01-01 12:24:41.460 I/ActivityTaskManager(  515): START u0 {act=android.content.pm.action.REQUEST_PERMISSIONS pkg=com.google.android.permissioncontroller cmp=com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity (has extras)} with LAUNCH_MULTIPLE from uid 10192 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+01-01 12:24:41.500 V/WindowManagerShell(  826): Transition requested: android.os.BinderProxy@17fd349 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.XFT.Kernel/.MainActivity } baseActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} topActivity=ComponentInfo{com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity} origActivity=null realActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} numActivities=2 lastActiveTime=59078 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@943644e} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{c95a96f com.android.permissioncontroller.permission.ui.GrantPermissionsActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+01-01 12:24:41.678 W/com.XFT.Kernel( 4437): type=1400 audit(0.0:21): avc:  denied  { setopt } for  scontext=u:r:untrusted_app_29:s0:c192,c256,c512,c768 tcontext=u:r:su:s0 tclass=unix_stream_socket permissive=0 app=com.XFT.Kernel
+01-01 12:24:41.746 W/com.XFT.Kernel( 4437): type=1400 audit(0.0:22): avc:  denied  { ioctl } for  path="/proc/4437/maps" dev="proc" ino=63072 ioctlcmd=0x6611 scontext=u:r:untrusted_app_29:s0:c192,c256,c512,c768 tcontext=u:r:untrusted_app_29:s0:c192,c256,c512,c768 tclass=file permissive=0 app=com.XFT.Kernel
+01-01 12:24:41.874 D/CoreBackPreview(  515): Window{288f383 u0 com.XFT.Kernel/com.XFT.Kernel.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8124c65, mPriority=0, mIsAnimationCallback=false}
+01-01 12:24:41.926 W/com.XFT.Kernel( 4437): type=1400 audit(0.0:23): avc:  denied  { setopt } for  laddr=::ffff:127.0.0.1 lport=45397 faddr=::ffff:127.0.0.1 fport=60483 scontext=u:r:untrusted_app_29:s0:c192,c256,c512,c768 tcontext=u:r:su:s0 tclass=tcp_socket permissive=0 app=com.XFT.Kernel
+01-01 12:24:41.954 W/ServiceManagerCppClient(  399): Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10192 pid=0
+01-01 12:24:41.954 W/ServiceManagerCppClient(  399): Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10192 pid=4437
+01-01 12:24:41.954 D/PermissionCache(  399): checking android.permission.ROTATE_SURFACE_FLINGER for uid=10192 => denied (626 us)
+01-01 12:24:41.954 D/PermissionCache(  399): checking android.permission.ROTATE_SURFACE_FLINGER for uid=10192 => denied (377 us)
+01-01 12:24:41.954 W/ServiceManagerCppClient(  399): Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10192 pid=4437
+01-01 12:24:41.954 D/PermissionCache(  399): checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10192 => denied (31 us)
+01-01 12:24:41.954 W/ServiceManagerCppClient(  399): Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10192 pid=0
+01-01 12:24:41.954 D/PermissionCache(  399): checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10192 => denied (71 us)
+01-01 12:24:41.954 W/ServiceManagerCppClient(  399): Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10192 pid=0
+01-01 12:24:41.954 D/PermissionCache(  399): checking android.permission.ACCESS_SURFACE_FLINGER for uid=10192 => denied (152 us)
+01-01 12:24:41.957 W/ServiceManagerCppClient(  399): Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10192 pid=4437
+01-01 12:24:41.957 D/PermissionCache(  399): checking android.permission.ACCESS_SURFACE_FLINGER for uid=10192 => denied (2919 us)
+01-01 12:24:42.295 D/CoreBackPreview(  515): Window{bbba6b7 u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b82b5af, mPriority=0, mIsAnimationCallback=false}
+01-01 12:24:42.298 W/ServiceManagerCppClient(  399): Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10183 pid=828
+01-01 12:24:42.298 D/PermissionCache(  399): checking android.permission.ROTATE_SURFACE_FLINGER for uid=10183 => denied (75 us)
+01-01 12:24:42.299 W/ServiceManagerCppClient(  399): Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10183 pid=0
+01-01 12:24:42.299 D/PermissionCache(  399): checking android.permission.ROTATE_SURFACE_FLINGER for uid=10183 => denied (1563 us)
+01-01 12:24:42.299 W/ServiceManagerCppClient(  399): Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10183 pid=828
+01-01 12:24:42.299 D/PermissionCache(  399): checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10183 => denied (1610 us)
+01-01 12:24:42.307 W/ServiceManagerCppClient(  399): Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10183 pid=828
+01-01 12:24:42.307 D/PermissionCache(  399): checking android.permission.ACCESS_SURFACE_FLINGER for uid=10183 => denied (8238 us)
+01-01 12:24:42.308 W/ServiceManagerCppClient(  399): Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10183 pid=0
+01-01 12:24:42.308 D/PermissionCache(  399): checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10183 => denied (8948 us)
+01-01 12:24:42.329 W/ServiceManagerCppClient(  515): Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10183 pid=0
+01-01 12:24:42.329 D/PermissionCache(  515): checking android.permission.ROTATE_SURFACE_FLINGER for uid=10183 => denied (189 us)
+01-01 12:24:42.329 W/ServiceManagerCppClient(  515): Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10183 pid=0
+01-01 12:24:42.329 D/PermissionCache(  515): checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10183 => denied (125 us)
+01-01 12:24:42.329 W/ServiceManagerCppClient(  515): Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10183 pid=0
+01-01 12:24:42.329 D/PermissionCache(  515): checking android.permission.ACCESS_SURFACE_FLINGER for uid=10183 => denied (123 us)
+01-01 12:24:42.356 V/WindowManager(  515): Sent Transition #7 createdAt=01-01 12:24:41.456 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.XFT.Kernel/.MainActivity } baseActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} topActivity=ComponentInfo{com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity} origActivity=null realActivity=ComponentInfo{com.XFT.Kernel/com.XFT.Kernel.MainActivity} numActivities=2 lastActiveTime=59078 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{5977b95 Task{81ef73e #8 type=standard A=10192:com.XFT.Kernel}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{f644cc1 com.android.permissioncontroller.permission.ui.GrantPermissionsActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+01-01 12:24:42.364 I/ActivityTaskManager(  515): Displayed com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity for user 0: +2s458ms
+01-01 12:24:42.551 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10132
+01-01 12:24:42.590 I/Role    (  828): com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+01-01 12:24:42.757 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10129
+01-01 12:24:42.784 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10141
+01-01 12:24:42.850 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10188
+01-01 12:24:42.851 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10131
+01-01 12:24:42.852 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 1000
+01-01 12:24:42.880 W/ServiceManagerCppClient(  515): Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10192 pid=0
+01-01 12:24:42.880 D/PermissionCache(  515): checking android.permission.ROTATE_SURFACE_FLINGER for uid=10192 => denied (79 us)
+01-01 12:24:42.887 W/ServiceManagerCppClient(  515): Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10192 pid=0
+01-01 12:24:42.887 D/PermissionCache(  515): checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10192 => denied (425 us)
+01-01 12:24:42.889 W/ServiceManagerCppClient(  515): Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10192 pid=0
+01-01 12:24:42.889 D/PermissionCache(  515): checking android.permission.ACCESS_SURFACE_FLINGER for uid=10192 => denied (46 us)
+01-01 12:24:42.889 D/CoreBackPreview(  515): Window{4e2e271 u0 com.XFT.Kernel/com.XFT.Kernel.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@72115b7, mPriority=0, mIsAnimationCallback=false}
+01-01 12:24:42.974 D/CoreBackPreview(  515): Window{30bc33 u0 Splash Screen com.XFT.Kernel}: Setting back callback null
+01-01 12:24:42.979 W/InputManager-JNI(  515): Input channel object '30bc33 Splash Screen com.XFT.Kernel (client)' was disposed without first being removed with the input manager!
+01-01 12:24:43.076 W/PermissionManagerService(  515): Datasource AttributionSource { uid = 10141, packageName = com.google.android.gm, attributionTag = null, token = android.os.BinderProxy@1381ee9, next = android.content.AttributionSourceState@7eaee0f } protecting data with platform defined runtime permission android.permission.READ_CONTACTS while not having android.permission.UPDATE_APP_OPS_STATS
+01-01 12:24:43.514 D/CoreBackPreview(  515): Window{bbba6b7 u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity}: Setting back callback null
+01-01 12:24:43.514 W/InputManager-JNI(  515): Input channel object 'bbba6b7 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity (client)' was disposed without first being removed with the input manager!
+01-01 12:24:43.710 I/ModuleSetMgr( 1443): Download of container feature multipackage_debug is disabled.
+01-01 12:24:43.711 I/ModuleSetMgr( 1443): Download of container feature permissions_debug is disabled.
+01-01 12:24:43.711 I/ModuleSetMgr( 1443): Download of container feature semanticlocation_debug is disabled.
+01-01 12:24:44.299 I/Role    (  828): com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+01-01 12:24:44.362 I/AppDoctorManager( 1443): Updating appdoctor Uri Permissions. [CONTEXT service_id=256 ]
+01-01 12:24:44.402 I/GmsDebugLogger( 1443): [53] +vision.ocr:-1
+01-01 12:24:44.442 I/ModuleSetMgr( 1443): Download of container feature multipackage_debug is disabled.
+01-01 12:24:44.442 I/ModuleSetMgr( 1443): Download of container feature permissions_debug is disabled.
+01-01 12:24:44.442 I/ModuleSetMgr( 1443): Download of container feature semanticlocation_debug is disabled.
+01-01 12:24:44.583 I/GmsDebugLogger( 1443): [101] +mlkit.ocr.common:1
+01-01 12:24:44.781 I/GmsDebugLogger( 1443): [53] +maps_core:-1
+01-01 12:24:44.953 I/NearbyDiscovery( 1443): FastPair: HeadsetPieceImage, grant permission files:0 [CONTEXT service_id=265 ]
+01-01 12:24:44.991 I/NearbySharing( 1443): Granted slice and Uri permissions to android [CONTEXT service_id=194 ]
+01-01 12:24:45.241 D/AndroidRuntime( 4592): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+01-01 12:24:45.247 I/AndroidRuntime( 4592): Using default boot image
+01-01 12:24:45.247 I/AndroidRuntime( 4592): Leaving lock profiling enabled
+01-01 12:24:45.267 I/PeopleInitIntentOp( 1443): Not initializing debuggability [CONTEXT service_id=5 ]
+01-01 12:24:45.367 I/GmsDebugLogger( 1443): [53] +mlkit.barcode.ui:0
+01-01 12:24:45.436 D/AndroidRuntime( 4592): Calling main entry com.android.commands.uiautomator.Launcher
+01-01 12:24:45.521 D/SafetySourceDataValidator(  515): No cert check requested for package com.google.android.permissioncontroller
+01-01 12:24:45.679 D/BtGatt.GattService( 1017): enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
+01-01 12:24:46.258 I/AiAiEcho( 1603): Settings changed for uri: content://settings/secure/dropbox:data_app_crash
+01-01 12:24:46.367 I/ModuleSetMgr( 1443): Download of container feature multipackage_debug is disabled.
+01-01 12:24:46.367 I/ModuleSetMgr( 1443): Download of container feature permissions_debug is disabled.
+01-01 12:24:46.367 I/ModuleSetMgr( 1443): Download of container feature semanticlocation_debug is disabled.
+01-01 12:24:46.517 D/AndroidRuntime( 4592): Shutting down VM
+01-01 12:24:46.529 I/ModuleSetMgr( 1443): Download of container feature multipackage_debug is disabled.
+01-01 12:24:46.529 I/ModuleSetMgr( 1443): Download of container feature permissions_debug is disabled.
+01-01 12:24:46.529 I/ModuleSetMgr( 1443): Download of container feature semanticlocation_debug is disabled.
+01-01 12:24:47.291 W/AllowlistedPackageIdentifiers( 3996): Is debuggable: false
+01-01 12:24:47.519 D/CoreBackPreview(  515): Window{288f383 u0 com.XFT.Kernel/com.XFT.Kernel.MainActivity}: Setting back callback null
+01-01 12:24:47.523 W/InputManager-JNI(  515): Input channel object '288f383 com.XFT.Kernel/com.XFT.Kernel.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 12:24:47.560 D/AndroidRuntime( 4437): Shutting down VM
+--------- beginning of crash
+01-01 12:24:47.570 E/AndroidRuntime( 4437): FATAL EXCEPTION: main
+01-01 12:24:47.570 E/AndroidRuntime( 4437): Process: com.XFT.Kernel, PID: 4437
+01-01 12:24:47.570 E/AndroidRuntime( 4437): java.lang.UnsatisfiedLinkError: dlopen failed: library "libmain.so" not found
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at java.lang.Runtime.loadLibrary0(Runtime.java:1093)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at java.lang.Runtime.loadLibrary0(Runtime.java:1003)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at java.lang.System.loadLibrary(System.java:1661)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at java.lang.System.loadLibrary(Native Method)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at com.XFT.Kernel.MainActivity.ActivityMain(MainActivity.java:341)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at com.XFT.Kernel.MainActivity.access$1000030(Unknown Source:0)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at com.XFT.Kernel.MainActivity$100000013.onClick(MainActivity.java:450)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at android.view.View.performClick(View.java:7659)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at android.view.View.performClickInternal(View.java:7636)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at android.view.View.-$$Nest$mperformClickInternal(Unknown Source:0)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at android.view.View$PerformClick.run(View.java:30156)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at android.os.Handler.handleCallback(Handler.java:958)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at android.os.Looper.loopOnce(Looper.java:205)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at android.os.Looper.loop(Looper.java:294)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at java.lang.reflect.Method.invoke(Native Method)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+01-01 12:24:47.570 E/AndroidRuntime( 4437): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+01-01 12:24:47.627 I/DropBoxManagerService(  515): add tag=data_app_crash isTagEnabled=true flags=0x2
+01-01 12:24:47.658 W/ActivityTaskManager(  515):   Force finishing activity com.XFT.Kernel/.MainActivity
+01-01 12:24:47.687 I/ActivityManager(  515): Process com.XFT.Kernel (pid 4437) has died: fg  TOP 
+01-01 12:24:47.706 I/WindowManager(  515): WIN DEATH: Window{4e2e271 u0 com.XFT.Kernel/com.XFT.Kernel.MainActivity}
+01-01 12:24:47.706 W/InputManager-JNI(  515): Input channel object '4e2e271 com.XFT.Kernel/com.XFT.Kernel.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 12:24:47.754 W/WindowManager(  515): Failed to deliver inset control state change to w=Window{4e2e271 u0 com.XFT.Kernel/com.XFT.Kernel.MainActivity EXITING}
+01-01 12:24:47.907 V/WindowManager(  515):     info={id=8 t=CLOSE f=0x10 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{1a0f438 Task{78909c1 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xb3e6dc3 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0},{WCT{RemoteToken{5977b95 Task{81ef73e #8 type=standard A=10192:com.XFT.Kernel}}} m=CLOSE f=NONE leash=Surface(name=Task=8)/@0x31a0ad9 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{97081b2 token=android.os.Binder@b871402})/@0x21b0302 sb=Rect(0, 0 - 1080, 1920) eb=Rect(0, 0 - 1080, 1920) d=0}]}
+01-01 12:24:47.909 V/WindowManagerShell(  826):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@5363b94, appThread = android.app.IApplicationThread$Stub$Proxy@6b6a63d, debugName = LauncherToDream }}
+01-01 12:24:47.909 V/WindowManagerShell(  826):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@2998e32, appThread = android.app.IApplicationThread$Stub$Proxy@160f783, debugName = QuickstepLaunchHome }}
+01-01 12:24:47.909 D/RemoteTransitionHandler(  826): Found filterPair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@2998e32, appThread = android.app.IApplicationThread$Stub$Proxy@160f783, debugName = QuickstepLaunchHome }}
+01-01 12:24:47.909 V/WindowManagerShell(  826):  Delegate animation for #8 to RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@2998e32, appThread = android.app.IApplicationThread$Stub$Proxy@160f783, debugName = QuickstepLaunchHome }
+01-01 12:24:48.165 W/ActivityTaskManager(  515): Activity top resumed state loss timeout for ActivityRecord{d731bf9 u0 com.XFT.Kernel/.MainActivity t8 f} isExiting}
+01-01 12:24:48.449 D/PermissionCache(  399): checking android.permission.WAKEUP_SURFACE_FLINGER for uid=10169 => granted (262 us)
+01-01 12:24:48.586 W/WindowManager(  515): Exception thrown during dispatchAppVisibility Window{4e2e271 u0 com.XFT.Kernel/com.XFT.Kernel.MainActivity EXITING}
+01-01 12:24:51.205 E/equicksearchbox( 4711): Not starting debugger since process cannot load the jdwp agent.
+01-01 12:24:51.286 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:24:51.699 D/BtGatt.GattService( 1017): enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
+01-01 12:24:54.074 V/DynamiteModule( 4257): Dynamite loader version >= 2, using loadModule2NoCrashUtils
+01-01 12:24:55.033 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:24:55.187 I/Role    (  828): com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+01-01 12:24:55.213 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10139
+01-01 12:24:55.215 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10132
+01-01 12:24:55.594 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10129
+01-01 12:24:55.719 E/s.messaging:rcs( 4867): Not starting debugger since process cannot load the jdwp agent.
+01-01 12:24:55.808 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:24:55.907 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10133
+01-01 12:24:56.144 I/BugleRcsEngine( 4867): [54] RcsEngineImpl.init: RcsEngineImpl[DUAL_REG]:[71c9b7be-fae0]: Initializing RBM resource permissions.
+01-01 12:24:56.203 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10125
+01-01 12:24:56.232 I/Role    (  828): com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+01-01 12:24:56.258 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10152
+01-01 12:24:56.347 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10154
+01-01 12:24:56.359 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10131
+01-01 12:24:56.577 E/BugleRcsEngine( 4867): [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@486e97b
+01-01 12:24:56.577 E/BugleRcsEngine( 4867): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
+01-01 12:24:56.578 E/ActivityThread( 4867): Service com.google.android.ims.service.JibeService has leaked IntentReceiver com.google.android.ims.receiver.sip.DebugOptionsReceiver@486e97b that was originally registered here. Are you missing a call to unregisterReceiver()?
+01-01 12:24:56.578 E/ActivityThread( 4867): android.app.IntentReceiverLeaked: Service com.google.android.ims.service.JibeService has leaked IntentReceiver com.google.android.ims.receiver.sip.DebugOptionsReceiver@486e97b that was originally registered here. Are you missing a call to unregisterReceiver()?
+01-01 12:24:56.578 E/ActivityThread( 4867): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.a(PG:2)
+01-01 12:24:57.170 I/BugleRcsEngine( 4867): [70] RcsEngineImpl.init: RcsEngineImpl[DUAL_REG]:[8840ebfc-5770]: Initializing RBM resource permissions.
+01-01 12:24:57.294 E/BugleRcsEngine( 4867): [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@486e97b
+01-01 12:24:57.294 E/BugleRcsEngine( 4867): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
+01-01 12:24:57.450 E/AppOps  (  515): 	at com.android.server.wm.ActivityTaskManagerService.hasSystemAlertWindowPermission(ActivityTaskManagerService.java:1076)
+01-01 12:24:57.450 E/AppOps  (  515): 	at com.android.server.wm.ActivityTaskManagerService$LocalService.hasSystemAlertWindowPermission(ActivityTaskManagerService.java:7006)
+01-01 12:24:57.555 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:24:57.847 E/android.webview( 4964): Not starting debugger since process cannot load the jdwp agent.
+01-01 12:25:00.768 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:25:01.270 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:25:01.782 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:25:01.977 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:25:02.075 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:25:02.143 V/SettingsSearchProvider( 1042): com.android.settings.development.WirelessDebuggingFragment$2@e2db4a2 tried to add an empty non-indexable key
+01-01 12:25:02.172 W/BatteryPhenotypeCommitListener( 3996): 	grantExactAlarmPermission:true
+01-01 12:25:02.186 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.ComputeNewInferencesJobService in 1000ms for connection
+01-01 12:25:02.187 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.RoutinesJobIntentService in 10999ms for connection
+01-01 12:25:02.187 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.PruneDatabaseJobService in 20999ms for connection
+01-01 12:25:02.211 D/PrefCtrlListHelper( 1042): Could not find Context-only controller for pref: com.android.settings.location.AppLocationPermissionPreferenceController
+01-01 12:25:02.261 D/PrefCtrlListHelper( 1042): Could not find Context-only controller for pref: com.android.settings.location.AppLocationPermissionPreferenceController
+01-01 12:25:02.308 E/AppOps  (  515): 	at com.android.server.wm.ActivityTaskManagerService.hasSystemAlertWindowPermission(ActivityTaskManagerService.java:1076)
+01-01 12:25:02.308 E/AppOps  (  515): 	at com.android.server.wm.ActivityTaskManagerService$LocalService.hasSystemAlertWindowPermission(ActivityTaskManagerService.java:7006)
+01-01 12:25:02.375 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10118
+01-01 12:25:02.409 I/Role    (  828): com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+01-01 12:25:02.430 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:25:02.550 D/PrefCtrlListHelper( 1042): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+01-01 12:25:02.557 D/PrefCtrlListHelper( 1042): Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotatePermissionController
+01-01 12:25:02.580 I/RescueParty(  515): Starting to observe: [com.google.android.permissioncontroller], updated namespace: permissions
+01-01 12:25:02.599 D/PackageWatchdog(  515): rescue-party-observer added the following packages to monitor [com.google.android.permissioncontroller]
+01-01 12:25:02.601 I/PackageWatchdog(  515): Syncing health check requests for packages: {com.google.android.permissioncontroller}
+01-01 12:25:02.618 I/PackageWatchdog(  515): Syncing health check requests for packages: {com.google.android.permissioncontroller}
+01-01 12:25:02.618 I/PackageWatchdog(  515): Updated health check state for package com.google.android.permissioncontroller: INACTIVE -> PASSED
+01-01 12:25:02.675 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:25:02.927 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:25:03.138 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:25:03.257 E/gs.intelligence( 5040): Not starting debugger since process cannot load the jdwp agent.
+01-01 12:25:03.363 W/WifiService(  515): Permission violation - getConfiguredNetworks not allowed for uid=10118, packageName=com.google.android.settings.intelligence, reason=java.lang.SecurityException: UID 10118 has no location permission
+01-01 12:25:03.524 D/PrefCtrlListHelper( 1042): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+01-01 12:25:03.526 D/PrefCtrlListHelper( 1042): Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotatePermissionController
+01-01 12:25:04.063 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:25:04.123 I/BugleRcsEngine( 4867): [76] RcsEngineImpl.init: RcsEngineImpl[DUAL_REG]:[1fbfb379-f4e5]: Initializing RBM resource permissions.
+01-01 12:25:04.303 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:25:04.616 E/BugleRcsEngine( 4867): [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@486e97b
+01-01 12:25:04.616 E/BugleRcsEngine( 4867): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
+01-01 12:25:04.806 I/RescueParty(  515): Starting to observe: [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui], updated namespace: privacy
+01-01 12:25:04.807 D/PackageWatchdog(  515): rescue-party-observer added the following packages to monitor [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui]
+01-01 12:25:05.683 D/AugmentedAutofillService( 1603): handleOnConnected(): debug=true, verbose=false
+01-01 12:25:05.694 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10129
+01-01 12:25:05.723 I/Role    (  828): com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+01-01 12:25:05.732 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10125
+01-01 12:25:05.824 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10141
+01-01 12:25:05.824 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10119
+01-01 12:25:05.825 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10154
+01-01 12:25:06.120 I/BugleRcsEngine( 4867): [83] RcsEngineImpl.init: RcsEngineImpl[DUAL_REG]:[9a60ba4f-f125]: Initializing RBM resource permissions.
+01-01 12:25:06.195 W/PermissionManagerService(  515): Datasource AttributionSource { uid = 10141, packageName = com.google.android.gm, attributionTag = null, token = android.os.BinderProxy@17d6877, next = android.content.AttributionSourceState@b43ece4 } protecting data with platform defined runtime permission android.permission.READ_CONTACTS while not having android.permission.UPDATE_APP_OPS_STATS
+01-01 12:25:06.701 I/Role    (  828): com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+01-01 12:25:06.888 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:25:06.920 I/RescueParty(  515): Starting to observe: [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui], updated namespace: privacy
+01-01 12:25:06.920 D/PackageWatchdog(  515): rescue-party-observer added the following packages to monitor [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui]
+01-01 12:25:07.025 W/A       ( 1733): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:25:07.276 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10131
+01-01 12:25:07.323 I/BugleRcsEngine( 4257): [112] brjv.b: Bugle has minimum required RCS permissions: true
+01-01 12:25:07.435 I/NamespaceManager( 1400): Package com.google.android.crashrecovery name not found! Using module version.
+01-01 12:25:07.449 I/NamespaceManager( 1400): Package com.google.android.crashrecovery name not found! Using module version.
+01-01 12:25:07.476 I/ModuleSetMgr( 1443): Download of container feature multipackage_debug is disabled.
+01-01 12:25:07.476 I/ModuleSetMgr( 1443): Download of container feature permissions_debug is disabled.
+01-01 12:25:07.476 I/ModuleSetMgr( 1443): Download of container feature semanticlocation_debug is disabled.
+01-01 12:25:07.698 I/Role    (  828): com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+01-01 12:25:07.863 I/GmsDebugLogger( 1443): [46] container:2318189190800
+01-01 12:25:07.898 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.nearby.sharing.ReceiveSurfaceService in 1000ms for start-requested
+01-01 12:25:07.898 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/com.google.android.contextmanager.service.ContextManagerService in 11000ms for start-requested
+01-01 12:25:07.898 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentDirectBootAwareApiService in 21000ms for connection
+01-01 12:25:07.898 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.fused.FusedLocationService in 31000ms for connection
+01-01 12:25:07.899 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.network.NetworkLocationService in 40999ms for connection
+01-01 12:25:07.899 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.nearby.messages.service.NearbyMessagesService in 50999ms for start-requested
+01-01 12:25:07.899 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.location.persistent.LocationPersistentService in 60999ms for start-requested
+01-01 12:25:07.899 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService in 70999ms for start-requested
+01-01 12:25:07.899 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.lockbox.service.LockboxBrokerService in 80999ms for connection
+01-01 12:25:07.899 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService in 90999ms for connection
+01-01 12:25:07.899 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentApiService in 100999ms for connection
+01-01 12:25:07.899 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.deviceconnection.service.DeviceConnectionWatcherService in 110998ms for start-requested
+01-01 12:25:07.899 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 120998ms for start-requested
+01-01 12:25:07.899 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureNotificationInternalService in 130998ms for start-requested
+01-01 12:25:07.899 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.auth.setup.devicesignals.LockScreenService in 140998ms for start-requested
+01-01 12:25:07.899 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.common.stats.GmsCoreStatsService in 150998ms for start-requested
+01-01 12:25:07.899 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentBoundBrokerService in 160998ms for connection
+01-01 12:25:07.900 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.GoogleLocationService in 170998ms for start-requested
+01-01 12:25:07.900 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.auth.account.authenticator.GoogleAccountAuthenticatorService in 180998ms for connection
+01-01 12:25:07.900 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.location.geocode.GeocodeService in 190998ms for connection
+01-01 12:25:07.900 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.thunderbird.EmergencyPersistentService in 200998ms for start-requested
+01-01 12:25:07.900 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 210998ms for start-requested
+01-01 12:25:07.900 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.geotimezone.GeoTimeZoneService in 220998ms for connection
+01-01 12:25:07.900 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureMatchingService in 230998ms for start-requested
+01-01 12:25:07.900 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentIntentOperationService in 240998ms for start-requested
+01-01 12:25:07.900 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.clearcut.debug.ClearcutDebugDumpService in 250998ms for start-requested
+01-01 12:25:08.118 W/binder_debug(    0): 2 callbacks suppressed
+01-01 12:25:07.932 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 260966ms for start-requested
+01-01 12:25:07.932 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 270966ms for start-requested
+01-01 12:25:07.932 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 280965ms for connection
+01-01 12:25:07.932 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 290965ms for connection
+01-01 12:25:07.932 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.icing.service.IndexWorkerService in 300965ms for start-requested
+01-01 12:25:07.933 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.icing.service.AppIndexingService in 310965ms for connection
+01-01 12:25:07.938 E/.gms.persistent( 5241): Not starting debugger since process cannot load the jdwp agent.
+01-01 12:25:07.946 W/ActivityManager(  515): Rescheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 985ms for other
+01-01 12:25:07.946 W/ActivityManager(  515): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 10985ms for other
+01-01 12:25:07.946 W/ActivityManager(  515): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 20985ms for other
+01-01 12:25:07.947 W/ActivityManager(  515): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 30985ms for other
+01-01 12:25:07.947 W/ActivityManager(  515): Rescheduling restart of crashed service com.google.android.gms/.icing.service.IndexWorkerService in 40985ms for other
+01-01 12:25:07.947 W/ActivityManager(  515): Rescheduling restart of crashed service com.google.android.gms/.icing.service.AppIndexingService in 50985ms for other
+01-01 12:25:08.062 I/PermissionControllerServiceImpl(  828): Updating user sensitive for user 0
+01-01 12:25:08.249 W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.UiIntentOperationService in 60683ms for start-requested
+01-01 12:25:08.306 E/gle.android.gms( 5318): Not starting debugger since process cannot load the jdwp agent.
+01-01 12:25:08.323 W/ActivityManager(  515): Rescheduling restart of crashed service com.google.android.gms/.chimera.UiIntentOperationService in 926ms for other
+01-01 12:25:08.414 I/BugleRcsEngine( 4257): [112] brjv.b: Bugle has minimum required RCS permissions: true
+01-01 12:25:08.586 D/BtGatt.GattService( 1017): enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=0000fe2c-0000-1000-8000-00805f9b34fb, mServiceData=[-4, 18, -114], mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
+01-01 12:25:08.771 D/BtGatt.GattService( 1017): enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
+01-01 12:25:08.908 I/NamespaceManager( 5241): Package com.google.android.crashrecovery name not found! Using module version.
+01-01 12:25:08.932 I/NamespaceManager( 5241): Package com.google.android.crashrecovery name not found! Using module version.
+01-01 12:25:08.965 I/AppDoctorManager( 5318): Updating appdoctor Uri Permissions. [CONTEXT service_id=256 ]
+01-01 12:25:09.284 I/NearbyDiscovery( 5241): FastPair: HeadsetPieceImage, grant permission files:0 [CONTEXT service_id=265 ]
+01-01 12:25:09.287 E/.android.gms.ui( 5470): Not starting debugger since process cannot load the jdwp agent.
+01-01 12:25:09.330 I/GmsDebugLogger( 5318): [73] 1801
+01-01 12:25:09.335 I/GmsDebugLogger( 5318): [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MapsCoreDynamite.integ:231112103100800],[MlkitBarcodeUi.optional:231818100000]
+01-01 12:25:09.513 I/NearbySharing( 5318): Granted slice and Uri permissions to android [CONTEXT service_id=194 ]
+01-01 12:25:09.825 I/GmsDebugLogger( 5318): [46] container:2318189190800
+01-01 12:25:09.847 I/GmsDebugLogger( 5318): [83] 1 [maps_core, mlkit.barcode.ui, mlkit.ocr.common, tflite_dynamite, vision.ocr]
+01-01 12:25:09.894 I/GmsDebugLogger( 5318): [73] 1801
+01-01 12:25:09.910 I/GmsDebugLogger( 5318): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+01-01 12:25:09.918 I/GmsDebugLogger( 5318): [83] 1 [tflite_dynamite]
+01-01 12:25:09.985 I/GmsDebugLogger( 5318): [73] 1801
+01-01 12:25:09.989 I/GmsDebugLogger( 5318): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+01-01 12:25:09.996 I/GmsDebugLogger( 5318): [83] 1 [vision.ocr]
+01-01 12:25:10.045 I/GmsDebugLogger( 5318): [73] 1801
+01-01 12:25:10.050 I/GmsDebugLogger( 5318): [30] [MapsCoreDynamite.integ:231112103100800]
+01-01 12:25:10.056 I/GmsDebugLogger( 5318): [83] 1 [maps_core]
+01-01 12:25:10.094 I/GmsDebugLogger( 5318): [73] 1801
+01-01 12:25:10.100 I/GmsDebugLogger( 5318): [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+01-01 12:25:10.106 I/GmsDebugLogger( 5318): [83] 1 [mlkit.barcode.ui]
+01-01 12:25:10.126 I/GmsDebugLogger( 5318): [73] 1801
+01-01 12:25:10.129 I/GmsDebugLogger( 5318): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+01-01 12:25:10.134 I/GmsDebugLogger( 5318): [83] 1 [tflite_dynamite]
+01-01 12:25:10.181 I/GmsDebugLogger( 5318): [73] 1801
+01-01 12:25:10.185 I/GmsDebugLogger( 5318): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+01-01 12:25:10.193 I/GmsDebugLogger( 5318): [83] 1 [vision.ocr]
+01-01 12:25:10.214 I/PermissionControllerServiceImpl(  828): Updating user sensitive for uid 10154
+01-01 12:25:10.256 I/GmsDebugLogger( 5318): [73] 1801
+01-01 12:25:10.261 I/GmsDebugLogger( 5318): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+01-01 12:25:10.270 I/GmsDebugLogger( 5318): [83] 1 [tflite_dynamite]
+01-01 12:25:10.742 I/NamespaceManager( 5318): Package com.google.android.crashrecovery name not found! Using module version.
+01-01 12:25:10.781 I/native  ( 5318): I0000 00:00:1798806310.781632    5445 permission-checker.cc:82] Creating PermissionChecker based on ACL with config_version 1 having 12 permissions defined.
+--- pkg abi ---
+    codePath=/data/app/~~n2475ocShUf00y0HmCETRw==/com.XFT.Kernel-HJ_AfhyWkAsXgwEhCsAJUw==
+    legacyNativeLibraryDir=/data/app/~~n2475ocShUf00y0HmCETRw==/com.XFT.Kernel-HJ_AfhyWkAsXgwEhCsAJUw==/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+total 24
+drwxr-xr-x 3 system system 4096 2027-01-01 12:24 .
+drwxrwxr-x 3 system system 4096 2027-01-01 12:24 ..
+drwxr-xr-x 2 system system 4096 2027-01-01 12:24 arm64
+total 6440
+drwxr-xr-x 2 system system    4096 2027-01-01 12:24 .
+drwxr-xr-x 3 system system    4096 2027-01-01 12:24 ..
+-rwxr-xr-x 1 system system 6571936 2026-12-05 13:22 libmain.so
+--- props ---
+abi64=x86_64
+abilist=x86_64,arm64-v8a
+bridge=libndk_translation.so
+b64list=x86_64,arm64-v8a
+[dalvik.vm.isa.x86_64.features]: [default]
+[dalvik.vm.isa.x86_64.variant]: [x86_64]
+[ro.config.alarm_alert]: [Alarm_Classic.ogg]
+[ro.dalvik.vm.isa.arm]: [x86]
+[ro.dalvik.vm.isa.arm64]: [x86_64]
+[ro.dalvik.vm.native.bridge]: [libndk_translation.so]
+[ro.enable.native.bridge.exec]: [1]
+[ro.odm.product.cpu.abilist]: [x86_64,arm64-v8a]
+[ro.odm.product.cpu.abilist64]: [x86_64,arm64-v8a]
+[ro.product.cpu.abilist]: [x86_64,arm64-v8a]
+[ro.product.cpu.abilist64]: [x86_64,arm64-v8a]
+[ro.system.product.cpu.abilist]: [x86_64,arm64-v8a]
+[ro.system.product.cpu.abilist64]: [x86_64,arm64-v8a]
+[ro.vendor.product.cpu.abilist]: [x86_64,arm64-v8a]
+[ro.vendor.product.cpu.abilist64]: [x86_64,arm64-v8a]
