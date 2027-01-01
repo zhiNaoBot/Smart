@@ -147,10 +147,10 @@ jobs:
           PROBE=$!
           sleep 12
           echo "===== 驱动界面（第一轮）====="
-          python3 scripts/ui_drive.py $SERIAL 8 2>&1 | tail -30
+          python3 scripts/ui_drive.py $SERIAL 8 "$PKG" 2>&1 | tail -30
           sleep 8
           echo "===== 驱动界面（第二轮）====="
-          python3 scripts/ui_drive.py $SERIAL 6 2>&1 | tail -20
+          python3 scripts/ui_drive.py $SERIAL 6 "$PKG" 2>&1 | tail -20
           echo "===== 期间 native 库有没有出来 ====="
           adb -s $SERIAL shell "dumpsys meminfo $PKG 2>/dev/null | grep -iE 'libmain|\.so' | head -10"
           wait $PROBE
