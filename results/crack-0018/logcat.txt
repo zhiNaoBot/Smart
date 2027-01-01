@@ -1,0 +1,1533 @@
+01-01 12:59:27.165 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:27.165 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:27.214 I/PermissionControllerServiceImpl(  834): Updating user sensitive for uid 10156
+01-01 12:59:27.240 I/BugleRcsEngine( 4776): [53] RcsEngineImpl.init: RcsEngineImpl[DUAL_REG]:[7a438177-0caa]: Initializing RBM resource permissions.
+01-01 12:59:27.404 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:27.404 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:27.405 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:27.418 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:27.418 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:27.418 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:27.418 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:27.419 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:27.473 E/gs.intelligence( 4861): Not starting debugger since process cannot load the jdwp agent.
+01-01 12:59:27.678 E/equicksearchbox( 4883): Not starting debugger since process cannot load the jdwp agent.
+01-01 12:59:27.719 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:27.807 D/nativeloader( 4883): Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=31, uses_libraries=ALL, library_path=/product/priv-app/Velvet/lib/x86_64:/product/priv-app/Velvet/Velvet.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.googlequicksearchbox
+01-01 12:59:27.820 I/PermissionControllerServiceImpl(  834): Updating user sensitive for uid 10131
+01-01 12:59:27.820 I/PermissionControllerServiceImpl(  834): Updating user sensitive for uid 10118
+01-01 12:59:27.855 W/Looper  (  520): Slow dispatch took 129ms android.fg h=android.os.Handler c=android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0@5b92462 m=0
+01-01 12:59:27.914 D/PrefCtrlListHelper( 1046): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+01-01 12:59:27.936 D/nativeloader( 4883): Configuring product-clns-7 for unbundled product apk /product/priv-app/Velvet/Velvet.apk. target_sdk_version=31, uses_libraries=, library_path=/product/priv-app/Velvet/lib/x86_64:/product/priv-app/Velvet/Velvet.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.googlequicksearchbox:/product/lib64:/system/product/lib64
+01-01 12:59:27.986 D/nativeloader( 4861): Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=34, uses_libraries=ALL, library_path=/product/priv-app/SettingsIntelligenceGooglePrebuilt/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.settings.intelligence
+01-01 12:59:28.013 D/AndroidRuntime( 4804): Shutting down VM
+01-01 12:59:28.038 I/AndroidRuntime( 4804): NOTE: attach of thread 'binder:4804_3' failed
+01-01 12:59:28.120 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:28.136 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:28.138 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:28.138 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:28.138 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:28.138 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:28.138 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:28.140 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:28.155 D/PrefCtrlListHelper( 1046): Could not find Context-only controller for pref: com.android.settings.location.AppLocationPermissionPreferenceController
+01-01 12:59:28.187 D/nativeloader( 4861): Configuring product-clns-7 for unbundled product apk /product/priv-app/SettingsIntelligenceGooglePrebuilt/SettingsIntelligenceGooglePrebuilt.apk. target_sdk_version=34, uses_libraries=, library_path=/product/priv-app/SettingsIntelligenceGooglePrebuilt/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.settings.intelligence:/product/lib64:/system/product/lib64
+01-01 12:59:28.361 E/BugleRcsEngine( 4776): [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@ef5d8f8
+01-01 12:59:28.361 E/BugleRcsEngine( 4776): 	at android.app.LoadedApk.forgetReceiverDispatcher(LoadedApk.java:1662)
+01-01 12:59:28.361 E/BugleRcsEngine( 4776): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
+01-01 12:59:28.364 E/ActivityThread( 4776): 	at android.app.LoadedApk$ReceiverDispatcher.<init>(LoadedApk.java:1839)
+01-01 12:59:28.364 E/ActivityThread( 4776): 	at android.app.LoadedApk.getReceiverDispatcher(LoadedApk.java:1601)
+01-01 12:59:28.364 E/ActivityThread( 4776): Service com.google.android.ims.service.JibeService has leaked IntentReceiver com.google.android.ims.receiver.sip.DebugOptionsReceiver@ef5d8f8 that was originally registered here. Are you missing a call to unregisterReceiver()?
+01-01 12:59:28.364 E/ActivityThread( 4776): android.app.IntentReceiverLeaked: Service com.google.android.ims.service.JibeService has leaked IntentReceiver com.google.android.ims.receiver.sip.DebugOptionsReceiver@ef5d8f8 that was originally registered here. Are you missing a call to unregisterReceiver()?
+01-01 12:59:28.364 E/ActivityThread( 4776): 	at android.app.LoadedApk$ReceiverDispatcher.<init>(LoadedApk.java:1839)
+01-01 12:59:28.364 E/ActivityThread( 4776): 	at android.app.LoadedApk.getReceiverDispatcher(LoadedApk.java:1601)
+01-01 12:59:28.364 E/ActivityThread( 4776): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.a(PG:2)
+01-01 12:59:28.380 W/WifiService(  520): Permission violation - getConfiguredNetworks not allowed for uid=10118, packageName=com.google.android.settings.intelligence, reason=java.lang.SecurityException: UID 10118 has no location permission
+01-01 12:59:28.433 I/Role    (  834): com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+01-01 12:59:28.462 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:28.462 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:28.463 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:28.463 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:28.463 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:28.463 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:28.464 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:28.464 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:28.504 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:28.606 D/nativeloader( 4242): Configuring clns-8 for other apk /system/framework/com.android.media.remotedisplay.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+01-01 12:59:28.610 D/nativeloader( 4242): Configuring clns-9 for other apk /system/framework/com.android.location.provider.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+01-01 12:59:28.651 D/nativeloader( 4242): Configuring product-clns-10 for unbundled product apk /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk. target_sdk_version=33, uses_libraries=, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms:/product/lib64:/system/product/lib64
+01-01 12:59:28.661 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:28.670 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:28.670 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:28.670 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:28.670 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:28.670 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:28.670 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:28.671 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:28.696 I/BugleRcsEngine( 4776): [69] RcsEngineImpl.init: RcsEngineImpl[DUAL_REG]:[4b222c39-6db1]: Initializing RBM resource permissions.
+01-01 12:59:28.746 V/SettingsSearchProvider( 1046): com.android.settings.development.WirelessDebuggingFragment$2@b48675b tried to add an empty non-indexable key
+01-01 12:59:28.862 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:28.862 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:28.882 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:28.882 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:28.904 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:28.905 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:28.907 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:28.907 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:29.019 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:29.043 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:29.060 D/CoreBackPreview(  520): Window{913c3a8 u0 com.XFT.Kernel/com.XFT.Kernel.MainActivity}: Setting back callback null
+01-01 12:59:29.068 W/InputManager-JNI(  520): Input channel object '913c3a8 com.XFT.Kernel/com.XFT.Kernel.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 12:59:29.072 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:29.088 I/Role    (  834): com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+01-01 12:59:29.103 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:29.107 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:29.111 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:29.116 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:29.117 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:29.119 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:29.198 E/BugleRcsEngine( 4776): [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@ef5d8f8
+01-01 12:59:29.198 E/BugleRcsEngine( 4776): 	at android.app.LoadedApk.forgetReceiverDispatcher(LoadedApk.java:1662)
+01-01 12:59:29.198 E/BugleRcsEngine( 4776): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
+01-01 12:59:29.333 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:29.333 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:29.334 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:29.334 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:29.335 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:29.336 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:29.351 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:29.352 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:29.376 I/ImeTracker(  520): com.XFT.Kernel:5384d149: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 12:59:29.376 I/ImeTracker(  520): com.XFT.Kernel:5384d149: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 12:59:29.403 I/GoogleInputMethodService( 1540): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.XFT.Kernel fieldId=0 fieldName=null extras=null}, false)
+01-01 12:59:29.462 I/RescueParty(  520): Starting to observe: [android], updated namespace: clipboard
+01-01 12:59:29.584 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:29.585 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:29.585 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:29.586 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:29.586 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:29.587 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:29.587 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:29.587 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:29.648 I/RescueParty(  520): Starting to observe: [com.google.android.as, com.google.android.as.oss], updated namespace: device_personalization_services
+01-01 12:59:29.674 E/AppOps  (  520): 	at com.android.server.wm.ActivityTaskManagerService.hasSystemAlertWindowPermission(ActivityTaskManagerService.java:1076)
+01-01 12:59:29.674 E/AppOps  (  520): 	at com.android.server.wm.ActivityTaskManagerService$LocalService.hasSystemAlertWindowPermission(ActivityTaskManagerService.java:7006)
+01-01 12:59:29.698 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:29.699 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:29.700 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:29.700 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:29.700 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:29.701 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:29.701 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:29.701 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:29.702 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:29.712 I/RescueParty(  520): Starting to observe: [com.google.android.networkstack], updated namespace: connectivity
+01-01 12:59:29.727 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:29.727 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:29.728 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:29.728 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:29.728 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:29.728 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:29.728 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:29.728 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:29.801 I/RescueParty(  520): Starting to observe: [com.google.android.permissioncontroller], updated namespace: permissions
+01-01 12:59:29.802 D/PackageWatchdog(  520): rescue-party-observer added the following packages to monitor [com.google.android.permissioncontroller]
+01-01 12:59:29.803 I/PackageWatchdog(  520): Syncing health check requests for packages: {com.google.android.permissioncontroller}
+01-01 12:59:29.810 I/PackageWatchdog(  520): Syncing health check requests for packages: {com.google.android.permissioncontroller}
+01-01 12:59:29.810 I/PackageWatchdog(  520): Updated health check state for package com.google.android.permissioncontroller: INACTIVE -> PASSED
+01-01 12:59:29.832 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:29.832 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:29.832 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:29.832 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:29.832 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:29.832 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:29.832 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:29.832 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:29.939 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:29.939 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:29.939 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:29.939 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:29.940 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:29.940 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:29.940 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:29.940 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:29.969 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:30.009 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.009 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.021 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.021 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.021 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.021 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.022 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.022 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.088 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.088 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.088 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.088 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.089 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.089 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.089 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.090 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.146 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:30.161 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.161 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.161 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.161 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.161 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.161 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.161 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.161 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.179 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.179 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.179 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.179 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.179 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.179 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.179 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.179 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.224 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.224 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.224 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.225 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.225 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.225 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.225 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.225 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.228 I/RescueParty(  520): Starting to observe: [android], updated namespace: wifi
+01-01 12:59:30.247 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.247 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.247 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.247 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.247 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.248 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.248 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.248 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.272 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.272 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.272 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.272 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.272 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.272 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.272 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.272 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.338 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.338 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.339 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.340 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.342 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.343 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.347 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.353 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.362 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:30.367 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.367 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.367 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.367 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.367 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.367 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.367 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.367 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.378 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.378 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.378 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.379 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.380 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.381 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.383 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.384 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.423 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.428 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.430 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.430 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.430 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.430 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.430 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.435 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.437 I/RescueParty(  520): Starting to observe: [android], updated namespace: appsearch
+01-01 12:59:30.450 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.452 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.453 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.454 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.455 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.456 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.457 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.457 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.542 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.542 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.543 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.543 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.543 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.543 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.543 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.543 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.573 I/RescueParty(  520): Starting to observe: [android, com.android.phone], updated namespace: telephony
+01-01 12:59:30.581 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:30.589 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.590 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.591 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.591 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.591 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.591 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.591 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.592 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.628 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.632 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.633 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.633 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.637 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.637 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.638 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.638 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.641 E/AppOps  (  520): 	at com.android.server.wm.ActivityTaskManagerService.hasSystemAlertWindowPermission(ActivityTaskManagerService.java:1076)
+01-01 12:59:30.641 E/AppOps  (  520): 	at com.android.server.wm.ActivityTaskManagerService$LocalService.hasSystemAlertWindowPermission(ActivityTaskManagerService.java:7006)
+01-01 12:59:30.697 I/RescueParty(  520): Starting to observe: [com.google.android.apps.nexuslauncher, com.android.settings, com.android.systemui], updated namespace: interaction_jank_monitor
+01-01 12:59:30.727 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.727 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.728 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.728 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.728 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.728 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.728 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.728 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.810 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:30.812 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.816 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.817 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.817 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.820 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.820 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.821 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.821 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.851 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.851 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.852 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.852 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.852 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.852 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.852 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.852 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.910 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.911 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.914 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.914 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:30.915 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:30.915 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:30.915 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:30.915 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:30.949 I/RescueParty(  520): Starting to observe: [android], updated namespace: app_standby
+01-01 12:59:30.998 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:30.998 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:30.998 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:31.012 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:31.015 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:31.021 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:31.022 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:31.022 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:31.022 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:31.405 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:31.406 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:31.406 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:31.406 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:31.413 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:31.413 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:31.413 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:31.413 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:31.620 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:31.632 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:31.638 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:31.639 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:31.642 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:31.647 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:31.653 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:31.653 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:31.653 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:31.692 I/RescueParty(  520): Starting to observe: [com.google.android.apps.nexuslauncher], updated namespace: launcher
+01-01 12:59:31.741 V/DynamiteModule( 4242): Dynamite loader version >= 2, using loadModule2NoCrashUtils
+01-01 12:59:31.806 D/nativeloader( 4242): Configuring clns-11 for other apk . target_sdk_version=34, uses_libraries=ALL, library_path=/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk!/lib/x86_64:/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand
+01-01 12:59:31.820 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:31.820 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:31.820 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:31.820 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:31.820 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:31.820 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:31.820 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:31.820 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:31.974 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:31.975 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:31.981 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:31.982 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:31.983 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:31.983 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:31.984 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:31.987 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:32.065 I/ContentCaptureHelper( 1090): Setting logging level to DEBUG
+01-01 12:59:32.077 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:32.084 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:32.084 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:32.084 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:32.084 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:32.085 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:32.085 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:32.085 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:32.129 I/ActivityTaskManager(  520): Activity reported stop, but no longer stopping: ActivityRecord{7a502a4 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} STOPPED
+01-01 12:59:32.137 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:32.137 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:32.137 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:32.137 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:32.137 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:32.137 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:32.137 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:32.137 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:32.171 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:32.176 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:32.177 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:32.177 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:32.177 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:32.177 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:32.177 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:32.177 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:32.216 I/RescueParty(  520): Starting to observe: [android], updated namespace: adservices
+01-01 12:59:32.295 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:32.295 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:32.295 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:32.295 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:32.295 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:32.295 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:32.295 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:32.295 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:32.530 I/RescueParty(  520): Starting to observe: [android], updated namespace: package_manager_service
+01-01 12:59:32.531 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:32.722 W/binder_debug(    0): 4 callbacks suppressed
+01-01 12:59:33.989 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:33.989 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:33.989 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:33.990 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:33.990 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:33.990 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:33.996 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:33.997 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:34.137 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:34.138 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:34.138 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:34.138 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:34.138 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:34.138 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:34.139 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:34.139 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:34.202 I/RescueParty(  520): Starting to observe: [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui], updated namespace: privacy
+01-01 12:59:34.203 D/PackageWatchdog(  520): rescue-party-observer added the following packages to monitor [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui]
+01-01 12:59:34.327 I/BugleRcsEngine( 4776): [75] RcsEngineImpl.init: RcsEngineImpl[DUAL_REG]:[60ef5936-cfe3]: Initializing RBM resource permissions.
+01-01 12:59:34.333 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:34.333 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:34.336 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:34.336 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:34.336 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:34.336 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:34.336 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:34.336 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:34.626 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:34.626 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:34.626 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:34.626 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:34.626 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:34.626 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:34.627 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:34.627 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:34.782 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:34.948 E/BugleRcsEngine( 4776): [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@ef5d8f8
+01-01 12:59:34.948 E/BugleRcsEngine( 4776): 	at android.app.LoadedApk.forgetReceiverDispatcher(LoadedApk.java:1662)
+01-01 12:59:34.948 E/BugleRcsEngine( 4776): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
+01-01 12:59:35.114 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:35.114 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:35.114 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:35.115 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:35.115 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:35.115 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:35.115 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:35.115 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:35.390 I/RescueParty(  520): Starting to observe: [android, com.google.android.as, com.android.systemui], updated namespace: systemui
+01-01 12:59:35.498 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:35.741 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:35.741 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:35.741 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:35.741 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:35.741 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:35.741 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:35.742 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:35.742 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:35.811 I/RescueParty(  520): Starting to observe: [android], updated namespace: media
+01-01 12:59:35.863 I/PermissionControllerServiceImpl(  834): Updating user sensitive for uid 10129
+01-01 12:59:35.864 I/PermissionControllerServiceImpl(  834): Updating user sensitive for uid 10125
+01-01 12:59:35.873 I/Role    (  834): com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+01-01 12:59:35.977 I/PermissionControllerServiceImpl(  834): Updating user sensitive for uid 10146
+01-01 12:59:36.002 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:36.025 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:36.030 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:36.032 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:36.039 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:36.041 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:36.042 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:36.048 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:36.296 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:36.412 I/PermissionControllerServiceImpl(  834): Updating user sensitive for uid 10156
+01-01 12:59:36.751 I/BugleRcsEngine( 4776): [81] RcsEngineImpl.init: RcsEngineImpl[DUAL_REG]:[9054c251-cd12]: Initializing RBM resource permissions.
+01-01 12:59:36.906 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:36.907 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:36.907 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:36.908 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:36.908 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:36.908 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:36.908 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:36.909 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:36.954 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:36.980 I/RescueParty(  520): Starting to observe: [android], updated namespace: alarm_manager
+01-01 12:59:37.136 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:37.136 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:37.136 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.136 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:37.136 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:37.137 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:37.137 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.137 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:37.149 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:37.182 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:37.182 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:37.182 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.182 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:37.183 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:37.184 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:37.184 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.185 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:37.187 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:37.187 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:37.187 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.187 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:37.187 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:37.187 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:37.187 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.187 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:37.190 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:37.190 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:37.191 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.191 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:37.191 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:37.191 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:37.191 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.191 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:37.198 I/RescueParty(  520): Starting to observe: [android, com.android.settings], updated namespace: app_hibernation
+01-01 12:59:37.202 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:37.203 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:37.203 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.203 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:37.204 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:37.204 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:37.204 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.204 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:37.206 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:37.207 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:37.207 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.207 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:37.207 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:37.207 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:37.207 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.207 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:37.209 I/RescueParty(  520): Starting to observe: [android], updated namespace: tare
+01-01 12:59:37.219 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:37.219 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:37.220 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.220 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:37.220 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:37.221 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:37.223 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.223 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:37.246 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:37.247 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:37.247 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.248 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:37.248 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:37.249 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:37.249 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.251 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:37.417 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:37.418 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:37.418 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.418 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:37.418 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:37.418 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:37.418 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.419 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:37.487 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:37.539 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:37.553 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:37.553 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.553 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:37.553 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:37.554 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:37.554 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.554 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:37.706 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:37.706 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:37.707 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.707 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:37.707 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:37.707 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:37.708 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.708 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:37.849 I/RescueParty(  520): Starting to observe: [android, com.android.systemui], updated namespace: window_manager
+01-01 12:59:37.879 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:37.880 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:37.882 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.935 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:37.942 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:37.944 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:37.944 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.944 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:37.960 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:37.960 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:37.961 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.961 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:37.961 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:37.961 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:37.961 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:37.961 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:37.971 W/PermissionManagerService(  520): Datasource AttributionSource { uid = 10146, packageName = com.google.android.gm, attributionTag = null, token = android.os.BinderProxy@dc40a24, next = android.content.AttributionSourceState@a25e742 } protecting data with platform defined runtime permission android.permission.READ_CONTACTS while not having android.permission.UPDATE_APP_OPS_STATS
+01-01 12:59:38.014 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.015 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.015 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.016 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.017 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.017 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.018 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.018 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.100 D/nativeloader( 1750): Configuring clns-11 for other apk /system/framework/com.android.media.remotedisplay.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+01-01 12:59:38.102 D/nativeloader( 1750): Configuring clns-12 for other apk /system/framework/com.android.location.provider.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+01-01 12:59:38.105 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.106 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.106 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.106 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.106 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.106 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.106 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.106 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.108 D/nativeloader( 1750): Configuring product-clns-13 for unbundled product apk /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk. target_sdk_version=33, uses_libraries=, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms:/product/lib64:/system/product/lib64
+01-01 12:59:38.126 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.127 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.127 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.127 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.127 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.128 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.128 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.128 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.156 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.156 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.156 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.157 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.157 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.157 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.158 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.158 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.243 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.244 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.244 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.244 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.244 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.244 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.244 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.245 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.362 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.362 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.362 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.363 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.368 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.369 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.370 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.370 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.486 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.487 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.487 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.487 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.487 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.488 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.488 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.488 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.508 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.508 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.508 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.509 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.509 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.509 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.510 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.510 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.512 I/RescueParty(  520): Starting to observe: [android], updated namespace: display_manager
+01-01 12:59:38.521 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.522 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.522 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.522 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.522 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.522 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.522 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.522 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.526 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.526 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.527 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.527 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.527 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.527 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.527 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.527 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.531 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.532 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.532 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.532 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.532 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.532 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.532 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.532 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.534 I/RescueParty(  520): Starting to observe: [android, com.google.android.bluetooth], updated namespace: bluetooth
+01-01 12:59:38.583 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.583 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.584 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.584 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.585 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.585 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.585 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.586 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.589 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.591 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.592 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.593 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.593 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.593 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.593 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.593 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.594 I/RescueParty(  520): Starting to observe: [android, com.google.android.apps.nexuslauncher, com.android.systemui], updated namespace: latency_tracker
+01-01 12:59:38.614 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.614 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.615 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.615 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.615 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.615 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.615 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.615 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.619 I/RescueParty(  520): Starting to observe: [android], updated namespace: battery_saver
+01-01 12:59:38.620 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.621 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.621 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.621 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.621 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.621 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.622 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.622 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.764 I/BugleRcsEngine( 4242): [131] brjv.b: Bugle has minimum required RCS permissions: true
+01-01 12:59:38.859 I/RescueParty(  520): Starting to observe: [android], updated namespace: constrain_display_apis
+01-01 12:59:38.900 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.900 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.901 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.901 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.901 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.901 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.902 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.921 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.928 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.928 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.928 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.929 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.929 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.929 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.930 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.930 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:38.970 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:38.970 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:38.971 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.971 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:38.972 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:38.972 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:38.972 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:38.972 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:39.011 I/RescueParty(  520): Starting to observe: [android, com.google.android.networkstack], updated namespace: tethering
+01-01 12:59:39.265 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:39.265 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:39.266 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:39.266 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:39.267 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:39.267 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:39.268 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:39.268 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:39.278 I/RescueParty(  520): Starting to observe: [com.android.settings], updated namespace: activity_manager
+01-01 12:59:39.657 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:39.657 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:39.658 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:39.658 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:39.658 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:39.658 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:39.659 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:39.659 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:39.817 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:39.817 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:39.818 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:39.818 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:39.818 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:39.819 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:39.819 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:39.819 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:39.865 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:39.865 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:39.866 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:39.866 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:39.866 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:39.866 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:39.866 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:39.867 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:39.879 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:39.879 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:39.879 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:39.881 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:39.882 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:39.882 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:39.882 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:39.882 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:39.904 D/AugmentedAutofillService( 1616): handleOnConnected(): debug=true, verbose=false
+01-01 12:59:39.939 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:39.948 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:39.948 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:39.948 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:39.949 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:39.949 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:39.949 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:39.949 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:39.986 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:39.987 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:39.988 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:39.988 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:39.988 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:39.988 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:39.989 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:39.990 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.008 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.009 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.012 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.012 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.013 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.013 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.015 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.030 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.077 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.078 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.078 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.078 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.081 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.082 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.082 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.082 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.084 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.084 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.084 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.084 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.084 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.084 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.084 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.084 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.085 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.086 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.086 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.086 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.086 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.086 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.086 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.086 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.087 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.087 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.087 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.087 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.087 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.087 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.087 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.087 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.091 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.091 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.091 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.091 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.091 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.091 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.091 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.091 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.092 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.092 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.092 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.092 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.092 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.092 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.092 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.092 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.094 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.095 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.095 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.095 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.095 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.095 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.095 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.095 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.096 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.097 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.097 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.097 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.097 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.097 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.098 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.100 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.112 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.112 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.113 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.114 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.114 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.115 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.115 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.116 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.120 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.120 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.121 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.121 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.121 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.122 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.122 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.122 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.124 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.124 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.125 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.125 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.125 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.125 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.125 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.125 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.130 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.130 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.130 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.131 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.131 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.131 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.132 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.132 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.133 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.133 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.133 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.133 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.133 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.134 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.134 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.134 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.135 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.135 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.135 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.135 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.136 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.136 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.136 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.136 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.137 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.137 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.138 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.138 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.138 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.138 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.138 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.138 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.139 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.139 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.140 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.140 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.140 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.140 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.143 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.143 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.146 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.146 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.146 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.146 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.146 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.146 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.147 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.147 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.148 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.148 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.148 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.148 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.151 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.151 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.151 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.151 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.164 W/A       ( 1750): Can't format flag AndroidGsaVelourJars__velour_crashtest_jar__name to integer.
+01-01 12:59:40.176 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.176 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.180 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.181 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.181 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.181 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.181 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.181 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.196 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.197 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.197 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.198 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.198 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.198 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.199 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.199 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.200 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.201 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.202 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.203 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.206 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.206 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.206 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.206 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.208 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.208 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.208 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.208 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.208 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.208 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.208 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.209 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.210 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.210 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.210 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.211 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.211 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.211 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.211 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.211 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.308 I/BugleRcsEngine( 4242): [131] brjv.b: Bugle has minimum required RCS permissions: true
+01-01 12:59:40.345 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.346 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.347 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.347 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.347 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.347 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.348 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.348 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.350 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.350 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.350 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.350 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.350 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.351 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.351 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.351 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.374 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.374 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.374 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.375 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.375 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.375 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.377 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.378 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.379 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.379 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.380 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.380 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.380 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.380 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.380 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.380 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.382 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.382 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.382 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.382 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.382 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.382 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.382 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.382 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.393 I/RescueParty(  520): Starting to observe: [com.google.android.as, com.google.android.as.oss], updated namespace: device_personalization_services
+01-01 12:59:40.412 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.412 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.412 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.412 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.412 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.414 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.414 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.414 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.416 I/RescueParty(  520): Starting to observe: [android], updated namespace: configuration
+01-01 12:59:40.442 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.442 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.442 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.442 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.442 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.442 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.442 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.442 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.445 I/RescueParty(  520): Starting to observe: [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui], updated namespace: privacy
+01-01 12:59:40.445 D/PackageWatchdog(  520): rescue-party-observer added the following packages to monitor [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui]
+01-01 12:59:40.450 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.450 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.452 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.453 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.453 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.453 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.453 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.453 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.476 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.477 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.477 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.478 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.478 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.478 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.478 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.479 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.480 I/RescueParty(  520): Starting to observe: [android, com.google.android.apps.nexuslauncher, com.android.systemui], updated namespace: latency_tracker
+01-01 12:59:40.483 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.483 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.483 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.483 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.483 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.486 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.487 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.487 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.491 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.491 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.491 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.491 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.492 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.492 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.492 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.492 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.494 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.494 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.494 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.494 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.494 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.494 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.495 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.495 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.504 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.504 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.504 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.504 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.504 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.504 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.504 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.505 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.507 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.507 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.507 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.507 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.509 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.515 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.515 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.515 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.541 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.542 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.542 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.542 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.543 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.543 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.543 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.543 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.557 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.557 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.557 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.558 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.558 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.558 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.558 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.558 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.559 I/RescueParty(  520): Starting to observe: [android], updated namespace: configuration
+01-01 12:59:40.569 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.569 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.570 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.570 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.570 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.571 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.571 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.571 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.573 I/RescueParty(  520): Starting to observe: [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui], updated namespace: privacy
+01-01 12:59:40.575 D/PackageWatchdog(  520): rescue-party-observer added the following packages to monitor [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui]
+01-01 12:59:40.579 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.579 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.579 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.580 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.580 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.580 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.580 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.581 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.584 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.584 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.584 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.584 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.585 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.585 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.585 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.585 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.586 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.587 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.587 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.587 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.587 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.587 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.588 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.588 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.610 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.610 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.610 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.610 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.610 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.610 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.610 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.611 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.631 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.631 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.632 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.637 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.638 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.639 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.639 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.639 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.644 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.644 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.645 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.645 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.645 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.645 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.646 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.646 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.648 I/RescueParty(  520): Starting to observe: [android], updated namespace: configuration
+01-01 12:59:40.657 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.657 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.657 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.657 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.657 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.658 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.658 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.658 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.661 I/RescueParty(  520): Starting to observe: [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui], updated namespace: privacy
+01-01 12:59:40.661 D/PackageWatchdog(  520): rescue-party-observer added the following packages to monitor [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui]
+01-01 12:59:40.664 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.664 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.664 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.664 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.665 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.665 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.665 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.665 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.666 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.666 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.666 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.666 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.666 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.666 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.666 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.666 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.679 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.680 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.680 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.680 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.680 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.680 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.680 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.680 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.683 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.683 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.683 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.683 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.683 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.683 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.683 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.683 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.690 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.692 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.692 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.694 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.694 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.694 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.696 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.697 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.708 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.709 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.709 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.710 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.713 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.713 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.713 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.714 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.721 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.721 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.721 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.721 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.721 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.721 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.721 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.722 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.738 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.739 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.743 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.743 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.743 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.743 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.743 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.743 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.761 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.769 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.769 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.769 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.771 I/NamespaceManager( 1399): Package com.android.appsearch name not found! Using module version.
+01-01 12:59:40.772 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.772 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.775 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.813 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.814 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.820 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.820 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.820 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.821 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.821 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.821 I/NamespaceManager( 1399): Package rkpd name not found! Using module version.
+01-01 12:59:40.822 I/NamespaceManager( 1399): Package android.companion name not found! Using module version.
+01-01 12:59:40.822 I/NamespaceManager( 1399): Package com.google.android.aicore name not found! Using module version.
+01-01 12:59:40.823 I/NamespaceManager( 1399): Package com.google.android.apps.agentunderstander name not found! Using module version.
+01-01 12:59:40.823 I/NamespaceManager( 1399): Package com.google.android.audioproxy name not found! Using module version.
+01-01 12:59:40.823 I/NamespaceManager( 1399): Package com.google.android.apps.pixel.psi name not found! Using module version.
+01-01 12:59:40.823 I/NamespaceManager( 1399): Package com.google.android.apps.safetycore name not found! Using module version.
+01-01 12:59:40.823 I/NamespaceManager( 1399): Package com.google.android.crashrecovery name not found! Using module version.
+01-01 12:59:40.823 I/NamespaceManager( 1399): Package com.google.android.profiling name not found! Using module version.
+01-01 12:59:40.823 I/NamespaceManager( 1399): Package com.google.android.bt name not found! Using module version.
+01-01 12:59:40.825 I/NamespaceManager( 1399): Package com.google.android.nfcservices name not found! Using module version.
+01-01 12:59:40.826 I/NamespaceManager( 1399): Package com.google.android.webapp name not found! Using module version.
+01-01 12:59:40.826 I/NamespaceManager( 1399): Package com.google.android.telephonycore name not found! Using module version.
+01-01 12:59:40.826 I/NamespaceManager( 1399): Package com.google.android.uprobestats name not found! Using module version.
+01-01 12:59:40.827 I/NamespaceManager( 1399): Package com.google.android.profiling name not found! Using module version.
+01-01 12:59:40.828 I/NamespaceManager( 1399): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:40.828 I/NamespaceManager( 1399): Package com.google.oslo name not found! Using module version.
+01-01 12:59:40.828 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.828 I/NamespaceManager( 1399): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:40.829 I/NamespaceManager( 1399): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:40.829 I/NamespaceManager( 1399): Package com.android.media name not found! Using module version.
+01-01 12:59:40.829 I/NamespaceManager( 1399): Package 1 name not found! Using module version.
+01-01 12:59:40.829 I/NamespaceManager( 1399): Package rkpd name not found! Using module version.
+01-01 12:59:40.829 I/NamespaceManager( 1399): Package android.companion name not found! Using module version.
+01-01 12:59:40.830 I/NamespaceManager( 1399): Package com.google.android.aicore name not found! Using module version.
+01-01 12:59:40.830 I/NamespaceManager( 1399): Package com.google.android.apps.agentunderstander name not found! Using module version.
+01-01 12:59:40.831 I/NamespaceManager( 1399): Package com.google.android.audioproxy name not found! Using module version.
+01-01 12:59:40.831 I/NamespaceManager( 1399): Package com.google.android.apps.pixel.psi name not found! Using module version.
+01-01 12:59:40.831 I/NamespaceManager( 1399): Package com.google.android.apps.safetycore name not found! Using module version.
+01-01 12:59:40.831 I/NamespaceManager( 1399): Package com.google.android.crashrecovery name not found! Using module version.
+01-01 12:59:40.831 I/NamespaceManager( 1399): Package com.google.android.profiling name not found! Using module version.
+01-01 12:59:40.833 I/NamespaceManager( 1399): Package com.google.android.bt name not found! Using module version.
+01-01 12:59:40.833 I/NamespaceManager( 1399): Package com.google.android.nfcservices name not found! Using module version.
+01-01 12:59:40.835 I/NamespaceManager( 1399): Package com.google.android.webapp name not found! Using module version.
+01-01 12:59:40.836 I/NamespaceManager( 1399): Package com.google.android.telephonycore name not found! Using module version.
+01-01 12:59:40.837 I/NamespaceManager( 1399): Package com.google.android.uprobestats name not found! Using module version.
+01-01 12:59:40.837 I/NamespaceManager( 1399): Package com.google.android.profiling name not found! Using module version.
+01-01 12:59:40.980 I/PermissionControllerServiceImpl(  834): Updating user sensitive for uid 10131
+01-01 12:59:41.004 I/Role    (  834): com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+01-01 12:59:41.142 I/ModuleSetMgr( 1451): Download of container feature multipackage_debug is disabled.
+01-01 12:59:41.143 I/ModuleSetMgr( 1451): Download of container feature permissions_debug is disabled.
+01-01 12:59:41.144 I/ModuleSetMgr( 1451): Download of container feature semanticlocation_debug is disabled.
+01-01 12:59:41.358 I/PermissionControllerServiceImpl(  834): Updating user sensitive for user 0
+01-01 12:59:41.469 I/GmsDebugLogger( 1451): [46] container:2318189190800
+01-01 12:59:41.711 W/binder_debug(    0): 2 callbacks suppressed
+01-01 12:59:41.556 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.GoogleLocationService in 1000ms for start-requested
+01-01 12:59:41.556 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.location.persistent.LocationPersistentService in 10999ms for start-requested
+01-01 12:59:41.556 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.nearby.sharing.ReceiveSurfaceService in 20999ms for start-requested
+01-01 12:59:41.556 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureMatchingService in 30999ms for start-requested
+01-01 12:59:41.556 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.clearcut.debug.ClearcutDebugDumpService in 40999ms for start-requested
+01-01 12:59:41.556 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.reporting.service.ReportingAndroidService in 50999ms for connection
+01-01 12:59:41.557 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.auth.account.authenticator.GoogleAccountAuthenticatorService in 60999ms for connection
+01-01 12:59:41.557 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 70999ms for start-requested
+01-01 12:59:41.557 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.auth.setup.devicesignals.LockScreenService in 80999ms for start-requested
+01-01 12:59:41.557 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.deviceconnection.service.DeviceConnectionWatcherService in 90999ms for start-requested
+01-01 12:59:41.557 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService in 100999ms for connection
+01-01 12:59:41.557 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureNotificationInternalService in 110999ms for start-requested
+01-01 12:59:41.557 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentApiService in 120999ms for connection
+01-01 12:59:41.557 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/com.google.android.contextmanager.service.ContextManagerService in 130999ms for start-requested
+01-01 12:59:41.557 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentBoundBrokerService in 140999ms for connection
+01-01 12:59:41.557 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.thunderbird.EmergencyPersistentService in 150998ms for start-requested
+01-01 12:59:41.557 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.common.stats.GmsCoreStatsService in 160998ms for start-requested
+01-01 12:59:41.557 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentDirectBootAwareApiService in 170998ms for connection
+01-01 12:59:41.557 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.fused.FusedLocationService in 180998ms for connection
+01-01 12:59:41.557 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.geotimezone.GeoTimeZoneService in 190998ms for connection
+01-01 12:59:41.557 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 200998ms for start-requested
+01-01 12:59:41.557 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.nearby.messages.service.NearbyMessagesService in 210998ms for start-requested
+01-01 12:59:41.558 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.network.NetworkLocationService in 220998ms for connection
+01-01 12:59:41.558 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService in 230998ms for start-requested
+01-01 12:59:41.558 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.location.geocode.GeocodeService in 240998ms for connection
+01-01 12:59:41.558 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentIntentOperationService in 250998ms for start-requested
+01-01 12:59:41.558 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.lockbox.service.LockboxBrokerService in 260998ms for connection
+01-01 12:59:41.561 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.icing.service.AppIndexingService in 260995ms for connection
+01-01 12:59:41.561 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.wallet.service.PaymentService in 270995ms for connection
+01-01 12:59:41.561 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.icing.service.IndexService in 280995ms for connection
+01-01 12:59:41.561 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 290995ms for connection
+01-01 12:59:41.561 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 300995ms for start-requested
+01-01 12:59:41.561 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 310995ms for connection
+01-01 12:59:41.561 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 320995ms for start-requested
+01-01 12:59:41.593 E/.gms.persistent( 5303): Not starting debugger since process cannot load the jdwp agent.
+01-01 12:59:41.610 W/ActivityManager(  520): Rescheduling restart of crashed service com.google.android.gms/.icing.service.AppIndexingService in 951ms for other
+01-01 12:59:41.610 W/ActivityManager(  520): Rescheduling restart of crashed service com.google.android.gms/.wallet.service.PaymentService in 10951ms for other
+01-01 12:59:41.610 W/ActivityManager(  520): Rescheduling restart of crashed service com.google.android.gms/.icing.service.IndexService in 20951ms for other
+01-01 12:59:41.610 W/ActivityManager(  520): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 30951ms for other
+01-01 12:59:41.610 W/ActivityManager(  520): Rescheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 40951ms for other
+01-01 12:59:41.610 W/ActivityManager(  520): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 50951ms for other
+01-01 12:59:41.610 W/ActivityManager(  520): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 60951ms for other
+01-01 12:59:41.625 D/nativeloader( 5303): Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+01-01 12:59:41.626 D/nativeloader( 5303): Configuring clns-7 for other apk /system/framework/com.android.media.remotedisplay.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+01-01 12:59:41.628 D/nativeloader( 5303): Configuring clns-8 for other apk /system/framework/com.android.location.provider.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+01-01 12:59:41.658 D/nativeloader( 5303): Configuring product-clns-9 for unbundled product apk /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk. target_sdk_version=33, uses_libraries=, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms:/product/lib64:/system/product/lib64
+01-01 12:59:41.825 E/gle.android.gms( 5358): Not starting debugger since process cannot load the jdwp agent.
+01-01 12:59:41.860 D/nativeloader( 5358): Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+01-01 12:59:41.862 D/nativeloader( 5358): Configuring clns-7 for other apk /system/framework/com.android.media.remotedisplay.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+01-01 12:59:41.863 D/nativeloader( 5358): Configuring clns-8 for other apk /system/framework/com.android.location.provider.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+01-01 12:59:41.868 D/nativeloader( 5358): Configuring product-clns-9 for unbundled product apk /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk. target_sdk_version=33, uses_libraries=, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms:/product/lib64:/system/product/lib64
+01-01 12:59:42.167 I/native  ( 5358): I0000 00:00:1798808382.167807    5424 permission-checker.cc:82] Creating PermissionChecker based on ACL with config_version 1 having 12 permissions defined.
+01-01 12:59:42.308 W/ActivityManager(  520): Scheduling restart of crashed service com.google.android.gms/.chimera.UiIntentOperationService in 1000ms for start-requested
+01-01 12:59:42.331 I/AppDoctorManager( 5358): Updating appdoctor Uri Permissions. [CONTEXT service_id=256 ]
+01-01 12:59:42.502 I/NamespaceManager( 5303): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:42.503 I/NamespaceManager( 5303): Package com.google.oslo name not found! Using module version.
+01-01 12:59:42.503 I/NamespaceManager( 5303): Package com.android.media name not found! Using module version.
+01-01 12:59:42.503 I/NamespaceManager( 5303): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:42.504 I/NamespaceManager( 5303): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:42.504 I/NamespaceManager( 5303): Package com.android.media name not found! Using module version.
+01-01 12:59:42.504 I/NamespaceManager( 5303): Package 1 name not found! Using module version.
+01-01 12:59:42.505 I/NamespaceManager( 5303): Package rkpd name not found! Using module version.
+01-01 12:59:42.505 I/NamespaceManager( 5303): Package android.companion name not found! Using module version.
+01-01 12:59:42.506 I/NamespaceManager( 5303): Package com.google.android.aicore name not found! Using module version.
+01-01 12:59:42.506 I/NamespaceManager( 5303): Package com.google.android.apps.agentunderstander name not found! Using module version.
+01-01 12:59:42.506 I/NamespaceManager( 5303): Package com.google.android.audioproxy name not found! Using module version.
+01-01 12:59:42.525 I/NamespaceManager( 5303): Package com.google.android.apps.pixel.psi name not found! Using module version.
+01-01 12:59:42.527 I/NamespaceManager( 5303): Package com.google.android.apps.safetycore name not found! Using module version.
+01-01 12:59:42.527 D/BtGatt.GattService( 1021): enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=0000fe2c-0000-1000-8000-00805f9b34fb, mServiceData=[-4, 18, -114], mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
+01-01 12:59:42.528 I/NamespaceManager( 5303): Package com.google.android.crashrecovery name not found! Using module version.
+01-01 12:59:42.529 I/NamespaceManager( 5303): Package com.google.android.profiling name not found! Using module version.
+01-01 12:59:42.531 I/NamespaceManager( 5303): Package com.google.android.bt name not found! Using module version.
+01-01 12:59:42.533 I/NamespaceManager( 5303): Package com.google.android.nfcservices name not found! Using module version.
+01-01 12:59:42.534 I/NamespaceManager( 5303): Package com.google.android.webapp name not found! Using module version.
+01-01 12:59:42.535 I/NamespaceManager( 5303): Package com.google.android.telephonycore name not found! Using module version.
+01-01 12:59:42.535 I/NamespaceManager( 5303): Package com.google.android.uprobestats name not found! Using module version.
+01-01 12:59:42.535 I/NamespaceManager( 5303): Package com.google.android.profiling name not found! Using module version.
+01-01 12:59:42.569 I/NamespaceManager( 5303): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:42.569 I/NamespaceManager( 5303): Package com.google.oslo name not found! Using module version.
+01-01 12:59:42.569 I/NamespaceManager( 5303): Package com.android.media name not found! Using module version.
+01-01 12:59:42.569 I/NamespaceManager( 5303): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:42.569 I/NamespaceManager( 5303): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:42.569 I/NamespaceManager( 5303): Package com.android.media name not found! Using module version.
+01-01 12:59:42.569 I/NamespaceManager( 5303): Package 1 name not found! Using module version.
+01-01 12:59:42.569 I/NamespaceManager( 5303): Package rkpd name not found! Using module version.
+01-01 12:59:42.569 I/NamespaceManager( 5303): Package android.companion name not found! Using module version.
+01-01 12:59:42.569 I/NamespaceManager( 5303): Package com.google.android.aicore name not found! Using module version.
+01-01 12:59:42.569 I/NamespaceManager( 5303): Package com.google.android.apps.agentunderstander name not found! Using module version.
+01-01 12:59:42.569 I/NamespaceManager( 5303): Package com.google.android.audioproxy name not found! Using module version.
+01-01 12:59:42.570 I/NamespaceManager( 5303): Package com.google.android.apps.pixel.psi name not found! Using module version.
+01-01 12:59:42.570 I/NamespaceManager( 5303): Package com.google.android.apps.safetycore name not found! Using module version.
+01-01 12:59:42.570 I/NamespaceManager( 5303): Package com.google.android.crashrecovery name not found! Using module version.
+01-01 12:59:42.570 I/NamespaceManager( 5303): Package com.google.android.profiling name not found! Using module version.
+01-01 12:59:42.570 I/NamespaceManager( 5303): Package com.google.android.bt name not found! Using module version.
+01-01 12:59:42.570 I/NamespaceManager( 5303): Package com.google.android.nfcservices name not found! Using module version.
+01-01 12:59:42.570 I/NamespaceManager( 5303): Package com.google.android.webapp name not found! Using module version.
+01-01 12:59:42.570 I/NamespaceManager( 5303): Package com.google.android.telephonycore name not found! Using module version.
+01-01 12:59:42.570 I/NamespaceManager( 5303): Package com.google.android.uprobestats name not found! Using module version.
+01-01 12:59:42.570 I/NamespaceManager( 5303): Package com.google.android.profiling name not found! Using module version.
+01-01 12:59:42.608 I/GmsDebugLogger( 5358): [73] 1801
+01-01 12:59:42.624 I/GmsDebugLogger( 5358): [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MapsCoreDynamite.integ:231112103100800],[MlkitBarcodeUi.optional:231818100000]
+01-01 12:59:42.749 I/NearbyDiscovery( 5303): FastPair: HeadsetPieceImage, grant permission files:0 [CONTEXT service_id=265 ]
+01-01 12:59:42.918 I/NearbySharing( 5358): Granted slice and Uri permissions to android [CONTEXT service_id=194 ]
+01-01 12:59:43.123 I/PermissionControllerServiceImpl(  834): Updating user sensitive for uid 10156
+01-01 12:59:43.252 I/GmsDebugLogger( 5358): [46] container:2318189190800
+01-01 12:59:43.294 I/GmsDebugLogger( 5358): [83] 1 [maps_core, mlkit.barcode.ui, mlkit.ocr.common, tflite_dynamite, vision.ocr]
+01-01 12:59:43.321 I/NamespaceManager( 5358): Package com.android.refreshratecontrol name not found! Using module version.
+01-01 12:59:43.322 I/NamespaceManager( 5358): Package com.google.oslo name not found! Using module version.
+01-01 12:59:43.323 I/NamespaceManager( 5358): Package com.android.media name not found! Using module version.
+01-01 12:59:43.324 I/NamespaceManager( 5358): Package com.android.media.swcodec name not found! Using module version.
+01-01 12:59:43.324 I/NamespaceManager( 5358): Package com.android.neuralnetworks name not found! Using module version.
+01-01 12:59:43.324 I/NamespaceManager( 5358): Package com.android.media name not found! Using module version.
+01-01 12:59:43.324 I/NamespaceManager( 5358): Package 1 name not found! Using module version.
+01-01 12:59:43.324 I/NamespaceManager( 5358): Package rkpd name not found! Using module version.
+01-01 12:59:43.325 I/NamespaceManager( 5358): Package android.companion name not found! Using module version.
+01-01 12:59:43.325 I/NamespaceManager( 5358): Package com.google.android.aicore name not found! Using module version.
+01-01 12:59:43.325 I/NamespaceManager( 5358): Package com.google.android.apps.agentunderstander name not found! Using module version.
+01-01 12:59:43.326 I/NamespaceManager( 5358): Package com.google.android.audioproxy name not found! Using module version.
+01-01 12:59:43.327 I/NamespaceManager( 5358): Package com.google.android.apps.pixel.psi name not found! Using module version.
+01-01 12:59:43.327 I/NamespaceManager( 5358): Package com.google.android.apps.safetycore name not found! Using module version.
+01-01 12:59:43.327 I/NamespaceManager( 5358): Package com.google.android.crashrecovery name not found! Using module version.
+01-01 12:59:43.327 I/NamespaceManager( 5358): Package com.google.android.profiling name not found! Using module version.
+01-01 12:59:43.327 I/NamespaceManager( 5358): Package com.google.android.bt name not found! Using module version.
+01-01 12:59:43.327 I/NamespaceManager( 5358): Package com.google.android.nfcservices name not found! Using module version.
+01-01 12:59:43.327 I/NamespaceManager( 5358): Package com.google.android.webapp name not found! Using module version.
+01-01 12:59:43.344 I/NamespaceManager( 5358): Package com.google.android.telephonycore name not found! Using module version.
+01-01 12:59:43.344 I/NamespaceManager( 5358): Package com.google.android.uprobestats name not found! Using module version.
+01-01 12:59:43.345 I/NamespaceManager( 5358): Package com.google.android.profiling name not found! Using module version.
+01-01 12:59:43.361 E/.android.gms.ui( 5551): Not starting debugger since process cannot load the jdwp agent.
+01-01 12:59:43.370 I/GmsDebugLogger( 5358): [73] 1801
+01-01 12:59:43.372 I/GmsDebugLogger( 5358): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+01-01 12:59:43.377 I/GmsDebugLogger( 5358): [83] 1 [tflite_dynamite]
+01-01 12:59:43.402 D/nativeloader( 5551): Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+01-01 12:59:43.403 D/nativeloader( 5551): Configuring clns-7 for other apk /system/framework/com.android.media.remotedisplay.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+01-01 12:59:43.404 D/nativeloader( 5551): Configuring clns-8 for other apk /system/framework/com.android.location.provider.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+01-01 12:59:43.426 D/nativeloader( 5551): Configuring product-clns-9 for unbundled product apk /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk. target_sdk_version=33, uses_libraries=, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms:/product/lib64:/system/product/lib64
+01-01 12:59:43.450 D/BtGatt.GattService( 1021): enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
+01-01 12:59:43.494 I/GmsDebugLogger( 5358): [73] 1801
+01-01 12:59:43.500 I/GmsDebugLogger( 5358): [30] [MapsCoreDynamite.integ:231112103100800]
+01-01 12:59:43.513 I/GmsDebugLogger( 5358): [83] 1 [maps_core]
+01-01 12:59:43.578 I/GmsDebugLogger( 5358): [73] 1801
+01-01 12:59:43.585 I/GmsDebugLogger( 5358): [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+01-01 12:59:43.594 I/GmsDebugLogger( 5358): [83] 1 [mlkit.barcode.ui]
+01-01 12:59:43.615 I/GmsDebugLogger( 5358): [73] 1801
+01-01 12:59:43.627 I/GmsDebugLogger( 5358): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+01-01 12:59:43.647 I/GmsDebugLogger( 5358): [83] 1 [tflite_dynamite]
+01-01 12:59:43.688 I/GmsDebugLogger( 5358): [73] 1801
+01-01 12:59:43.697 I/GmsDebugLogger( 5358): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+01-01 12:59:43.704 I/GmsDebugLogger( 5358): [83] 1 [vision.ocr]
+01-01 12:59:43.762 I/GmsDebugLogger( 5358): [73] 1801
+01-01 12:59:43.772 I/GmsDebugLogger( 5358): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+01-01 12:59:43.788 I/GmsDebugLogger( 5358): [83] 1 [vision.ocr]
+01-01 12:59:43.844 I/GmsDebugLogger( 5358): [73] 1801
+01-01 12:59:43.848 I/GmsDebugLogger( 5358): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+01-01 12:59:43.851 I/GmsDebugLogger( 5358): [83] 1 [tflite_dynamite]
+01-01 12:59:44.308 D/nativeloader( 5303): Configuring clns-10 for other apk . target_sdk_version=33, uses_libraries=ALL, library_path=/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk!/lib/x86_64:/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand
+01-01 12:59:49.450 D/BtGatt.GattService( 1021): enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
+01-01 12:59:51.576 W/binder_debug(    0): 1 callbacks suppressed
+01-01 12:59:51.459 I/AppDoctorManager( 5358): Updating appdoctor Uri Permissions. [CONTEXT service_id=256 ]
+01-01 12:59:51.912 I/GmsDebugLogger( 5358): [73] 1801
+01-01 12:59:51.916 I/GmsDebugLogger( 5358): [30] [MapsCoreDynamite.integ:231112103100800]
+01-01 12:59:51.922 I/GmsDebugLogger( 5358): [83] 1 [maps_core]
+01-01 12:59:52.020 I/NearbyDiscovery( 5358): FastPair: HeadsetPieceImage, grant permission files:0 [CONTEXT service_id=265 ]
+01-01 12:59:52.091 I/PermissionControllerServiceImpl(  834): Updating user sensitive for uid 10131
+01-01 12:59:52.153 I/Role    (  834): com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+01-01 12:59:52.288 I/NearbySharing( 5358): Granted slice and Uri permissions to android [CONTEXT service_id=194 ]
+01-01 12:59:52.300 E/ndroid.settings( 5735): Not starting debugger since process cannot load the jdwp agent.
+01-01 12:59:52.356 D/nativeloader( 5735): Configuring clns-shared-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=34, uses_libraries=ALL, library_path=/system_ext/priv-app/SettingsGoogle/lib/x86_64:/system_ext/priv-app/SettingsGoogle/SettingsGoogle.apk!/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user_de/0/com.android.settings:/system_ext/priv-app/SettingsGoogle:/system/lib64:/system_ext/lib64
+01-01 12:59:52.362 D/nativeloader( 5735): Configuring clns-shared-7 for other apk /system_ext/priv-app/SettingsGoogle/SettingsGoogle.apk. target_sdk_version=34, uses_libraries=, library_path=/system_ext/priv-app/SettingsGoogle/lib/x86_64:/system_ext/priv-app/SettingsGoogle/SettingsGoogle.apk!/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user_de/0/com.android.settings:/system_ext/priv-app/SettingsGoogle:/system/lib64:/system_ext/lib64
+01-01 12:59:52.427 D/BtGatt.GattService( 1021): enforcePrivilegedPermissionIfNeeded([BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=224, mManufacturerData=[0, 0, 0], mManufacturerDataMask=[0, 0, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fef3-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000feaa-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=0000fea0-0000-1000-8000-00805f9b34fb, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=-1, mManufacturerData=null, mManufacturerDataMask=null, mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null], BluetoothLeScanFilter [mDeviceName=null, mDeviceAddress=null, mUuid=null, mUuidMask=null, mServiceSolicitationUuid=null, mServiceSolicitationUuidMask=null, mServiceDataUuid=null, mServiceData=null, mServiceDataMask=null, mManufacturerId=76, mManufacturerData=[2, 21], mManufacturerDataMask=[-1, -1], mAdvertisingDataType=-1, mAdvertisingData=null, mAdvertisingDataMask=null, mTransportBlockFilter=null]])
+01-01 12:59:52.615 I/PeopleInitIntentOp( 5358): Not initializing debuggability [CONTEXT service_id=5 ]
+01-01 12:59:52.705 I/GmsDebugLogger( 5358): [73] 1801
+01-01 12:59:52.714 I/GmsDebugLogger( 5358): [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+01-01 12:59:52.762 I/GmsDebugLogger( 5358): [83] 1 [mlkit.barcode.ui]
+--- pkg abi ---
+    codePath=/data/app/~~wtmLUWYavAEKz-PdUxG91Q==/com.XFT.Kernel-ZNKptS0HArjpE9Vv4bP6IA==
+    legacyNativeLibraryDir=/data/app/~~wtmLUWYavAEKz-PdUxG91Q==/com.XFT.Kernel-ZNKptS0HArjpE9Vv4bP6IA==/lib
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+total 24
+drwxr-xr-x 3 system system 4096 2027-01-01 12:59 .
+drwxrwxr-x 3 system system 4096 2027-01-01 12:59 ..
+drwxr-xr-x 2 system system 4096 2027-01-01 12:59 arm64
+total 6440
+drwxr-xr-x 2 system system    4096 2027-01-01 12:59 .
+drwxr-xr-x 3 system system    4096 2027-01-01 12:59 ..
+-rwxr-xr-x 1 system system 6571936 2026-12-05 13:22 libmain.so
+--- props ---
+abi64=x86_64
+abilist=x86_64,arm64-v8a
+bridge=libndk_translation.so
+b64list=x86_64,arm64-v8a
+[dalvik.vm.isa.x86_64.features]: [default]
+[dalvik.vm.isa.x86_64.variant]: [x86_64]
+[ro.config.alarm_alert]: [Alarm_Classic.ogg]
+[ro.dalvik.vm.isa.arm]: [x86]
+[ro.dalvik.vm.isa.arm64]: [x86_64]
+[ro.dalvik.vm.native.bridge]: [libndk_translation.so]
+[ro.enable.native.bridge.exec]: [1]
+[ro.odm.product.cpu.abilist]: [x86_64,arm64-v8a]
+[ro.odm.product.cpu.abilist64]: [x86_64,arm64-v8a]
+[ro.product.cpu.abilist]: [x86_64,arm64-v8a]
+[ro.product.cpu.abilist64]: [x86_64,arm64-v8a]
+[ro.system.product.cpu.abilist]: [x86_64,arm64-v8a]
+[ro.system.product.cpu.abilist64]: [x86_64,arm64-v8a]
+[ro.vendor.product.cpu.abilist]: [x86_64,arm64-v8a]
+[ro.vendor.product.cpu.abilist64]: [x86_64,arm64-v8a]
