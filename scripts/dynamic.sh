@@ -190,7 +190,7 @@ else
 fi
 
 # logcat（清过之后整段抓，只留关键行，避免太大）
-adb logcat -d -v time 2>/dev/null | grep -iE "XFT|AndroidRuntime|FATAL|Fatal|SIGSEGV|ActivityTaskManager|DEBUG|libmain|Unsatisfied|native.bridge|nativebridge|ndk_translation|dlopen|crash|Permission" | tail -n 1500 > work/out/logcat.txt || true
+adb logcat -d -v time 2>/dev/null | grep -iE "XFT|AndroidRuntime|FATAL|Fatal|SIGSEGV|ActivityTaskManager|DEBUG|libmain|Unsatisfied|native.bridge|nativebridge|ndk_translation|dlopen|crash|Permission|LoadedApk|namespace|Unable to create|clns" | tail -n 1500 > work/out/logcat.txt || true
 adb shell "dumpsys dropbox --print data_app_crash" 2>/dev/null | tail -c 12000 > work/out/crash.txt || true
 adb shell "dumpsys dropbox --print data_app_native_crash" 2>/dev/null | tail -c 12000 >> work/out/crash.txt || true
 {
