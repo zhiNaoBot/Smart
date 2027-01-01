@@ -175,7 +175,11 @@ if [ "$INSTALLED" = "true" ] && [ "$LAUNCH" = "true" ]; then
   wait $FRIDA_BG 2>/dev/null || true
   if ! grep -q '\[frida\] script loaded' "$FRIDA_OUT" 2>/dev/null; then
     log "python 方式未成功，回落 CLI"
-    timeout "$DURATION" frida -U -n "$PACKAGE" -l "$RUN_JS" -q -o "$FRIDA_OUT" 2>&1 || true
+    log "python 输出: $(tail -c 600 "$FRIDA_OUT" | tr '\n' ' ')"
+    timeout "$DURATION" frida -U -n "$PACKAGE" -l "$RUN_JS" -q -o "work/out/frida-cli.log" 2>&1 || true
+    if [ -s work/out/frida-cli.log ]; then
+      cat work/out/frida-cli.log >> "$FRIDA_OUT"
+    fi
   fi
   if grep -q '\[frida\] script loaded' "$FRIDA_OUT" 2>/dev/null; then FRIDA_OK=true; fi
 else

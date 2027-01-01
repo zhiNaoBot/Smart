@@ -41,14 +41,25 @@ def main():
 
     def find_pid(timeout=25):
         t0 = time.time()
+        last_err = None
+        n = 0
         while time.time() - t0 < timeout:
             try:
-                for p in device.enumerate_processes():
+                procs = device.enumerate_processes()
+                n = len(procs)
+                for p in procs:
                     if p.name == pkg or p.name.endswith(":" + pkg):
                         return p.pid
-            except Exception:
-                pass
+            except Exception as e:
+                last_err = e
+                log(f"[frida] enumerate_processes 异常: {e}")
             time.sleep(0.25)
+        log(f"[frida] 枚举了 {n} 个进程，没匹配到 {pkg}（last_err={last_err}）")
+        try:
+            names = [p.name for p in device.enumerate_processes()][:30]
+            log(f"[frida] 进程样本: {names}")
+        except Exception:
+            pass
         return None
 
     if mode == "attach":
