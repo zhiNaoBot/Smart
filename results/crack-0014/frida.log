@@ -1,0 +1,18 @@
+[frida] connect device, package=com.XFT.Kernel duration=30s mode=attach
+[frida] device ok: Device(id='emulator-5554', name='Android Emulator 5554', dtype='usb')
+[frida] attach pid=4437
+[abi] SUPPORTED_ABIS=x86_64,arm64-v8a
+[abi] SUPPORTED_64_BIT_ABIS=x86_64,arm64-v8a
+[abi] CPU_ABI=arm64-v8a
+[maps] err TypeError: not a function
+[path] nativeLibraryDir=/data/app/~~n2475ocShUf00y0HmCETRw==/com.XFT.Kernel-HJ_AfhyWkAsXgwEhCsAJUw==/lib/arm64
+[path] stat err TypeError: not a function
+[dl] android_dlopen_ext=0x70e37a1e1c30 dlerror=0x70e37a1e1bd0
+[dlopen] handle=0x0
+[dlopen] dlerror=dlopen failed: "/data/app/~~n2475ocShUf00y0HmCETRw==/com.XFT.Kernel-HJ_AfhyWkAsXgwEhCsAJUw==/lib/arm64/libmain.so" is for EM_AARCH64 (183) instead of EM_X86_64 (62)
+[dlopen] short handle=0x0
+[dlopen] short dlerror=dlopen failed: library "libmain.so" not found
+[frida] script loaded
+[load] loadLibrary(main)
+[load] FAILED Error: java.lang.UnsatisfiedLinkError: dlopen failed: library "libmain.so" not found
+[frida] done
