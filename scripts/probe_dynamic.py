@@ -77,8 +77,33 @@ JS = r"""
 
   try { hookRegisterNatives(); } catch (e) { send2({type: "reg_err", err: String(e)}); }
   try { hookDlopen(); } catch (e) {}
+  // 兜底：等不到就主动把它拉起来（有些包要点了按钮才 loadLibrary，慢一步就白等）
+  function forceLoad() {
+    var mods = Process.enumerateModules();
+    var has = mods.some(function (m) { return /libmain\.so/i.test(m.name); });
+    if (has) { send2({type: "force_load", skipped: "已经在内存里"}); return; }
+    var tries = ["libmain.so", "libnative.so", "libapp.so"];
+    tries.forEach(function (n) {
+      try {
+        var h = Module.load(n);
+        send2({type: "force_load", lib: n, handle: String(h)});
+        try {
+          var jl = Module.findExportByName(n, "JNI_OnLoad");
+          if (jl) { send2({type: "has_JNI_OnLoad", lib: n, addr: String(jl)}); }
+        } catch (e) {}
+        try {
+          var ex = Module.enumerateExports(n);
+          send2({type: "exports", lib: n, total: ex.length,
+                 sample: ex.slice(0, 150).map(function (e) { return e.name + "|" + e.type; })});
+        } catch (e) {}
+      } catch (e) { send2({type: "force_load_err", lib: n, err: String(e)}); }
+    });
+  }
+
   setTimeout(function () { try { dumpModules(); } catch (e) { send2({type: "dump_err", err: String(e)}); } }, 1200);
   setTimeout(function () { try { dumpModules(); } catch (e) {} }, 6000);
+  setTimeout(function () { try { forceLoad(); } catch (e) {} }, 30000);
+  setTimeout(function () { try { dumpModules(); } catch (e) {} }, 40000);
 })();
 """
 
@@ -129,6 +154,12 @@ def main() -> int:
                 print(f"[exports] {p.get('lib')} 共 {p.get('total')} 个导出")
             elif t == "register_natives":
                 print(f"[JNI] RegisterNatives 注册了 {p.get('count')} 个方法: " + ", ".join(p.get("methods", [])[:15]))
+            elif t == "force_load":
+                print(f"[force] 主动加载 {p.get('lib')} -> {p.get('handle')} {p.get('skipped','')}")
+            elif t == "force_load_err":
+                print(f"[force失败] {p.get('lib')}: {p.get('err')}")
+            elif t == "has_JNI_OnLoad":
+                print(f"[JNI_OnLoad] {p.get('lib')} @ {p.get('addr')}")
             elif t == "dlopen":
                 print(f"[dlopen] {p.get('path')}")
         elif msg.get("type") == "error":
