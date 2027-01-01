@@ -1,0 +1,38 @@
+[frida] connect device, package=com.XFT.Kernel duration=30s mode=attach
+[frida] device ok: Device(id='emulator-5554', name='Android Emulator 5554', dtype='usb')
+[frida] attach pid=4620
+[vm] vmInstructionSet err Error: java.lang.NoSuchFieldException: No field vmInstructionSet in class Ldalvik/system/VMRuntime; (declaration of 'dalvik.system.VMRuntime' appears in /apex/com.android.art/javalib/core-libart.jar)
+[vm] vmTargetSdkVersion err Error: java.lang.NoSuchFieldException: No field vmTargetSdkVersion in class Ldalvik/system/VMRuntime; (declaration of 'dalvik.system.VMRuntime' appears in /apex/com.android.art/javalib/core-libart.jar)
+[prop] ro.dalvik.vm.native.bridge=null
+[prop] ro.product.cpu.abi=null
+[prop] ro.product.cpu.abilist=null
+[prop] ro.enable.native.bridge.exec=null
+[prop] ro.dalvik.vm.isa.arm64=null
+[prop] ro.dalvik.vm.isa.arm=null
+[maps] total=2400 hits=20
+[maps] 7c468d9e6000-7c468d9ea000 r--p 00000000 fe:05 2098                       /system/lib64/libndk_translation_proxy_libc.so
+[maps] 7c468d9ea000-7c468d9ed000 r-xp 00003000 fe:05 2098                       /system/lib64/libndk_translation_proxy_libc.so
+[maps] 7c468d9ed000-7c468d9ef000 r--p 00005000 fe:05 2098                       /system/lib64/libndk_translation_proxy_libc.so
+[maps] 7c468d9ef000-7c468d9f0000 rw-p 00006000 fe:05 2098                       /system/lib64/libndk_translation_proxy_libc.so
+[maps] 7c4696e90000-7c4696e91000 r-xp 00000000 fe:05 2086                       /system/lib64/libndk_translation_exec_region.so
+[maps] 7c4696f11000-7c4696f12000 r-xp 00081000 fe:05 2086                       /system/lib64/libndk_translation_exec_region.so
+[maps] 7c4696f12000-7c4696f13000 r--p 00082000 fe:05 2086                       /system/lib64/libndk_translation_exec_region.so
+[maps] 7c4696f13000-7c4696f14000 rw-p 00083000 fe:05 2086                       /system/lib64/libndk_translation_exec_region.so
+[maps] 7c46a0a2a000-7c46a0af2000 r--p 00000000 fe:05 2085                       /system/lib64/libndk_translation.so
+[maps] 7c46a0af2000-7c46a0c41000 r-xp 000c7000 fe:05 2085                       /system/lib64/libndk_translation.so
+[nb] libnativebridge already loaded 0x7c495f8dd000
+[nb] NativeBridgeInitialized @ 0x7c495f8e03a0
+[nb] NativeBridgeAvailable @ 0x7c495f8e0960
+[nb] NativeBridgeIsSupported @ 0x7c495f8e09b0
+[nb] NativeBridgeIsPathSupported @ 0x7c495f8e0b10
+[nb] NativeBridgeGetVersion @ 0x7c495f8e09d0
+[ispath] "/data/app/~~iDV1inUyR5yMwjnnrV2Mpg==/com.XFT.Kernel-ePOlorUs_EsDE9kL8CZN2w==/lib/arm64" -> 1
+[ispath] "/data/app/~~iDV1inUyR5yMwjnnrV2Mpg==/com.XFT.Kernel-ePOlorUs_EsDE9kL8CZN2w==/lib/arm64:/data/app/x/base.apk!/lib/arm64-v8a" -> 1
+[ispath] "/system/lib64/arm64" -> 0
+[ispath] "/system/lib64" -> 0
+[ispath] "/data/app" -> 0
+[ispath] "" -> 0
+[frida] script loaded
+[load] loadLibrary(main)
+[load] FAILED Error: java.lang.UnsatisfiedLinkError: dlopen failed: library "libmain.so" not found
+[frida] done
