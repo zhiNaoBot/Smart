@@ -1,0 +1,197 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""在真设备上跑一次动态探针：attach/spawn → 掏模块 → 掏 libmain 导出 → 抓 RegisterNatives 注册表
+
+不依赖 Java bridge（frida 17 把它拆出去了，裸 Java.use 会炸），全走 native API。
+输出 out/probe.json，同时把每条事件实时打到 stdout。
+"""
+from __future__ import annotations
+
+import json
+import os
+import sys
+import time
+
+OUT = "out/probe.json"
+
+JS = r"""
+(function () {
+  function send2(o) { try { send(o); } catch (e) {} }
+
+  function dumpModules() {
+    var mods = Process.enumerateModules();
+    var hot = mods.filter(function (m) {
+      return /libmain|libnative|libapp|libil2cpp|libmsaoaid|libshell|libjiagu|libDexHelper|libexec|libnesec|libsec/i.test(m.name);
+    });
+    send2({type: "env", pid: Process.id, arch: Process.arch, ptrSize: Process.pointerSize,
+           module_count: mods.length});
+    send2({type: "modules_hot", count: hot.length,
+           list: hot.map(function (m) { return {name: m.name, base: String(m.base), size: m.size, path: m.path}; })});
+    hot.forEach(function (m) {
+      try {
+        var ex = Module.enumerateExports(m.name);
+        send2({type: "exports", lib: m.name, total: ex.length,
+               sample: ex.slice(0, 120).map(function (e) { return e.name + "|" + e.type; })});
+      } catch (e) { send2({type: "exports_err", lib: m.name, err: String(e)}); }
+    });
+  }
+
+  // JNI RegisterNatives：把 native 方法注册表整张掏出来（这就是写 hook 的索引）
+  function hookRegisterNatives() {
+    var f = Module.findExportByName(null, "RegisterNatives");
+    if (!f) { send2({type: "reg_err", err: "no RegisterNatives"}); return; }
+    send2({type: "reg_hooked", addr: String(f)});
+    Interceptor.attach(f, {
+      onEnter: function (a) {
+        try {
+          var arr = a[2], cnt = a[3].toInt32();
+          var step = Process.pointerSize * 3;
+          var names = [];
+          for (var i = 0; i < cnt && i < 60; i++) {
+            var e = arr.add(i * step);
+            var nm = e.readPointer();
+            var sg = e.add(Process.pointerSize).readPointer();
+            names.push((nm.isNull() ? "?" : nm.readCString()) + (sg.isNull() ? "" : sg.readCString()));
+          }
+          send2({type: "register_natives", count: cnt, methods: names});
+        } catch (e) { send2({type: "reg_parse_err", err: String(e)}); }
+      }
+    });
+  }
+
+  function hookDlopen() {
+    ["android_dlopen_ext", "dlopen"].forEach(function (n) {
+      var p = Module.findExportByName(null, n);
+      if (!p) return;
+      try {
+        Interceptor.attach(p, {
+          onEnter: function (a) {
+            try { var s = a[0].readCString(); this._p = s;
+              if (/libmain|\.so/.test(s || "")) send2({type: "dlopen", name: n, path: s});
+            } catch (e) {}
+          }
+        });
+      } catch (e) {}
+    });
+  }
+
+  try { hookRegisterNatives(); } catch (e) { send2({type: "reg_err", err: String(e)}); }
+  try { hookDlopen(); } catch (e) {}
+  setTimeout(function () { try { dumpModules(); } catch (e) { send2({type: "dump_err", err: String(e)}); } }, 1200);
+  setTimeout(function () { try { dumpModules(); } catch (e) {} }, 6000);
+})();
+"""
+
+
+def main() -> int:
+    pkg = sys.argv[1] if len(sys.argv) > 1 else ""
+    dur = int(sys.argv[2]) if len(sys.argv) > 2 else 40
+    os.makedirs("out", exist_ok=True)
+    events: list[dict] = []
+    info: dict = {"package": pkg, "duration": dur, "attach_mode": None, "ok": False}
+
+    try:
+        import frida
+    except Exception as e:
+        info["error"] = f"没有 frida 客户端: {e}"
+        json.dump(info, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        print(json.dumps(info, ensure_ascii=False))
+        return 0
+
+    info["frida"] = frida.__version__
+
+    dev = None
+    for name, getter in (("usb", frida.get_usb_device), ("remote", lambda **kw: frida.get_device_manager().add_remote_device("127.0.0.1:27042"))):
+        try:
+            dev = getter(timeout=15) if name == "usb" else getter()
+            info["device"] = dev.name if hasattr(dev, "name") else name
+            info["device_kind"] = name
+            break
+        except Exception as e:
+            info.setdefault("device_errors", {})[name] = str(e)
+    if dev is None:
+        json.dump(info, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        print(json.dumps(info, ensure_ascii=False))
+        return 0
+
+    def on_msg(msg, data):
+        if msg.get("type") == "send":
+            p = msg.get("payload") or {}
+            p["_t"] = round(time.time(), 2)
+            events.append(p)
+            t = p.get("type")
+            if t == "env":
+                print(f"[env] pid={p.get('pid')} arch={p.get('arch')} modules={p.get('module_count')}")
+            elif t == "modules_hot":
+                print(f"[hot] {p.get('count')} 个关键库: " + ", ".join(x["name"] for x in p.get("list", [])[:12]))
+            elif t == "exports":
+                print(f"[exports] {p.get('lib')} 共 {p.get('total')} 个导出")
+            elif t == "register_natives":
+                print(f"[JNI] RegisterNatives 注册了 {p.get('count')} 个方法: " + ", ".join(p.get("methods", [])[:15]))
+            elif t == "dlopen":
+                print(f"[dlopen] {p.get('path')}")
+        elif msg.get("type") == "error":
+            events.append({"type": "script_error", "err": str(msg.get("description"))[:400]})
+
+    session = None
+    try:
+        pid = dev.spawn([pkg])
+        info["attach_mode"] = "spawn"
+        info["pid"] = pid
+        print(f"[spawn] pid={pid}")
+        time.sleep(1.5)
+        session = dev.attach(pid)
+        script = session.create_script(JS)
+        script.on("message", on_msg)
+        script.load()
+        dev.resume(pid)
+        print("[resume] 已放行")
+        time.sleep(dur)
+    except Exception as e:
+        info["spawn_error"] = str(e)
+        print(f"[spawn失败] {e}，改 attach 已运行进程")
+        try:
+            session = dev.attach(pkg)
+            info["attach_mode"] = "attach"
+            script = session.create_script(JS)
+            script.on("message", on_msg)
+            script.load()
+            time.sleep(dur)
+        except Exception as e2:
+            info["attach_error"] = str(e2)
+            print(f"[attach失败] {e2}")
+
+    if session:
+        try:
+            session.detach()
+        except Exception:
+            pass
+
+    hot = [e for e in events if e.get("type") == "modules_hot"]
+    regs = [e for e in events if e.get("type") == "register_natives"]
+    exports = [e for e in events if e.get("type") == "exports"]
+    dl = [e for e in events if e.get("type") == "dlopen"]
+
+    info["events"] = len(events)
+    info["hot_libs"] = hot[-1]["list"] if hot else []
+    info["libmain_loaded"] = any("libmain" in (h.get("name") or "") for h in info["hot_libs"])
+    info["jni_registrations"] = sum(r.get("count", 0) for r in regs)
+    info["jni_methods"] = [m for r in regs for m in r.get("methods", [])][:120]
+    info["exports_libs"] = {e["lib"]: e.get("total") for e in exports}
+    info["dlopen_seen"] = [d.get("path") for d in dl][-30:]
+    info["ok"] = bool(events)
+
+    if info["libmain_loaded"]:
+        info["结论"] = "libmain.so 已在本进程内加载 —— 原生 arm64 设备跑通了，动态可继续"
+    elif info.get("attach_mode"):
+        info["结论"] = "frida 已挂上，但目标库没看到（可能启动即崩或库在别的进程）"
+    else:
+        info["结论"] = "frida 没挂上"
+
+    json.dump({"info": info, "events": events[-200:]}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    print(json.dumps({k: info[k] for k in ("ok", "attach_mode", "libmain_loaded", "jni_registrations", "结论") if k in info}, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
