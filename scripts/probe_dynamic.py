@@ -86,6 +86,7 @@ JS = r"""
 def main() -> int:
     pkg = sys.argv[1] if len(sys.argv) > 1 else ""
     dur = int(sys.argv[2]) if len(sys.argv) > 2 else 40
+    pid_arg = (sys.argv[3] if len(sys.argv) > 3 else "").strip()
     os.makedirs("out", exist_ok=True)
     events: list[dict] = []
     info: dict = {"package": pkg, "duration": dur, "attach_mode": None, "ok": False}
@@ -134,32 +135,54 @@ def main() -> int:
             events.append({"type": "script_error", "err": str(msg.get("description"))[:400]})
 
     session = None
-    try:
-        pid = dev.spawn([pkg])
-        info["attach_mode"] = "spawn"
-        info["pid"] = pid
-        print(f"[spawn] pid={pid}")
-        time.sleep(1.5)
-        session = dev.attach(pid)
-        script = session.create_script(JS)
-        script.on("message", on_msg)
-        script.load()
-        dev.resume(pid)
-        print("[resume] 已放行")
-        time.sleep(dur)
-    except Exception as e:
-        info["spawn_error"] = str(e)
-        print(f"[spawn失败] {e}，改 attach 已运行进程")
+
+    # 已经跑起来的进程优先 attach（spawn 失败时这是唯一的路，而且 spawn 拉不起无 launcher 的包）
+    if pid_arg.isdigit():
         try:
-            session = dev.attach(pkg)
-            info["attach_mode"] = "attach"
+            info["attach_mode"] = "attach-pid"
+            info["pid"] = int(pid_arg)
+            session = dev.attach(int(pid_arg))
             script = session.create_script(JS)
             script.on("message", on_msg)
             script.load()
+            print(f"[attach] 已挂上 pid={pid_arg}")
             time.sleep(dur)
-        except Exception as e2:
-            info["attach_error"] = str(e2)
-            print(f"[attach失败] {e2}")
+            try:
+                session.detach()
+            except Exception:
+                pass
+            session = None
+        except Exception as e:
+            info["attach_pid_error"] = str(e)
+            print(f"[attach-pid失败] {e}")
+
+    if session is None and not info.get("pid"):
+        try:
+            pid = dev.spawn([pkg])
+            info["attach_mode"] = "spawn"
+            info["pid"] = pid
+            print(f"[spawn] pid={pid}")
+            time.sleep(1.5)
+            session = dev.attach(pid)
+            script = session.create_script(JS)
+            script.on("message", on_msg)
+            script.load()
+            dev.resume(pid)
+            print("[resume] 已放行")
+            time.sleep(dur)
+        except Exception as e:
+            info["spawn_error"] = str(e)
+            print(f"[spawn失败] {e}，改 attach 已运行进程")
+            try:
+                session = dev.attach(pkg)
+                info["attach_mode"] = "attach"
+                script = session.create_script(JS)
+                script.on("message", on_msg)
+                script.load()
+                time.sleep(dur)
+            except Exception as e2:
+                info["attach_error"] = str(e2)
+                print(f"[attach失败] {e2}")
 
     if session:
         try:
