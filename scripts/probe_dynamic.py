@@ -19,25 +19,49 @@ JS = r"""
   function send2(o) { try { send(o); } catch (e) {} }
 
   // frida 17 把 findExportByName 收起来了，统一走这一层（不然 attach 直接 not a function）
-  function findExport(name) {
-    try {
-      if (typeof Module.findGlobalExportByName === "function") return Module.findGlobalExportByName(name);
-      if (typeof Module.findExportByName === "function") return Module.findExportByName(null, name);
-      if (typeof Module.getGlobalExportByName === "function") return Module.getGlobalExportByName(name);
-      var p = Process.findModuleByName(null);
-      if (p && p.findExportByName) return p.findExportByName(name);
-    } catch (e) {}
+  function getMod(name) {
+    var ms = Process.enumerateModules();
+    for (var i = 0; i < ms.length; i++) if (ms[i].name === name) return ms[i];
+    return null;
+  }
+
+  function findExport(name, modName) {
+    var tries = [];
+    if (modName) {
+      var m = getMod(modName);
+      if (m && typeof m.findExportByName === "function") tries.push(function () { return m.findExportByName(name); });
+    }
+    if (typeof Module.findGlobalExportByName === "function") tries.push(function () { return Module.findGlobalExportByName(name); });
+    if (typeof Module.getGlobalExportByName === "function") tries.push(function () { return Module.getGlobalExportByName(name); });
+    if (typeof Module.findExportByName === "function") tries.push(function () { return Module.findExportByName(null, name); });
+    for (var i = 0; i < tries.length; i++) {
+      try { var r = tries[i](); if (r) return r; } catch (e) {}
+    }
     return null;
   }
 
   // frida 16.1+ enumerateExports 是异步的，直接当同步用会拿到 Promise
+  // frida 17 把静态 enumerateExports 挪到模块实例上了，两边都试，别假设
   function enumExports(name, cb) {
-    try {
-      var r = Module.enumerateExports(name);
-      if (r && typeof r.then === "function") {
-        r.then(cb).catch(function (e) { send2({type: "exports_err", lib: name, err: String(e)}); });
-      } else { cb(r); }
-    } catch (e) { send2({type: "exports_err", lib: name, err: String(e)}); }
+    var calls = [];
+    var m = getMod(name);
+    if (m) {
+      if (typeof m.enumerateExports === "function") calls.push(function () { return m.enumerateExports(); });
+      if (typeof m.enumerateSymbols === "function") calls.push(function () { return m.enumerateSymbols(); });
+    }
+    if (typeof Module.enumerateExports === "function") calls.push(function () { return Module.enumerateExports(name); });
+    if (!calls.length) { send2({type: "exports_err", lib: name, err: "这个 frida 版本没有枚举接口"}); return; }
+    var errs = [];
+    function attempt(i) {
+      if (i >= calls.length) { send2({type: "exports_err", lib: name, err: "全试过了: " + errs.join(" / ")}); return; }
+      try {
+        var r = calls[i]();
+        if (r && typeof r.then === "function") {
+          r.then(cb).catch(function (e) { errs.push(String(e)); attempt(i + 1); });
+        } else if (r) { cb(r); } else { attempt(i + 1); }
+      } catch (e) { errs.push(String(e)); attempt(i + 1); }
+    }
+    attempt(0);
   }
 
   function dumpModules() {
@@ -60,7 +84,9 @@ JS = r"""
 
   // JNI RegisterNatives：把 native 方法注册表整张掏出来（这就是写 hook 的索引）
   function hookRegisterNatives() {
-    var f = findExport("RegisterNatives");
+    var f = findExport("_ZN3art3JNI15RegisterNativesEP7_JNIEnvP7_jclassPK15JNINativeMethodi", "libart.so")
+         || findExport("RegisterNatives", "libart.so")
+         || findExport("RegisterNatives");
     if (!f) { send2({type: "reg_err", err: "no RegisterNatives"}); return; }
     send2({type: "reg_hooked", addr: String(f)});
     Interceptor.attach(f, {
@@ -110,7 +136,7 @@ JS = r"""
         var h = Module.load(n);
         send2({type: "force_load", lib: n, handle: String(h)});
         try {
-          var jl = findExport("JNI_OnLoad");
+          var jl = findExport("JNI_OnLoad", n);
           if (jl) { send2({type: "has_JNI_OnLoad", lib: n, addr: String(jl)}); }
         } catch (e) {}
         enumExports(n, function (ex) {
