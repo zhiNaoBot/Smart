@@ -1,0 +1,13 @@
+[frida] connect device, package=com.XFT.Kernel duration=30s mode=attach
+[frida] device ok: Device(id='emulator-5554', name='Android Emulator 5554', dtype='usb')
+[frida] attach pid=4631
+[path] dir=/data/app/~~7qhwTVoCGlkLSzEIR5M0_w==/com.XFT.Kernel-kTe8ZJcHVi9nvWaJ-WWeFA==/lib/arm64
+[nbload] /data/app/~~7qhwTVoCGlkLSzEIR5M0_w==/com.XFT.Kernel-kTe8ZJcHVi9nvWaJ-WWeFA==/lib/arm64/libmain.so -> 0xf900082b3248dd01 err=null
+[nbload] libmain.so -> 0xf900082b3248dd01 err=null
+[nbload] /system/lib64/arm64/libGLESv2.so -> 0x4858c579a40eef55 err=null
+[nbload] /system/lib64/arm64/ld-android.so -> 0x984c74a2482375db err=null
+[sysload] System.load FAILED Error: java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.ClassLoader java.lang.Class.getClassLoader()' on a null object reference
+[frida] script loaded
+[load] loadLibrary(main)
+[load] FAILED Error: java.lang.UnsatisfiedLinkError: dlopen failed: library "libmain.so" not found
+[frida] done
