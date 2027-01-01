@@ -1,0 +1,41 @@
+name: armprobe
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [30, 34]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 准备 APK
+        run: |
+          mkdir -p work
+          cp jobs/crack-0007/apk work/app.apk
+          ls -l work/app.apk
+
+      - name: 起模拟器并探测
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_2
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -memory 2048
+          script: bash scripts/probe-arm.sh 2>&1 | tee work/probe.txt
+
+      - name: 传回探测日志
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: armprobe-${{ matrix.api }}
+          path: |
+            work/probe-screen.png
+            work/probe.txt
+          if-no-files-found: ignore
