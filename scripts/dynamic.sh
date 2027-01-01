@@ -190,7 +190,9 @@ else
 fi
 
 # logcat（清过之后整段抓，只留关键行，避免太大）
-adb logcat -d -v time 2>/dev/null | grep -E "XFT|AndroidRuntime|FATAL|ActivityTaskManager|DEBUG|libmain|Unsatisfied|native.bridge|crash" | tail -n 1200 > work/out/logcat.txt || true
+adb logcat -d -v time 2>/dev/null | grep -iE "XFT|AndroidRuntime|FATAL|Fatal|SIGSEGV|ActivityTaskManager|DEBUG|libmain|Unsatisfied|native.bridge|nativebridge|ndk_translation|dlopen|crash|Permission" | tail -n 1500 > work/out/logcat.txt || true
+adb shell "dumpsys dropbox --print data_app_crash" 2>/dev/null | tail -c 12000 > work/out/crash.txt || true
+adb shell "dumpsys dropbox --print data_app_native_crash" 2>/dev/null | tail -c 12000 >> work/out/crash.txt || true
 {
   echo "--- pkg abi ---"
   adb shell "dumpsys package ${PACKAGE} | grep -iE 'primaryCpuAbi|secondaryCpuAbi|nativeLibrary|codePath='" 2>/dev/null | head -8
@@ -210,7 +212,7 @@ task_id, pkg, installed, frida_ok = sys.argv[1:5]
 d = {"task_id": task_id, "package": pkg,
      "installed": installed == "true",
      "frida_ran": frida_ok == "true", "frida_log": "", "frida_ps": ""}
-for f, k in (("work/out/frida.log", "frida_log"), ("work/out/frida-ps.txt", "frida_ps"), ("work/out/logcat.txt", "logcat")):
+for f, k in (("work/out/frida.log", "frida_log"), ("work/out/frida-ps.txt", "frida_ps"), ("work/out/logcat.txt", "logcat"), ("work/out/crash.txt", "crash")):
     if os.path.exists(f):
         d[k] = open(f, encoding="utf-8", errors="ignore").read()[:20000]
 json.dump(d, open("work/out/dynamic.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)

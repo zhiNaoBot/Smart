@@ -63,11 +63,30 @@ def main():
         return None
 
     if mode == "attach":
+        # 先确认当前没有残留进程，再拉起（monkey 是异步的，会立刻返回）
+        subprocess.run(["adb", "shell", "am", "force-stop", pkg],
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=30)
+        time.sleep(1)
         subprocess.run(
             ["adb", "shell", "monkey", "-p", pkg, "-c", "android.intent.category.LAUNCHER", "1"],
             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=30,
         )
-        pid = find_pid()
+        # 直接用 adb pidof 轮询，快并且不受 frida 枚举进程慢的影响
+        pid = None
+        t0 = time.time()
+        while time.time() - t0 < 30:
+            try:
+                out = subprocess.run(["adb", "shell", "pidof", pkg],
+                                     capture_output=True, text=True, timeout=8).stdout.strip()
+                if out:
+                    pid = int(out.split()[0])
+                    break
+            except Exception as e:
+                log(f"[frida] pidof 异常: {e}")
+            time.sleep(0.4)
+        if pid is None:
+            log("[frida] pidof 30 秒没拿到 pid，最后再试枚举")
+            pid = find_pid(timeout=6)
         if pid is None:
             log("[frida] attach: 没找到运行中的进程")
             return 5
