@@ -19,6 +19,11 @@ jobs:
           cp jobs/crack-0007/apk work/app.apk
           ls -l work/app.apk
 
+      - name: 开放 KVM 权限
+        run: |
+          sudo chmod 666 /dev/kvm
+          ls -l /dev/kvm
+
       - name: 起模拟器并探测
         uses: reactivecircus/android-emulator-runner@v2
         with:
